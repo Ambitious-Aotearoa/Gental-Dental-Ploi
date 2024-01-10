@@ -2,10 +2,6 @@
     <div class="dark flex-wrap bg-img-svg style-one pad-top" style="background-image: url('{{ bgImg.getUrl() }}');">
       <div class="half pad-all just-cont-between">
 
-        {% if entry.styleOneIntro %}
-            <p>{{entry.styleOneIntro}}</p>
-        {% endif %}
-
         {% if entry.styleOneTitle %}
             <h1>{{entry.styleOneTitle}}</h1>
         {% endif %}
@@ -15,9 +11,9 @@
             {{entry.styleOneText}}
           {% endif %}
 
-          {# {% include '_partials/button' %} #}
+          {% include '_partials/button' %}
 
-          {% for block in entry.generalButtonMatrix %}
+          {# {% for block in entry.generalButtonMatrix %}
           {% if block.type == 'informationPoints' %}
               {% if block.buttonLink|length %}
                       {% for linkEntry in block.buttonLink %}
@@ -37,7 +33,7 @@
                       {% endfor %}
               {% endif %}
           {% endif %}
-          {% endfor %}
+          {% endfor %} #}
         </div>
       </div>
 

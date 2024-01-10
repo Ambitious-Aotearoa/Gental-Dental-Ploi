@@ -130,6 +130,60 @@ fieldLayouts:
         name: Two
         uid: c39de3fa-0db9-451b-bb96-b3d0e24cb452
         userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 9c8f2362-5366-49fe-aa97-9bffefe2770a # What to Expect Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 72cbb5aa-62f7-42e4-9ba9-24e12076cfaa
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 9440fb59-9a0c-4447-99cc-7650bc984f49 # WTE Other Text
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 448ca608-6d70-4f85-b705-add7199a0dfd
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 77d908c2-264d-4aff-9094-d72feb9be2ad # What to expect image 
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 3e300e2f-eb93-4426-9e66-218e7d538f74
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 9ef8a5e5-a9a9-4267-9b4c-00c286bae17c # Paragraph Matrix Large
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 7ffaa0e5-ea2e-4a35-bcef-ecb8696f171f
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Section Three'
+        uid: 8cb1c26a-60e8-4bba-832c-b5dd74e18411
+        userCondition: null
 handle: oralHealthTips
 hasTitleField: false
 name: 'Oral Health Tips '

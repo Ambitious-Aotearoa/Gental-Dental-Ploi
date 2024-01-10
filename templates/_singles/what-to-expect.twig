@@ -6,13 +6,40 @@
 
 {% block content %}
   {% for entry in page %}
- {% include '_partials/_services/style-one.twig' %}
+    {% include '_partials/_services/style-one.twig' %}
+    
+    <div class="bg-800 dark text-center pad-top pad-btm">
+      {%  if entry.generalTitle %}
+        <h2>{{entry.generalTitle}}</h2>
+      {% endif %}
+
+      <div class="pad-top pad-btm">
+        {% set imageSingle = entry.singleImage.one() %}
+        {% if imageSingle %}
+          <img src="{{ imageSingle.getUrl() }}" alt="{{imageSingle.alt}}">
+        {% endif %}
+      </div>
+
+      {%  if entry.generalParagraph %}
+        <div class="pad-sides">  {{entry.generalParagraph}}</div>
+      {% endif %}
+    </div>
+
+    {% embed '_partials/_services/style-eight.twig' %}
+      {% block class %} bg-50 {% endblock %}
+    {% endembed %}
+
+
     {% include '_partials/_services/style-two.twig' %}
+
+
     {% embed '_partials/_services/style-three.twig' %}
       {% block wrapper %} pad-top pad-lg{% endblock %}
       {% block copy %} pad-btm cont-align-end {% endblock %}
       {% block visual %} img-align-end  {% endblock %}
     {% endembed %}
+
+
 
 
   {% endfor %}

@@ -9,10 +9,11 @@
         </div>
 
       {% if entry.sliderOneTitle %}
-      <h2>{{entry.sliderOneTitle }}</h2>
+      <h2 class="pad-t">{{entry.sliderOneTitle }}</h2>
       {% endif %}
   </div>
-  <div class="half swiper slider-one bg-200">
+
+  <div class="half swiper slider-one {% block class %}  {% endblock %}">
     <div class="swiper-wrapper">
       {% for block in entry.sliderOneMatrix %}
       {% if block.type == 'informationPoints' %}
@@ -34,15 +35,13 @@
             {% endif %} 
           </div>
         </div>
-
       </div>
-
       {% endif %}
-      {% endfor %}
+    {% endfor %}
     </div>
       <!-- If we need navigation buttons -->
-  <div class="swiper-button-prev"></div>
-  <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+    <div class="swiper-button-next"></div>
   </div>
 </div>    
 

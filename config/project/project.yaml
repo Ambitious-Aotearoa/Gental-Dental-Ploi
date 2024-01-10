@@ -1,4 +1,4 @@
-dateModified: 1704683371
+dateModified: 1704849516
 email:
   fromEmail: jennifer@ambitious.co.nz
   fromName: gentledental
@@ -17,6 +17,7 @@ meta:
     0c1f2697-1a68-4a0f-995c-9b65019dae65: Invisalign # Invisalign
     0d1d7575-a60d-48c6-bdbe-80c379658af8: 'Style Seven title' # Style Seven title
     0f632b9d-cae3-4cb4-ac04-314f858aae42: 'WTE Other Title' # WTE Other Title
+    0f63631d-5866-4b8e-99ec-dfc569bc73b2: 'Paragraph Matrix' # Paragraph Matrix
     0fab3bf0-6361-445a-b238-c15ed8c4f5f8: Home # Home
     1a0a6a48-7c98-4f57-ba9d-18b6fe59f276: 'Oral Health Tips ' # Oral Health Tips 
     1b4f98b2-b531-4e97-856c-a7818fdb427d: 'FAQ Question' # FAQ Question
@@ -26,6 +27,7 @@ meta:
     1efd98b6-0a32-41cf-8c3e-0b6cf7e61985: 'Style Six Text Bold' # Style Six Text Bold
     2b27cfe9-6685-4fef-9a1e-d4d6ecfbd2f9: 'Style Six Matrix' # Style Six Matrix
     2b772ce1-3c56-4bd5-a89a-dceaf3e5e8e8: Information # Information
+    2c5804a3-422d-4a7c-8adc-bae448adb76d: USPs # USPs
     2d1ed3d8-c821-4adc-8e4b-91c606b26465: 'Teeth Whitening' # Teeth Whitening
     2f022349-da09-40f0-b408-a18c8078d206: 'Page Link' # Page Link
     3a233f41-129b-482b-82c0-b37d9513508d: 'Style Three Text Bold' # Style Three Text Bold
@@ -33,10 +35,13 @@ meta:
     3f0fc869-abab-4809-83cb-4804013ac713: 'Style One Text' # Style One Text
     4a7a0920-a2cb-4432-be51-afefad05a771: Invisalign # Invisalign
     4b2f8cca-63bd-4a4d-a08f-a5f0df8881d9: 'Button Text' # Button Text
+    4c18fc7f-7c51-4e3f-bd27-b71b70c6d3a6: 'Group matrix' # Group matrix
+    5abd7d2b-1c00-4a9b-8e22-ee8fe0abf3c9: 'Single Image' # Single Image
     5bbbfde3-bc7c-4989-945a-e3a2fc58b195: 'Periodontal Treatment' # Periodontal Treatment
     5c9daf6f-ce8b-44c4-8b27-4d3f4dd21fa9: 'Button Text' # Button Text
     5d199612-68da-4dc7-b52f-beb7a567ab2b: 'Style Four Text ' # Style Four Text 
     5e64048a-c6bf-4933-811f-51e93b2efbb0: 'Amalgam Removal' # Amalgam Removal
+    6a400a24-b4c5-401b-ae8d-84752a7c14b6: Information # Information
     6c68f10b-f403-4152-bf72-efc2d896cf4e: 'Style Three Image' # Style Three Image
     6dc51202-5dd8-4f99-8384-a017bb20cefe: 'Dental Implants' # Dental Implants
     6e0953c4-a259-4784-bcc9-db5a53d28bf0: Information # Information
@@ -51,6 +56,7 @@ meta:
     9c8f2362-5366-49fe-aa97-9bffefe2770a: 'What to Expect Title' # What to Expect Title
     9d715b00-d450-4320-91a3-366dee9abad2: 'Exam & X-ray' # Exam & X-ray
     9e13c565-0c39-4311-9482-c7fd2e9687c5: 'IV Sedation ' # IV Sedation 
+    9ef8a5e5-a9a9-4267-9b4c-00c286bae17c: 'Paragraph Matrix Large' # Paragraph Matrix Large
     9f6531ad-88af-4137-99a6-15a7b7a9dd51: 'Style One Image' # Style One Image
     19b76073-df98-4d44-907f-433ea8dcc491: 'Extractions & Wisdom Teeth' # Extractions & Wisdom Teeth
     30b3c509-d7dd-4236-89ac-0c5eb8d3e1e8: Veneers # Veneers
@@ -60,6 +66,7 @@ meta:
     43d169b0-ea27-4c52-9908-62021354d2b3: 'WTE Other Matrix' # WTE Other Matrix
     49d813de-a352-4603-b185-eb0db3d87c25: 'Style Two BG Image' # Style Two BG Image
     51c984ad-d340-474b-ac78-9ebd2646f21a: 'Gentle Braces' # Gentle Braces
+    52be9314-c27e-4f0e-8ebe-4c4393ca4210: Information # Information
     53e77d06-163d-4658-88fb-05be3873089b: 'General Title' # General Title
     65f491e7-0041-45dd-b19d-d53956e2cdd5: 'Style One Intro' # Style One Intro
     77d908c2-264d-4aff-9094-d72feb9be2ad: 'What to expect image ' # What to expect image 
@@ -68,6 +75,7 @@ meta:
     88cd71d9-3059-4936-ae99-fe038b6c0389: Buttons # Buttons
     00089a15-4971-4aa2-91ef-0db59db8804d: 'Extractions & Wisdom Teeth' # Extractions & Wisdom Teeth
     90c9b16f-c7c3-4dd9-96ca-aa26cf907067: 'Meta Description' # Meta Description
+    93e2e968-4eee-4a2c-ae9f-926cd6ffae0a: 'Information Points' # Information Points
     94bdfa68-a6c9-4dac-b08c-e74d16020db8: 'Amalgam Removal' # Amalgam Removal
     99e67643-418f-426c-8878-bdaf710cbec4: 'Hygiene Treatment ' # Hygiene Treatment 
     117b8151-9af2-4123-8cf1-2698f54ce4eb: 'Footer Image' # Footer Image
@@ -84,6 +92,7 @@ meta:
     3362dad8-dbcf-4b25-9742-be0c95ac388c: Services # Services
     4503af49-dbfd-44e2-b013-c487224ab8b9: 'Exam & X-ray' # Exam & X-ray
     6559a804-b843-4bb6-bca5-e1ec814c419e: Simple # Simple
+    8094ee3a-05fe-44e6-b9d3-51a6561f5be0: 'Info Title' # Info Title
     9440fb59-9a0c-4447-99cc-7650bc984f49: 'WTE Other Text' # WTE Other Text
     36240e1a-cb12-41b3-851e-201b788ab3d7: Services # Services
     47434d50-7052-4bd6-ba93-3fcf9e79eb9a: 'Style Six Text' # Style Six Text
@@ -102,6 +111,7 @@ meta:
     abb58424-a7ba-44ae-8f21-160d31e05234: Information # Information
     ac2de254-74f3-4e52-bc87-071b5dd1ada7: 'Slider One Title' # Slider One Title
     ad67a2d0-eda4-4bc6-9913-a2d7ce2139f5: 'Services Pages' # Services Pages
+    ada2559d-eaa9-4a99-8546-79c12deed182: 'General Paragraph' # General Paragraph
     ae39b74a-37a5-4bc5-b33f-ab9f35cfe627: 'Info Image' # Info Image
     af660c92-92f2-40b4-a212-48293ee4c5c7: 'Url Link' # Url Link
     b08debf6-b629-48c9-940e-e27798a69ff4: Sliders # Sliders
@@ -122,7 +132,9 @@ meta:
     c183bb56-42dd-4a59-b70b-0d40b9d2a72f: 'Slider Two Matrix' # Slider Two Matrix
     c22979d9-6eb8-4f37-9a36-a616abd12bda: 'Children’s Dentistry' # Children’s Dentistry
     c69928ed-19bc-4644-aa8d-1e98785c6de0: 'General Text' # General Text
+    cd63c26e-303f-482d-a135-a7b3de15de87: 'Info Image' # Info Image
     d0007008-5070-47e4-ad89-d88491ce25e9: 'Oral Health Tips ' # Oral Health Tips 
+    d6c19b68-5c18-490f-916f-58129c74e6fd: 'Information Points' # Information Points
     d7f05bf0-5592-428f-ae47-3a27c9f7cf39: 'Style Three Text' # Style Three Text
     d88c0bdb-7982-450b-8508-48e17babd6f2: 'Dental Implants' # Dental Implants
     d89ae37b-0b78-4516-9204-5f3145b063d4: 'Services Pages' # Services Pages
@@ -142,6 +154,7 @@ meta:
     e82dbb37-5c20-480c-9edb-c8cb30603cb8: 'Style One Title' # Style One Title
     e2261ae6-7279-4b15-aeca-a29e038bde10: 'Periodontal Treatment' # Periodontal Treatment
     e6404b6f-8af5-4ce2-947d-c992dccca4cd: 'What to Expect' # What to Expect
+    e671779e-74a2-4762-bd12-33f9d7407473: 'Information Points' # Information Points
     e5124545-a6ee-4386-9e7e-8d728b1fb9ea: 'What to Expect' # What to Expect
     e8153262-0a9f-4ded-b8c1-10b4d9581222: 'Information Title' # Information Title
     ec2cf642-4d80-444f-aaa9-a16e2ed8aa24: 'Gentle Braces' # Gentle Braces
@@ -151,9 +164,13 @@ meta:
     ef4492f8-f0eb-421f-a236-9f24da727822: 'Dental Bridges' # Dental Bridges
     f72d8b67-4a9d-4dff-aa8b-bc044f57ae30: Information # Information
     f89c1aa7-8c8e-44f6-a609-1c87f95d517a: 'Style Three Title' # Style Three Title
+    f65144ba-3668-443a-9f65-e0ae94ea878f: 'Information Points' # Information Points
     f120877b-9fe9-4afe-974a-f682dc330ab5: 'Root Canal Therapy' # Root Canal Therapy
     f2048266-79ae-45cc-a519-a5e573eb03a9: 'Information Points' # Information Points
     fc330ae2-f7e9-4f4c-ba9c-f7466457b1ec: 'IV Sedation ' # IV Sedation 
+    fca6705e-526c-4c70-83bc-54630efd43f2: 'Info Title' # Info Title
+    fe1aa105-960c-44e6-b8e5-d4ac5970c14d: Information # Information
+    ffc5a2dc-02e3-4226-92ea-68ccec164ef8: Information # Information
 plugins:
   ckeditor:
     edition: standard

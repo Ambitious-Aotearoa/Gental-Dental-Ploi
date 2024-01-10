@@ -134,6 +134,9 @@ ul {
     }
   }
 }
+.text-right{
+  text-align: right;
+}
 
 .intro p{
   font-size: calc($base-font-size*1.2);
@@ -251,6 +254,7 @@ svg {
 .pad-sides{
   padding-left:$base;
   padding-right:$base;
+
   @media #{$mq-medium} {
 
     &.no-left{
@@ -269,9 +273,14 @@ svg {
 
 .pad-btm{
   padding-bottom: $base;
-
 }
 
+h2.pad{
+  padding-bottom: $md;
+}
+h2.pad-t{
+  padding-top: $md;
+}
 
 
 
@@ -447,13 +456,7 @@ nav {
 }
 
 
-
-
-
-
-
-
-
+//***********sliders***********/
 ///pages and sty;es
 .swiper{
   width:100%;
@@ -479,8 +482,10 @@ nav {
     left: unset;
     right: 45px;
   }
+  .swiper-slide{
+    height:unset;
+  }
 }
-
 
 // many pages
 .slider-one{
@@ -564,13 +569,41 @@ nav {
 
 }
 
+//team - about us page
+.slider-history{
+  .swiper-slide{
+    border-right:1px solid $accent-900;
+  }
+  .visual{
+    display: flex;
+    justify-content: flex-end;
+    img{
+      max-width:40%;
+      margin-bottom:$base-font-size;
+    }
+  }
+  h3{
+    margin-bottom: $base-font-size;
+  }
+  @media #{$mq-medium}{
+    .pad-sides{
+      padding-left:3vw;
+      padding-right:3vw;
+    }
+  }
+}
 
 
 
 //style block 5
 .style-five{
   &.pad-all{
-    padding-bottom:4vw;
+    @media #{$mq-small}{
+      padding-bottom:0;
+    }
+    @media #{$mq-medium}{
+      padding-bottom:3%;
+    }
   }
 
   > .flex-wrap{
@@ -595,6 +628,10 @@ nav {
     }
   }
 }
+
+
+
+
 
 
 // styles five and style 7
@@ -657,9 +694,20 @@ nav {
     }
   }
 
+  &.w-25{
+    div{
+      @media #{$mq-figma}{
+        width:25%;
+      }
+    }
+  }
+
   &.side-border{
       div{
         padding:0 0 $base-font-size*2.4 0;
+        &:last-of-type{
+          padding-bottom:0;
+        }
       }
       @media #{$mq-small}{
         div{
@@ -958,7 +1006,7 @@ nav {
 
 
 
-//page specific
+//******************page specifics ****************/
 .dental-implants,
 .dental-crowns,
 .periodontal{
@@ -1021,8 +1069,237 @@ nav {
       padding-bottom:$base-font-size;
     }
   }
+  
+  .marquee {
+    position: relative;
+    overflow: hidden;
+    padding:10px 0;
+    .marquee__inner {
+      width: fit-content;
+      display: flex;
+      flex: auto;
+      flex-direction: row;
+      .marquee__part{
+        flex-shrink: 0;
+        padding: 0 4px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        p{
+          font-family: $header-font;
+          font-size:$base-font-size*1.2;
+          margin:0;
+          padding:0 20px 0 15px;
+        }
+        img{
+          max-width:100px;
+        }
+      }
+    }
+  }
+}
+
+.what-to-expect{
+  .style-one .half.img-align-end{
+    background-color:$accent-300;
+    padding-top:0;
+    @media #{$mq-medium}{
+      padding-left:0;
+      padding-right:0;
+    }
+  }
+  .border-btm{
+    padding-bottom:$base-font-size*2;
+    border-bottom:1px solid $accent-200;
+  }
+  .content{
+    margin-bottom:$base-font-size;  
+    @media #{$mq-medium}{
+      padding-right:$base;
+    }
+  }
+  .num-point.side-border div{
+    border-width:0;
+    // &:last-of-type{
+    //   margin-bottom:0;
+    // }
+    @media #{$mq-medium}{
+      margin-bottom:0;
+    }
+  }
+  .num-point .num-heading{
+    color:$accent-900;
+  }
+}
+
+.digital-dentistry{
+  .swiper-slide{
+    img{
+      max-width:20%;
+    }
+  }
+  .num-point .num-heading{
+    color:$white;
+  }
+}
+
+.services{
+  .border-top{
+    padding-top:$base-font-size*2;
+    border-top:1px solid $light-grey
+  }
+}
+
+.iv-sedation{
+  .style-five.pad-all {
+    @media #{$mq-medium}{
+      padding-bottom:$base;
+    }
+  }
+
+  .num-point.side-border div{
+    @media #{$mq-medium}{
+      margin-bottom:0;
+    }
+  }
+}
+
+.oral-health{
+ .style-five{
+  @media #{$mq-medium}{
+    .underlined-heading{
+      p{
+        max-width:30vw;
+      }
+    }
+    &.pad-all{
+      padding-bottom: $base;
+    }
+    .visual{
+      padding-right:$md;
+      img{
+        min-width:25vw;
+      }
+    }
+  }
+ }
+}
+
+
+.about-us{
+  .num-point{
+    padding-bottom:3vw;
+    @media #{$mq-medium}{
+
+      padding-bottom:$md;
+      padding-top:$md;
+  }
+  }
+  .w-25{
+    div{
+      padding-left:$base-font-size*2.4;
+      padding-right:$base-font-size*2.4;
+      @media #{$mq-small}{
+        padding-bottom:0;
+        margin-bottom:$base-font-size*2.4;
+        &:first-of-type{
+          padding-left:0;
+          border-right:1px solid $accent-500;
+        }
+        &:nth-of-type(3){
+          padding-left:0;
+        }
+
+        &:last-of-type{
+          border-left:1px solid $accent-500;
+        }
+      }
+
+      @media #{$mq-medium}{
+        width:27%;
+        margin-bottom:0;
+        &:first-of-type{
+          padding-left:0;
+          width:22%;
+        }
+        &:nth-of-type(2){
+          border-right:1px solid $accent-500;
+        }
+        &:nth-of-type(3){
+          padding-left:$base-font-size*2.4;
+        }
+        &:last-of-type{
+          padding-right:0;
+          width:22%;
+        }
+      }
+    }
+  }
+  .text-center{
+    .intro{
+      margin-bottom:$base-font-size;
+    }
+  }
+
+  .team{
+    padding-left:$base;
+    padding-right:$base;
+    justify-content: center;
+    .wrapper{
+      h3{
+        font-size: 25px;
+      }
+      .visual{
+        margin-top:$base-font-size;
+        margin-bottom:$base-font-size;
+      }
+    }
+
+    @media #{$mq-small} {
+      padding-left:calc(6vw - 20px);
+      padding-right:calc(6vw - 20px);
+      justify-content: flex-start;
+      .wrapper{
+        width:calc(50% - 20px);
+        margin:0 10px
+      }
+    }
+    @media #{$mq-medium} {
+      .wrapper{
+        width:calc(33.333% - 20px);
+      }
+    }
+
+    @media #{$mq-figma} {
+      .wrapper{
+        width:calc(25% - 20px);
+      }
+    }
+    @media #{$mq-xxlarge} {
+      .wrapper{
+        h3{font-size: 1.5vw;}
+      }
+    }
+  }
+  .text-right{
+    h2{
+      margin-bottom:$sm;
+    }
+  }
+  .slider-wrap{
+    padding-left:$md;
+  }
 
 }
+
+
+
+
+
+
+
+
+
 
 
 .footer{

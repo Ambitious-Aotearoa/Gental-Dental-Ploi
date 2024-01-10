@@ -117,6 +117,10 @@ p {
   }
 }
 
+.text-right {
+  text-align: right;
+}
+
 .intro p {
   font-size: 1.2em;
   line-height: 1.25;
@@ -293,6 +297,14 @@ svg {
 
 .pad-btm {
   padding-bottom: 6vw;
+}
+
+h2.pad {
+  padding-bottom: 3vw;
+}
+
+h2.pad-t {
+  padding-top: 3vw;
 }
 
 /**
@@ -494,6 +506,9 @@ nav .list-item li .dropdown-nav {
   left: unset;
   right: 45px;
 }
+.swiper .swiper-slide {
+  height: unset;
+}
 
 .slider-one .swiper-slide h3 {
   margin-bottom: 1em;
@@ -567,8 +582,36 @@ nav .list-item li .dropdown-nav {
   }
 }
 
-.style-five.pad-all {
-  padding-bottom: 4vw;
+.slider-history .swiper-slide {
+  border-right: 1px solid #233876;
+}
+.slider-history .visual {
+  display: flex;
+  justify-content: flex-end;
+}
+.slider-history .visual img {
+  max-width: 40%;
+  margin-bottom: 1em;
+}
+.slider-history h3 {
+  margin-bottom: 1em;
+}
+@media (min-width: 64em) {
+  .slider-history .pad-sides {
+    padding-left: 3vw;
+    padding-right: 3vw;
+  }
+}
+
+@media (min-width: 48em) {
+  .style-five.pad-all {
+    padding-bottom: 0;
+  }
+}
+@media (min-width: 64em) {
+  .style-five.pad-all {
+    padding-bottom: 3%;
+  }
 }
 @media (min-width: 64em) {
   .style-five > .flex-wrap {
@@ -653,8 +696,16 @@ nav .list-item li .dropdown-nav {
     width: 33.333%;
   }
 }
+@media (min-width: 94em) {
+  .num-point.w-25 div {
+    width: 25%;
+  }
+}
 .num-point.side-border div {
   padding: 0 0 2.4em 0;
+}
+.num-point.side-border div:last-of-type {
+  padding-bottom: 0;
 }
 @media (min-width: 48em) {
   .num-point.side-border div {
@@ -964,6 +1015,202 @@ nav .list-item li .dropdown-nav {
 }
 .home .text-style-one .pad-btm.sm {
   padding-bottom: 1em;
+}
+.home .marquee {
+  position: relative;
+  overflow: hidden;
+  padding: 10px 0;
+}
+.home .marquee .marquee__inner {
+  width: fit-content;
+  display: flex;
+  flex: auto;
+  flex-direction: row;
+}
+.home .marquee .marquee__inner .marquee__part {
+  flex-shrink: 0;
+  padding: 0 4px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.home .marquee .marquee__inner .marquee__part p {
+  font-family: "Recoleta", sans-serif;
+  font-size: 1.2em;
+  margin: 0;
+  padding: 0 20px 0 15px;
+}
+.home .marquee .marquee__inner .marquee__part img {
+  max-width: 100px;
+}
+
+.what-to-expect .style-one .half.img-align-end {
+  background-color: #a4cafe;
+  padding-top: 0;
+}
+@media (min-width: 64em) {
+  .what-to-expect .style-one .half.img-align-end {
+    padding-left: 0;
+    padding-right: 0;
+  }
+}
+.what-to-expect .border-btm {
+  padding-bottom: 2em;
+  border-bottom: 1px solid #C3DDFD;
+}
+.what-to-expect .content {
+  margin-bottom: 1em;
+}
+@media (min-width: 64em) {
+  .what-to-expect .content {
+    padding-right: 6vw;
+  }
+}
+.what-to-expect .num-point.side-border div {
+  border-width: 0;
+}
+@media (min-width: 64em) {
+  .what-to-expect .num-point.side-border div {
+    margin-bottom: 0;
+  }
+}
+.what-to-expect .num-point .num-heading {
+  color: #233876;
+}
+
+.digital-dentistry .swiper-slide img {
+  max-width: 20%;
+}
+.digital-dentistry .num-point .num-heading {
+  color: #fff;
+}
+
+.services .border-top {
+  padding-top: 2em;
+  border-top: 1px solid #f3f4f6;
+}
+
+@media (min-width: 64em) {
+  .iv-sedation .style-five.pad-all {
+    padding-bottom: 6vw;
+  }
+}
+@media (min-width: 64em) {
+  .iv-sedation .num-point.side-border div {
+    margin-bottom: 0;
+  }
+}
+
+@media (min-width: 64em) {
+  .oral-health .style-five .underlined-heading p {
+    max-width: 30vw;
+  }
+  .oral-health .style-five.pad-all {
+    padding-bottom: 6vw;
+  }
+  .oral-health .style-five .visual {
+    padding-right: 3vw;
+  }
+  .oral-health .style-five .visual img {
+    min-width: 25vw;
+  }
+}
+
+.about-us .num-point {
+  padding-bottom: 3vw;
+}
+@media (min-width: 64em) {
+  .about-us .num-point {
+    padding-bottom: 3vw;
+    padding-top: 3vw;
+  }
+}
+.about-us .w-25 div {
+  padding-left: 2.4em;
+  padding-right: 2.4em;
+}
+@media (min-width: 48em) {
+  .about-us .w-25 div {
+    padding-bottom: 0;
+    margin-bottom: 2.4em;
+  }
+  .about-us .w-25 div:first-of-type {
+    padding-left: 0;
+    border-right: 1px solid #3f83f8;
+  }
+  .about-us .w-25 div:nth-of-type(3) {
+    padding-left: 0;
+  }
+  .about-us .w-25 div:last-of-type {
+    border-left: 1px solid #3f83f8;
+  }
+}
+@media (min-width: 64em) {
+  .about-us .w-25 div {
+    width: 27%;
+    margin-bottom: 0;
+  }
+  .about-us .w-25 div:first-of-type {
+    padding-left: 0;
+    width: 22%;
+  }
+  .about-us .w-25 div:nth-of-type(2) {
+    border-right: 1px solid #3f83f8;
+  }
+  .about-us .w-25 div:nth-of-type(3) {
+    padding-left: 2.4em;
+  }
+  .about-us .w-25 div:last-of-type {
+    padding-right: 0;
+    width: 22%;
+  }
+}
+.about-us .text-center .intro {
+  margin-bottom: 1em;
+}
+.about-us .team {
+  padding-left: 6vw;
+  padding-right: 6vw;
+  justify-content: center;
+}
+.about-us .team .wrapper h3 {
+  font-size: 25px;
+}
+.about-us .team .wrapper .visual {
+  margin-top: 1em;
+  margin-bottom: 1em;
+}
+@media (min-width: 48em) {
+  .about-us .team {
+    padding-left: calc(6vw - 20px);
+    padding-right: calc(6vw - 20px);
+    justify-content: flex-start;
+  }
+  .about-us .team .wrapper {
+    width: calc(50% - 20px);
+    margin: 0 10px;
+  }
+}
+@media (min-width: 64em) {
+  .about-us .team .wrapper {
+    width: calc(33.333% - 20px);
+  }
+}
+@media (min-width: 94em) {
+  .about-us .team .wrapper {
+    width: calc(25% - 20px);
+  }
+}
+@media (min-width: 160em) {
+  .about-us .team .wrapper h3 {
+    font-size: 1.5vw;
+  }
+}
+.about-us .text-right h2 {
+  margin-bottom: 40px;
+}
+.about-us .slider-wrap {
+  padding-left: 3vw;
 }
 
 .footer h2 {

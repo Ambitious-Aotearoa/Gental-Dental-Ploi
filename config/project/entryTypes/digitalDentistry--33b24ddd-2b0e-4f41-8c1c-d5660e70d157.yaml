@@ -117,18 +117,6 @@ fieldLayouts:
         elements:
           -
             elementCondition: null
-            fieldUid: ac2de254-74f3-4e52-bc87-071b5dd1ada7 # Slider One Title
-            instructions: null
-            label: null
-            required: false
-            tip: null
-            type: craft\fieldlayoutelements\CustomField
-            uid: 6a689b49-871a-4d62-b21c-30d5db41050a
-            userCondition: null
-            warning: null
-            width: 100
-          -
-            elementCondition: null
             fieldUid: ec8a45bb-4f7d-4a01-8337-0a7a37fff2c1 # Slider One Image
             instructions: null
             label: null
@@ -141,13 +129,25 @@ fieldLayouts:
             width: 100
           -
             elementCondition: null
-            fieldUid: c183bb56-42dd-4a59-b70b-0d40b9d2a72f # Slider Two Matrix
+            fieldUid: ac2de254-74f3-4e52-bc87-071b5dd1ada7 # Slider One Title
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
-            uid: 3f636093-55ac-4e96-98d7-b18d6df82431
+            uid: 6a689b49-871a-4d62-b21c-30d5db41050a
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 55861a05-5a37-4493-99d8-b2376473b946 # Slider One Matrix
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 9a610992-e16a-4170-a025-706c51bc0348
             userCondition: null
             warning: null
             width: 100
@@ -159,54 +159,72 @@ fieldLayouts:
         elements:
           -
             elementCondition: null
-            fieldUid: f89c1aa7-8c8e-44f6-a609-1c87f95d517a # Style Three Title
+            fieldUid: ec565f82-1fc1-404f-a28c-8534ba0fe1f6 # Style Two Matrix
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
-            uid: 0f709e1c-757c-4056-b51b-69cfb5ed9285
-            userCondition: null
-            warning: null
-            width: 100
-          -
-            elementCondition: null
-            fieldUid: 3a233f41-129b-482b-82c0-b37d9513508d # Style Three Text Bold
-            instructions: null
-            label: null
-            required: false
-            tip: null
-            type: craft\fieldlayoutelements\CustomField
-            uid: 0d4d5ab6-68c1-41c9-82ac-26f61727304a
-            userCondition: null
-            warning: null
-            width: 100
-          -
-            elementCondition: null
-            fieldUid: d7f05bf0-5592-428f-ae47-3a27c9f7cf39 # Style Three Text
-            instructions: null
-            label: null
-            required: false
-            tip: null
-            type: craft\fieldlayoutelements\CustomField
-            uid: 11ed2c61-b483-469c-8438-6d3ea55673db
-            userCondition: null
-            warning: null
-            width: 100
-          -
-            elementCondition: null
-            fieldUid: 6c68f10b-f403-4152-bf72-efc2d896cf4e # Style Three Image
-            instructions: null
-            label: null
-            required: false
-            tip: null
-            type: craft\fieldlayoutelements\CustomField
-            uid: 2b4cbb0e-e833-4fb7-8cf7-75a144994208
+            uid: ccfd3696-033b-479e-937a-12eb12b4516a
             userCondition: null
             warning: null
             width: 100
         name: Three
         uid: 14e1e88f-9c05-42c5-ab09-0da5b4144736
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 0d1d7575-a60d-48c6-bdbe-80c379658af8 # Style Seven title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 67df78bf-90b8-4430-bb65-a846dc15d11b
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 47434d50-7052-4bd6-ba93-3fcf9e79eb9a # Style Six Text
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: cf991238-aab8-42df-a8be-8580779f638b
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 77d908c2-264d-4aff-9094-d72feb9be2ad # What to expect image 
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 1df3f300-7ce6-43e7-afbd-69df46e3357b
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 7ba9f6e6-56ec-4f5a-9c3f-e7654139bd14 # Style Seven matrix
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: c983801f-836e-4036-835f-743b05b01366
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Section Four'
+        uid: 4e9ab1fa-38c6-48d7-819e-af2453a92000
         userCondition: null
 handle: digitalDentistry
 hasTitleField: true

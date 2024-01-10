@@ -1,0 +1,37 @@
+    <div class="{% block class %}  {% endblock %}">
+        <div class="pad-sides pad-top">
+            <div class="flex-wrap border-btm">
+              <div class="half just-cont-center content">
+                {%  if entry.styleSevenTitle %}
+                  <h2 class="pad">{{entry.styleSevenTitle}}</h2>
+                {% endif %}
+
+                {%  if entry.styleSixText %}
+                {{entry.styleSixText}}
+                {% endif %}
+              </div>
+
+              <div class="half grow-vis ">
+                {% set imageS3 = entry.imageWTE.one() %}
+                {% if imageS3 %}
+                  <img src="{{ imageS3.getUrl() }}" alt="{{imageS3.alt}}">
+                {% endif %}
+              </div>
+            </div>
+        </div>
+
+        <div class="pad-sides pad-btm pad-top">
+          <div class="flex-wrap wrap num-point w-33 side-border">
+            {% for block in entry.styleSevenMatrix %}
+              {% if block.type == 'informationPoints' %}
+                <div>
+                  <p class="num-heading">{{block.informationTitle}}</p>
+                  {% if block.information %}
+                    {{block.information}}
+                  {% endif %}
+                </div>
+              {% endif %}
+            {% endfor %}
+          </div>
+        </div>
+    </div>

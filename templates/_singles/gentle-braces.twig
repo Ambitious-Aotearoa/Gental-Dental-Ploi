@@ -15,7 +15,10 @@
     {% block class %} w-33 side-border{% endblock %}
     {% endembed %}
 
-   {% include '_partials/_sliders/style-one.twig' %}
+   {% embed '_partials/_sliders/style-one.twig' %}
+    {% block class %} bg-200 {% endblock %}
+{% endembed %}
+
     {% include '_partials/_services/style-five.twig' %}
     {% include '_partials/_services/faqs.twig' %}
 

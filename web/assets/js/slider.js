@@ -38,3 +38,26 @@ var swiper = new Swiper('.slider-testimonial', {
     prevEl: '.swiper-button-prev',
   },
 })
+
+var swiper = new Swiper('.slider-history', {
+  slidesPerView: 1,
+  spaceBetween: 0,
+  loop: false,
+  // autoplay: {
+  //   delay: 8000,
+  //   disableOnInteraction: false,
+  // },
+
+  breakpoints: {
+    768: {
+      slidesPerView: 2,
+    },
+    1024: {
+      slidesPerView: 3.5,
+    },
+  },
+  navigation: {
+    nextEl: '.swiper-button-next',
+    prevEl: '.swiper-button-prev',
+  },
+})

@@ -1,0 +1,78 @@
+field: 2c5804a3-422d-4a7c-8adc-bae448adb76d # USPs
+fieldLayouts:
+  bf581dca-895c-4a3b-8ee2-b9300f4eacb6:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: fca6705e-526c-4c70-83bc-54630efd43f2 # Info Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: ec3ac094-72ff-407f-8b9d-753a189247b6
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: fe1aa105-960c-44e6-b8e5-d4ac5970c14d # Information
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 67f323c1-ec68-43ca-8d9c-8bc47ddd1853
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 96d74a7e-cd46-46d5-8f2e-00e6d8d0c8f5
+        userCondition: null
+fields:
+  fca6705e-526c-4c70-83bc-54630efd43f2: # Info Title
+    columnSuffix: aaxwermt
+    contentColumnType: text
+    fieldGroup: null
+    handle: infoTitle
+    instructions: null
+    name: 'Info Title'
+    searchable: false
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: false
+      columnType: null
+      initialRows: 4
+      multiline: false
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
+  fe1aa105-960c-44e6-b8e5-d4ac5970c14d: # Information
+    columnSuffix: wmydwidf
+    contentColumnType: text
+    fieldGroup: null
+    handle: information
+    instructions: null
+    name: Information
+    searchable: false
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: false
+      columnType: null
+      initialRows: 4
+      multiline: false
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
+handle: informationPoints
+name: 'Information Points'
+sortOrder: 1

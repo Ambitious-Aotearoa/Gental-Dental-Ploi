@@ -1,0 +1,46 @@
+field: 0f63631d-5866-4b8e-99ec-dfc569bc73b2 # Paragraph Matrix
+fieldLayouts:
+  3504a4d1-27ce-4349-bac4-34d7bd189262:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 6a400a24-b4c5-401b-ae8d-84752a7c14b6 # Information
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 912a8325-6ba8-4f64-b915-aedd42c16751
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: d7116748-feb2-4806-a06f-ba470321951f
+        userCondition: null
+fields:
+  6a400a24-b4c5-401b-ae8d-84752a7c14b6: # Information
+    columnSuffix: zrclmngd
+    contentColumnType: text
+    fieldGroup: null
+    handle: information
+    instructions: null
+    name: Information
+    searchable: false
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: false
+      columnType: null
+      initialRows: 4
+      multiline: false
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
+handle: informationPoints
+name: 'Information Points'
+sortOrder: 1

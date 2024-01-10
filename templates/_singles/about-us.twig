@@ -8,6 +8,107 @@
   {% for entry in page %}
 
     {% include '_partials/_services/style-one.twig' %}
+    <div class="dark bg-800">
+      <div class="flex-wrap wrap num-point w-25 pad-sides">
+        {% for block in entry.usps %}
+          {% if block.type == 'informationPoints' %}
+            <div class="">
+              <p class="num-heading"><span>{{block.infoTitle}}</span></p>
+              {% if block.information %}
+               <p> {{block.information}}</p>
+              {% endif %}
+            </div>
+          {% endif %}
+        {% endfor %}
+      </div>
+    </div>
+
+
+    <div class="bg-100 ">
+      <div class="text-center pad-all ">
+        {% if entry.generalTitle %}
+          <h2>{{entry.generalTitle}}</h2>
+        {% endif %}
+        <div class="intro">
+          {% if entry.styleSixTextBold %}
+            {{entry.styleSixTextBold}}
+          {% endif %}
+        </div>
+          {% if entry.generalParagraph %}
+            {{entry.generalParagraph}}
+          {% endif %}
+      </div>
+
+        <div class=" flex-wrap wrap team pad-btm">
+          {% for block in entry.groupMatrix %}
+            {% if block.type == 'informationPoints' %}
+              <div class="wrapper">
+                <div class="visual">
+                    {% set imageTeam = block.infoImage.one() %}
+                    {% if imageTeam %}
+                      <img src="{{ imageTeam.getUrl() }}" alt="{{imageTeam.alt}}" />
+                    {% endif %}
+                </div>
+                {% if block.infoTitle %}
+                  <h3>{{block.infoTitle}}</h3>
+                {% endif %}
+
+                {% if block.information %}
+                  <p>{{block.information}}</p>
+                {% endif %}
+              </div>
+            {% endif %}
+          {% endfor %}
+        </div>
+    </div>
+
+
+<div class="bg-50 pad-all">
+    <div class="text-right">
+    {% if entry.sliderOneTitle %}
+      <h2>{{entry.sliderOneTitle}}</h2>
+    {% endif %}
+
+    {% if entry.generalText %}
+      {{entry.generalText}}
+    {% endif %}
+    </div>
+</div>
+
+<div class="bg-50 slider-wrap pad-btm">
+  <div class="swiper slider-history">
+    <div class="swiper-wrapper ">
+      {% for block in entry.sliderOneMatrix %}
+      {% if block.type == 'informationPoints' %}
+
+      <div class="swiper-slide pad-top pad-btm bg-800 dark">
+        <div class="info-points just-cont-between pad-sides">
+
+          <div class="visual">
+            {% set image = block.infoImage.one() %}
+            {% if image %}
+              <img src="{{ image.getUrl() }}" alt="{{ image.alt}}">
+            {% endif %} 
+          </div>
+          <div>
+            {% if block.infoTitle %}
+              <h3>{{block.infoTitle}}</h3>
+            {% endif %}
+            {% if block.information %}
+              {{block.information}}
+            {% endif %}
+          </div>
+
+        </div>
+      </div>
+      {% endif %}
+    {% endfor %}
+    </div>
+      <!-- If we need navigation buttons -->
+    <div class="swiper-button-prev"></div>
+    <div class="swiper-button-next"></div>
+  </div>
+</div>
 
 
   {% endfor %}

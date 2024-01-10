@@ -4,6 +4,43 @@
 {% set metaDesc = entry.metaDescription %}
 {% set page = craft.entries().section('oralHealthTips').all() %}
 
-{% block body %}
+{% block content %}
+ {% for entry in page %}
+    {% include '_partials/_services/style-one.twig' %}
+    {% include '_partials/_services/style-two.twig' %}
+    
+    <div class="dark pad-all style-five">
+      <div class="underlined-heading">
+        {% if entry.whatToExpectTitle %}
+          <h2 class="max-60 pad">{{entry.whatToExpectTitle}}</h2>
+        {% endif %}
+        {% if entry.wteOtherText %}
+         {{entry.wteOtherText }}
+        {% endif %}
+      </div>
 
+      <div class="flex-wrap">
+        <div class="visual">
+            {% set imageWTE = entry.imageWTE.one() %}
+            {% if imageWTE %}
+              <img src="{{ imageWTE.getUrl() }}" alt="{{imageWTE.alt}}" />
+            {% endif %}
+        </div>
+
+        <div class=" flex-wrap wrap num-point  w-25">
+          {% for block in entry.paragraphMatrixLarge %}
+            {% if block.type == 'informationPoints' %}
+              <div>
+                {% set indexDisplay = loop.index < 10 ? '0' ~ loop.index : loop.index %}
+                <p class="num-heading">{{ indexDisplay }}</p>
+                {% if block.information %}
+                  <p>{{block.information}}</p>
+                {% endif %}
+              </div>
+            {% endif %}
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+ {% endfor %}
 {% endblock %}

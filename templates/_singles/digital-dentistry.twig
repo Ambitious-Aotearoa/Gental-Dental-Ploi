@@ -4,6 +4,15 @@
 {% set metaDesc = entry.metaDescription %}
 {% set page = craft.entries().section('digitalDentistry').all() %}
 
-{% block body %}
-
+{% block content %}
+  {% for entry in page %}
+    {% include '_partials/_services/style-one.twig' %}
+    {% embed '_partials/_sliders/style-one.twig' %}
+      {% block class %} bg-800 dark {% endblock %}
+    {% endembed %}
+    {% include '_partials/_services/style-two.twig' %}
+    {% embed '_partials/_services/style-eight.twig' %}
+      {% block class %} bg-800 dark {% endblock %}
+    {% endembed %}
+  {% endfor %}
 {% endblock %}

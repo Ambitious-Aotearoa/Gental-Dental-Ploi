@@ -97,8 +97,122 @@ fieldLayouts:
             userCondition: null
             warning: null
             width: 100
-        name: One
+        name: 'Section One'
         uid: 98e60453-9534-4ed7-86dd-35affad069bc
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 2c5804a3-422d-4a7c-8adc-bae448adb76d # USPs
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: a8f70ff7-3514-461c-974c-12c01b346b7e
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Section Two'
+        uid: 0225c115-c031-44f3-ab5a-3df5434e3018
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 53e77d06-163d-4658-88fb-05be3873089b # General Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 8d529fc4-f3b8-4403-bd59-2fd0ecc423a9
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 1efd98b6-0a32-41cf-8c3e-0b6cf7e61985 # Style Six Text Bold
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 6387e875-3f29-4756-ac33-a6d59ca933c6
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: ada2559d-eaa9-4a99-8546-79c12deed182 # General Paragraph
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: d023126e-5fc5-4ad1-97fb-2b7f1498049f
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 4c18fc7f-7c51-4e3f-bd27-b71b70c6d3a6 # Group matrix
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 37c860f3-710e-4a67-b82b-1f99ac07c822
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Meet The Team'
+        uid: 00accb9d-21d7-4425-9814-adc35925dcf9
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: ac2de254-74f3-4e52-bc87-071b5dd1ada7 # Slider One Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: d9cf2069-26e6-4b6d-87db-57c7d16b9287
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: c69928ed-19bc-4644-aa8d-1e98785c6de0 # General Text
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 5da399e3-5c67-4fb0-a1c0-9f3c21b54420
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 55861a05-5a37-4493-99d8-b2376473b946 # Slider One Matrix
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 56ab4ec1-2f14-487a-8924-74c10830efca
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Timeline Slider'
+        uid: af69026c-b2ee-4879-8a4c-8bb484a8461a
         userCondition: null
 handle: aboutUs
 hasTitleField: false

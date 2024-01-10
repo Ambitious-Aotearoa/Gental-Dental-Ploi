@@ -1,0 +1,33 @@
+  <div class="half grow-vis swiper slider-one bg-800 dark">
+    <div class="swiper-wrapper">
+      {% for block in entry.sliderTwoMatrix %} {% if block.type ==
+      'informationPoints' %}
+
+      <div class="swiper-slide pad-top pad-btm">
+        <div class="info-points just-cont-between pad-sides">
+          <div class="text-list">
+            {% if block.infoTitle %}
+            <h3>{{ block.infoTitle }}</h3>
+            {% endif %} {% if block.information %}
+            {{ block.information }}
+            {% endif %} {% if block.pageLink|length %}
+            <ul>
+              {% for linkEntry in block.pageLink %}
+              <li>
+                {% if linkEntry.title %}
+                <a href="{{ linkEntry.url }}">{{ linkEntry.title }}</a>
+                {% endif %}
+              </li>
+              {% endfor %}
+            </ul>
+            {% endif %}
+          </div>
+        </div>
+      </div>
+
+      {% endif %} {% endfor %}
+    </div>
+    <!-- If we need navigation buttons -->
+    <div class="swiper-button-prev"></div>
+    <div class="swiper-button-next"></div>
+  </div>

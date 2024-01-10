@@ -9,7 +9,38 @@
   {% for entry in page %}
 
     {% include '_partials/_services/style-one.twig' %}
+    {% include '_partials/_services/style-two.twig' %}
 
+
+    <div class="dark pad-all style-five bg-800">
+      <div class="">
+        {% if entry.styleSevenTitle %}
+          <h2 class="max-60">{{entry.styleSevenTitle}}</h2>
+        {% endif %}
+      </div>
+
+      <div class="flex-wrap">
+        <div class=" half flex-wrap wrap num-point  w-33 side-border dark">
+          {% for block in entry.paragraphMatrix %}
+            {% if block.type == 'informationPoints' %}
+              <div>
+                {% set indexDisplay = loop.index < 10 ? '0' ~ loop.index : loop.index %}
+                <p class="num-heading">{{ indexDisplay }} <span>{{block.informationTitle}}</span></p>
+                {% if block.information %}
+                <p>{{block.information}}</p>  
+                {% endif %}
+              </div>
+            {% endif %}
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+
+    {% embed '_partials/_services/style-three.twig' %}
+      {% block wrapper %} pad-top pad-lg{% endblock %}
+      {% block copy %} pad-btm  pad-top{% endblock %}
+      {% block visual %} img-align-end  {% endblock %}
+    {% endembed %}
 
   {% endfor %}
 {% endblock %}
