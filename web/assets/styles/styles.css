@@ -724,9 +724,6 @@ nav .list-item li .dropdown-nav {
   }
 }
 @media (min-width: 64em) {
-  .num-point.side-border div {
-    width: 33.333%;
-  }
   .num-point.side-border div:nth-of-type(even) {
     border-width: 1px;
     padding-right: 2.4em;
