@@ -128,12 +128,17 @@ ul {
 .text-center{
   text-align: center;
   p{
-    @media #{$mq-medium} {
-      max-width:55vw;
-      margin:0 auto;
+    max-width:800px;
+    margin:0 auto;
+    @media #{$mq-large} {
+      max-width:50vw;
+    }
+    @media #{$mq-xlarge} {
+      max-width:45vw;
     }
   }
 }
+
 .text-right{
   text-align: right;
 }
@@ -598,12 +603,12 @@ nav {
 //style block 5
 .style-five{
   &.pad-all{
-    @media #{$mq-small}{
-      padding-bottom:0;
-    }
-    @media #{$mq-medium}{
-      padding-bottom:3%;
-    }
+    // @media #{$mq-small}{
+    //   padding-bottom:0;
+    // }
+    // @media #{$mq-medium}{
+    //   padding-bottom:3%;
+    // }
   }
 
   > .flex-wrap{
@@ -629,14 +634,22 @@ nav {
   }
 }
 
-
+.invisalign{
+  .style-five{
+    @media #{$mq-medium}{
+      .underlined-heading{
+        padding-bottom:0;
+      }
+    }
+  }
+}
 
 
 
 
 // styles five and style 7
 .num-point{
-  padding-top:$lg;
+  // padding-top:$lg;
   @media #{$mq-medium}{
     padding-top:0;
     &.half{
@@ -646,8 +659,8 @@ nav {
 
   div{
     width:100%;
-    padding-bottom:$base-font-size*2.4;
-    padding-top: 0;
+    padding-top:$base-font-size*2.4;
+    padding-bottom: 0;
     @media #{$mq-small}{
       width:50%;
       &:nth-of-type(even){
@@ -657,6 +670,11 @@ nav {
         padding-right:$base-font-size*2.4;
       }
     }
+
+    @media #{$mq-medium}{
+      padding-top:0;
+    }
+
     @media #{$mq-figma}{
       &:nth-of-type(even){
         padding-right:$base-font-size*2.4;
@@ -665,6 +683,7 @@ nav {
         padding-left:$base-font-size*2.4;
       }
     }
+
     @media #{$mq-xxlarge}{
       padding:$base-font-size*1.5;
     }
@@ -675,11 +694,14 @@ nav {
     color: $base-accent-color;
     font-size: $base-font-size*2;
     font-family: $header-font;
-    margin-bottom: $base-font-size*0.8;
+    margin-bottom: $base-font-size*0.5;
     span{
       color:$white;
     }
   }
+
+
+
 
   &.w-33{
     @media #{$mq-medium}{
@@ -702,9 +724,13 @@ nav {
     }
   }
 
+
+
+
   &.side-border{
       div{
-        padding:0 0 $base-font-size*2.4 0;
+        padding:0;
+        margin-top:$base-font-size*2;
         &:last-of-type{
           padding-bottom:0;
         }
@@ -714,8 +740,8 @@ nav {
           border-right:1px solid $accent-700;
           padding-right:$base-font-size*2.4;
           padding-left:$base-font-size*2.4;
-          margin-bottom: $base-font-size*4;
-          padding-bottom: 0;
+          // margin-bottom: $base-font-size*4;
+          // padding-bottom: 0;
         }
 
         div:nth-of-type(odd){
@@ -1046,6 +1072,9 @@ nav {
 
 .home{
   .style-five{
+    .underlined-heading{
+      padding-bottom: 0;
+    }
     h2{
       margin-bottom:$base-font-size*0.5;
     }
@@ -1119,6 +1148,7 @@ nav {
   .num-point.side-border div{
     border-width:0;
     @media #{$mq-medium}{
+      padding-top:3vw;
       margin-bottom:0;
     }
   }
@@ -1130,11 +1160,26 @@ nav {
 .digital-dentistry{
   .swiper-slide{
     img{
-      max-width:20%;
+      max-width:100px;
+    }
+    @media #{$mq-medium}{
+      img{
+        max-width:20%;
+      }
     }
   }
   .num-point .num-heading{
     color:$white;
+  }
+  .num-point div{
+    p:last-of-type{
+      margin-bottom: 0;
+    }
+  }
+  .content{
+    @media #{$mq-medium}{
+      padding-right:20px;
+    }
   }
 }
 
@@ -1184,29 +1229,43 @@ nav {
 
 .about-us{
   .num-point{
-    padding-bottom:3vw;
+    padding-top:8vw;
+    padding-bottom:8vw;
     @media #{$mq-medium}{
-
       padding-bottom:$md;
       padding-top:$md;
-  }
+    }
+    p:not(.num-heading){
+      margin-bottom: 0;
+    }
   }
   .w-25{
     div{
+      text-align: center;
       padding-left:$base-font-size*2.4;
       padding-right:$base-font-size*2.4;
+      &:first-of-type{
+        padding-top:0;
+      }
       @media #{$mq-small}{
-        padding-bottom:0;
-        margin-bottom:$base-font-size*2.4;
+        text-align: left;
         &:first-of-type{
           padding-left:0;
+          padding-top:0;
           border-right:1px solid $accent-500;
+          margin-bottom:$base-font-size*3;
         }
+        &:nth-of-type(2){
+          padding-top:0;
+        }
+
         &:nth-of-type(3){
           padding-left:0;
+          padding-top:0;
         }
 
         &:last-of-type{
+          padding-top:0;
           border-left:1px solid $accent-500;
         }
       }
@@ -1217,17 +1276,23 @@ nav {
         &:first-of-type{
           padding-left:0;
           width:22%;
+          margin-bottom:0;
+
         }
         &:nth-of-type(2){
           border-right:1px solid $accent-500;
+
         }
         &:nth-of-type(3){
           padding-left:$base-font-size*2.4;
+
         }
         &:last-of-type{
           padding-right:0;
           width:22%;
+
         }
+        
       }
     }
   }
@@ -1236,6 +1301,9 @@ nav {
   .text-center{
     .intro{
       margin-bottom:$base-font-size;
+    }
+    p:last-of-type{
+      margin-bottom: 0;
     }
   }
 
@@ -1257,9 +1325,10 @@ nav {
       padding-left:calc(6vw - 20px);
       padding-right:calc(6vw - 20px);
       justify-content: flex-start;
+      padding-bottom:calc(6vw - $base-font-size*2);
       .wrapper{
         width:calc(50% - 20px);
-        margin:0 10px
+        margin:0 10px $base-font-size*2 10px;
       }
     }
     @media #{$mq-medium} {
@@ -1289,7 +1358,6 @@ nav {
   }
 
 }
-
 
 
 
