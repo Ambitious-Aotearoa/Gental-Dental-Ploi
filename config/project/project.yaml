@@ -1,4 +1,4 @@
-dateModified: 1704849516
+dateModified: 1704945279
 email:
   fromEmail: jennifer@ambitious.co.nz
   fromName: gentledental
@@ -68,6 +68,7 @@ meta:
     51c984ad-d340-474b-ac78-9ebd2646f21a: 'Gentle Braces' # Gentle Braces
     52be9314-c27e-4f0e-8ebe-4c4393ca4210: Information # Information
     53e77d06-163d-4658-88fb-05be3873089b: 'General Title' # General Title
+    62a9acf3-c346-4a58-a199-9b7e04e204bb: 'Information Points' # Information Points
     65f491e7-0041-45dd-b19d-d53956e2cdd5: 'Style One Intro' # Style One Intro
     77d908c2-264d-4aff-9094-d72feb9be2ad: 'What to expect image ' # What to expect image 
     83e14727-f47c-4dcd-9d83-40fb787c7654: gentledental # gentledental
@@ -89,6 +90,7 @@ meta:
     1856c310-64df-4909-811b-e5626d7f5d53: 'Dental Crowns' # Dental Crowns
     2184b1b9-24d8-494b-9f2a-04e18970a142: 'General Images' # General Images
     2739eb26-b42d-4d73-a18f-db8129fb8d68: 'Info Title' # Info Title
+    2894c14f-2a7a-4c2a-ae25-3cdd91d16ca2: 'Location Booking Link' # Location Booking Link
     3362dad8-dbcf-4b25-9742-be0c95ac388c: Services # Services
     4503af49-dbfd-44e2-b013-c487224ab8b9: 'Exam & X-ray' # Exam & X-ray
     6559a804-b843-4bb6-bca5-e1ec814c419e: Simple # Simple
@@ -100,6 +102,7 @@ meta:
     55360e20-c905-4ab8-8fe7-605d96e419c6: 'Information Points' # Information Points
     55861a05-5a37-4493-99d8-b2376473b946: 'Slider One Matrix' # Slider One Matrix
     76557e3e-f62b-49ba-a346-41bfbc961d37: 'Cosmetic Dentistry' # Cosmetic Dentistry
+    80114a7c-1b2f-43ce-8bc8-fb9e3b364693: 'Location Main Text' # Location Main Text
     486804e2-2852-455e-8538-94ed3c5220cb: Fillings # Fillings
     678567e8-7ba0-4a2c-8f98-5e1811aff168: 'Teeth Whitening' # Teeth Whitening
     6494302b-0e12-4f9d-9edb-4e0069a82e40: 'Contact Us' # Contact Us
@@ -132,16 +135,19 @@ meta:
     c183bb56-42dd-4a59-b70b-0d40b9d2a72f: 'Slider Two Matrix' # Slider Two Matrix
     c22979d9-6eb8-4f37-9a36-a616abd12bda: 'Children’s Dentistry' # Children’s Dentistry
     c69928ed-19bc-4644-aa8d-1e98785c6de0: 'General Text' # General Text
+    cd0aa182-fd17-4b21-a799-d0ba8866da3e: 'Location Name' # Location Name
     cd63c26e-303f-482d-a135-a7b3de15de87: 'Info Image' # Info Image
     d0007008-5070-47e4-ad89-d88491ce25e9: 'Oral Health Tips ' # Oral Health Tips 
     d6c19b68-5c18-490f-916f-58129c74e6fd: 'Information Points' # Information Points
     d7f05bf0-5592-428f-ae47-3a27c9f7cf39: 'Style Three Text' # Style Three Text
+    d24d2997-7a6b-4ef3-8211-0343f1a406b3: 'Location Address' # Location Address
     d88c0bdb-7982-450b-8508-48e17babd6f2: 'Dental Implants' # Dental Implants
     d89ae37b-0b78-4516-9204-5f3145b063d4: 'Services Pages' # Services Pages
     d96a4586-acce-4fa1-a338-2f1694e2185d: 'Testimonial Title' # Testimonial Title
     d364d3db-0381-4f81-be79-155c209a7739: 'Emergency Dentist' # Emergency Dentist
     d5322f2f-3fbe-4f16-95e0-12970b48e8e0: 'Info Title' # Info Title
     d556265d-fbd8-48ff-af0b-a118334febe3: 'Digital Dentistry' # Digital Dentistry
+    d702873b-a7c8-4bb1-bf9d-cf2b260d9dd0: 'Locations Matrix' # Locations Matrix
     dbd754d4-2b65-448b-9c75-ef57b823af07: Testimonials # Testimonials
     dcb1728e-5311-483d-a936-e5dd577ac435: 'Information Points' # Information Points
     e002b8b3-446b-45ca-8eb2-38ef159e9919: 'Style One BG Image' # Style One BG Image
@@ -152,6 +158,7 @@ meta:
     e17d1087-9a94-4873-a162-18d74f187ea1: Images # Images
     e70e3f4c-23b4-4dfd-9ba0-c0d7a0ec3886: 'Style Two Text' # Style Two Text
     e82dbb37-5c20-480c-9edb-c8cb30603cb8: 'Style One Title' # Style One Title
+    e98c7b30-832d-4bf4-ac02-02cad1c48797: 'Location Phone' # Location Phone
     e2261ae6-7279-4b15-aeca-a29e038bde10: 'Periodontal Treatment' # Periodontal Treatment
     e6404b6f-8af5-4ce2-947d-c992dccca4cd: 'What to Expect' # What to Expect
     e671779e-74a2-4762-bd12-33f9d7407473: 'Information Points' # Information Points
@@ -162,6 +169,7 @@ meta:
     ec565f82-1fc1-404f-a28c-8534ba0fe1f6: 'Style Two Matrix' # Style Two Matrix
     ef57d1b3-6c83-4a76-aeca-460bf8d591ea: 'Style Six Title' # Style Six Title
     ef4492f8-f0eb-421f-a236-9f24da727822: 'Dental Bridges' # Dental Bridges
+    f4d2deca-1b76-43d7-bf4f-d651482944af: 'Location Title' # Location Title
     f72d8b67-4a9d-4dff-aa8b-bc044f57ae30: Information # Information
     f89c1aa7-8c8e-44f6-a609-1c87f95d517a: 'Style Three Title' # Style Three Title
     f65144ba-3668-443a-9f65-e0ae94ea878f: 'Information Points' # Information Points
