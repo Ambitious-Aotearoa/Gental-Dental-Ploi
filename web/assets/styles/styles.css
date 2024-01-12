@@ -247,13 +247,13 @@ img {
   width: 100%;
   background-repeat: no-repeat;
   background-position: 100% 80%;
-  background-size: 150%;
+  background-size: 100%;
 }
 @media (min-width: 64em) {
   .bg-img-svg {
     background-repeat: no-repeat;
     background-position: 100% 50%;
-    background-size: contain;
+    background-size: 50%;
   }
 }
 
@@ -1132,6 +1132,14 @@ nav .list-item li .dropdown-nav {
   }
   .oral-health .style-five .visual img {
     min-width: 25vw;
+  }
+}
+@media (min-width: 64em) {
+  .oral-health .num-point div {
+    padding-bottom: 3vw;
+  }
+  .oral-health .num-point div:nth-of-type(7), .oral-health .num-point div:last-of-type {
+    padding-bottom: 0;
   }
 }
 

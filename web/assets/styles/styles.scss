@@ -216,11 +216,13 @@ img {
 
 .bg-img-svg{
   width:100%;
-  @include bg-img-pos( 100% 80%, 150%);
+  @include bg-img-pos( 100% 80%, 100%);
   @media #{$mq-medium} {
-    @include bg-img-pos(100% 50%, contain);
+    @include bg-img-pos(100% 50%, 50%);
   }
 }
+
+
 
 .bg-cover{
   @include bg-img-pos(50% 50%, cover);
@@ -1220,6 +1222,17 @@ nav {
       padding-right:$md;
       img{
         min-width:25vw;
+      }
+    }
+  }
+ }
+ .num-point{
+  @media #{$mq-medium}{
+    div{
+      padding-bottom:$md;
+      &:nth-of-type(7),
+      &:last-of-type{
+        padding-bottom: 0;
       }
     }
   }

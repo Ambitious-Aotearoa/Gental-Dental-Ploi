@@ -1,4 +1,4 @@
-dateModified: 1704945279
+dateModified: 1705026699
 email:
   fromEmail: jennifer@ambitious.co.nz
   fromName: gentledental
@@ -68,6 +68,7 @@ meta:
     51c984ad-d340-474b-ac78-9ebd2646f21a: 'Gentle Braces' # Gentle Braces
     52be9314-c27e-4f0e-8ebe-4c4393ca4210: Information # Information
     53e77d06-163d-4658-88fb-05be3873089b: 'General Title' # General Title
+    54b14d4b-c86d-4d3b-b9df-d9e7d6ebf73f: 'Style Two Image' # Style Two Image
     62a9acf3-c346-4a58-a199-9b7e04e204bb: 'Information Points' # Information Points
     65f491e7-0041-45dd-b19d-d53956e2cdd5: 'Style One Intro' # Style One Intro
     77d908c2-264d-4aff-9094-d72feb9be2ad: 'What to expect image ' # What to expect image 
@@ -184,6 +185,21 @@ plugins:
     edition: standard
     enabled: true
     schemaVersion: 3.0.0.0
+  contact-form:
+    edition: standard
+    enabled: true
+    schemaVersion: 1.0.0
+    settings:
+      allowAttachments: ''
+      allowedMessageFields: null
+      prependSender: 'On behalf of'
+      prependSubject: 'New message from gentledental'
+      successFlashMessage: 'Your message has been sent.'
+      toEmail: jennifer@ambitious.co.nz
+  contact-form-honeypot:
+    edition: standard
+    enabled: true
+    schemaVersion: 1.0.0
   copy:
     edition: standard
     enabled: true
