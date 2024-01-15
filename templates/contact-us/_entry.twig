@@ -3,7 +3,10 @@
 {% set docTitle = entry.title %} 
 {% set metaDesc = entry.metaDescription %}
 {% set page = craft.entries().section('contactUs').all() %}
-
+{% block head %} 
+  {{ parent() }}
+      {% do craft.app.view.registerCssFile('@web/assets/styles/tabs.css') %}
+{% endblock %}
 
 {% block content %} 
   {% for entry in page %} 

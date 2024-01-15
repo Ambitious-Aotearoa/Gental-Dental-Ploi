@@ -2,10 +2,12 @@
 {% set bodyAttributes ={ class: "services" } %} 
 {% set docTitle = entry.title %} 
 {% set metaDesc = entry.metaDescription %}
-
 {% set page = craft.entries().section('services').all() %}
 {% set slider = craft.entries().section('home').all() %} 
-
+{% block head %} 
+  {{ parent() }}
+      {% do craft.app.view.registerCssFile('@web/assets/styles/tabs.css') %}
+{% endblock %}
 
 
 {% block content %}
