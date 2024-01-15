@@ -1,4 +1,4 @@
-dateModified: 1705351112
+dateModified: 1705352627
 email:
   fromEmail: jennifer@ambitious.co.nz
   fromName: gentledental
@@ -148,7 +148,7 @@ meta:
     d0007008-5070-47e4-ad89-d88491ce25e9: 'Oral Health Tips ' # Oral Health Tips 
     d6c19b68-5c18-490f-916f-58129c74e6fd: 'Information Points' # Information Points
     d7f05bf0-5592-428f-ae47-3a27c9f7cf39: 'Style Three Text' # Style Three Text
-    d24d2997-7a6b-4ef3-8211-0343f1a406b3: 'Location Address' # Location Address
+    d24d2997-7a6b-4ef3-8211-0343f1a406b3: 'Location Street Address' # Location Street Address
     d88c0bdb-7982-450b-8508-48e17babd6f2: 'Dental Implants' # Dental Implants
     d89ae37b-0b78-4516-9204-5f3145b063d4: 'Services Pages' # Services Pages
     d96a4586-acce-4fa1-a338-2f1694e2185d: 'Testimonial Title' # Testimonial Title
@@ -177,6 +177,7 @@ meta:
     ec565f82-1fc1-404f-a28c-8534ba0fe1f6: 'Style Two Matrix' # Style Two Matrix
     ef57d1b3-6c83-4a76-aeca-460bf8d591ea: 'Style Six Title' # Style Six Title
     ef4492f8-f0eb-421f-a236-9f24da727822: 'Dental Bridges' # Dental Bridges
+    eff72286-26a1-4eb5-aa88-a052a2ae3765: 'Location City Address' # Location City Address
     f4d2deca-1b76-43d7-bf4f-d651482944af: 'Location Title' # Location Title
     f72d8b67-4a9d-4dff-aa8b-bc044f57ae30: Information # Information
     f89c1aa7-8c8e-44f6-a609-1c87f95d517a: 'Style Three Title' # Style Three Title

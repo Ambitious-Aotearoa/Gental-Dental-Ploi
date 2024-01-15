@@ -114,7 +114,7 @@
 
 $(function () {
   $('#GDTabs').laraGemsBestResponsiveTabs({
-    break_point: 764,
+    break_point: 900,
     active_tab_index: 0,
   })
 })

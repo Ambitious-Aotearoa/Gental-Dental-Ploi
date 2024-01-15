@@ -8,7 +8,7 @@
   opacity: 1;
 }
 .GDTabs .best-responsive-tab.lgTabToggle-tab-responsive-active > .best-reponsive-tab-item > .best-reponsive-tab-item-trigger {
-  display: block;
+  display: flex;
   padding: 10px 15px;
   cursor: pointer;
 }
@@ -78,7 +78,7 @@
 .GDTabs .best-responsive-tab-contents {
   background-color: #F9FAFB;
 }
-@media (min-width: 48em) {
+@media (min-width: 900px) {
   .GDTabs .best-responsive-tab {
     padding-left: 6vw;
     padding-right: 6vw;
@@ -100,19 +100,80 @@
   }
 }
 
+.GDTabs .best-reponsive-tab-item-trigger.lgTabToggle-tab-active svg {
+  fill: #6EC1E4;
+}
+.GDTabs .best-reponsive-tab-item-trigger svg {
+  fill: #233876;
+}
 .GDTabs .flex-wrap.top {
   padding: 20px;
 }
-.GDTabs .flex-wrap.top .cont-align-end p {
+.GDTabs .flex-wrap.top .flex-wrap p:not(.title) {
   margin-bottom: 0;
 }
 .GDTabs .flex-wrap.top .bttn {
-  margin-top: 0;
+  margin-top: 1em;
 }
-.GDTabs .flex-wrap.bottom {
-  border: 1px solid #D1D5DB;
-  border-bottom-left-radius: 10px;
-  border-bottom-right-radius: 10px;
+.GDTabs .flex-wrap.top .title {
+  text-transform: uppercase;
+  color: #3f83f8;
+}
+.GDTabs .flex-wrap.top p:not(.title) {
+  margin-bottom: 0;
+}
+.GDTabs .flex-wrap.top p:not(.title) a {
+  color: #D1D5DB;
+}
+.GDTabs .flex-wrap.top p:not(.title) a:hover {
+  text-decoration: underline;
+}
+.GDTabs .flex-wrap.top .third .bttn {
+  margin-bottom: 1em;
+}
+@media (min-width: 48em) {
+  .GDTabs .flex-wrap.top .third {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 3vw;
+    padding-right: 3vw;
+  }
+}
+@media (min-width: 64em) {
+  .GDTabs .flex-wrap.top .third {
+    flex-direction: column;
+    align-items: flex-start;
+    padding-left: 0;
+  }
+}
+.GDTabs .flex-wrap.top .half {
+  padding-right: 3vw;
+}
+.GDTabs .flex-wrap.top .half div:first-of-type {
+  margin-bottom: 1em;
+}
+@media (min-width: 48em) {
+  .GDTabs .flex-wrap.top .half {
+    display: flex;
+  }
+  .GDTabs .flex-wrap.top .half div {
+    width: 50%;
+  }
+  .GDTabs .flex-wrap.top .half div:first-of-type {
+    padding-left: 3vw;
+  }
+  .GDTabs .flex-wrap.top .half div:last-of-type {
+    text-align: right;
+  }
+}
+@media (min-width: 64em) {
+  .GDTabs .flex-wrap.top .half {
+    padding-right: 0;
+  }
+  .GDTabs .flex-wrap.top .half div:last-of-type {
+    text-align: left;
+  }
 }
 .GDTabs .flex-wrap.bottom .third {
   background-color: #f3f4f6;
@@ -123,16 +184,6 @@
 .GDTabs .flex-wrap.bottom .third div .title {
   text-transform: uppercase;
   color: #a4cafe;
-}
-.GDTabs .flex-wrap.bottom .third div p:not(.title) {
-  margin-bottom: 0;
-  font-family: "Recoleta", sans-serif;
-}
-.GDTabs .flex-wrap.bottom .third div p:not(.title) a {
-  color: #233876;
-}
-.GDTabs .flex-wrap.bottom .third div p:not(.title) a:hover {
-  text-decoration: underline;
 }
 .GDTabs .flex-wrap.bottom .half {
   padding: 20px;

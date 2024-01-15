@@ -55,13 +55,25 @@ fieldLayouts:
             width: 100
           -
             elementCondition: null
-            fieldUid: d24d2997-7a6b-4ef3-8211-0343f1a406b3 # Location Address
+            fieldUid: d24d2997-7a6b-4ef3-8211-0343f1a406b3 # Location Street Address
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
             uid: 250c6e1a-9c57-48a1-8240-e47518ac6cce
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: eff72286-26a1-4eb5-aa88-a052a2ae3765 # Location City Address
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 7f207ce0-ade0-4bec-bb90-7aab2b6e4a8d
             userCondition: null
             warning: null
             width: 100
@@ -364,13 +376,13 @@ fields:
     translationKeyFormat: null
     translationMethod: none
     type: craft\fields\PlainText
-  d24d2997-7a6b-4ef3-8211-0343f1a406b3: # Location Address
+  d24d2997-7a6b-4ef3-8211-0343f1a406b3: # Location Street Address
     columnSuffix: denltagk
     contentColumnType: text
     fieldGroup: null
     handle: locationAddress
     instructions: null
-    name: 'Location Address'
+    name: 'Location Street Address'
     searchable: false
     settings:
       byteLimit: null
@@ -391,6 +403,26 @@ fields:
     handle: locationPhone
     instructions: null
     name: 'Location Phone'
+    searchable: false
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: false
+      columnType: null
+      initialRows: 4
+      multiline: false
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
+  eff72286-26a1-4eb5-aa88-a052a2ae3765: # Location City Address
+    columnSuffix: xybnnvrv
+    contentColumnType: text
+    fieldGroup: null
+    handle: locationCityAddress
+    instructions: null
+    name: 'Location City Address'
     searchable: false
     settings:
       byteLimit: null

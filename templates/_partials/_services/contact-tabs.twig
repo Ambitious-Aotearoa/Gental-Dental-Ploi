@@ -13,7 +13,9 @@
       {% for block in entry.locationsMatrix %}
         {% if block.type == 'informationPoints' %}
 		      <div data-target-index="{{ forloop.counter0 }}">
+
           {% include '_partials/location-icon.svg' %}
+          
           {% if block.locationName %}{{block.locationName}}{% endif %}
           </div>
         {% endif %}
@@ -30,41 +32,47 @@
 		    <div class="best-responsive-tab-content" role="tabpanel">
           <div class="bg-900 flex-wrap dark top">
 
-            <div class="half">
-              {% if block.locationName %}
-                <p>{{block.locationName}}</p>
-              {% endif %}
+            <div class="third">
+                  {% if block.locationName %}
+                    <h3>{{block.locationName}}</h3>
+                  {% endif %}
 
-            {% embed '_partials/button.twig' %} 
-              {% block url %} 
-                {% if block.locationBookingLink %}
-                  {{block.locationBookingLink }} target="_blank"
-                {% endif %} 
-              {% endblock %} 
+                {% embed '_partials/button.twig' %} 
+                  {% block url %} 
+                    {% if block.locationBookingLink %}
+                      {{block.locationBookingLink }} target="_blank"
+                    {% endif %} 
+                  {% endblock %} 
 
-              {% block title %} 
-                {% if block.locationTitle %}
-                  {{block.locationTitle }}
-                {% endif %} 
-              {% endblock %} 
-            {% endembed %}
+                  {% block title %} 
+                    {% if block.locationTitle %}
+                      {{block.locationTitle }}
+                    {% endif %} 
+                  {% endblock %} 
+                {% endembed %}
             </div>
 
-            <div class="half cont-align-end">
+            <div class="half">
               <div>
                 <p class="title">Our location</p>
                 {% if block.locationAddress %}
                   <p>{{block.locationAddress}}</p>
                 {% endif %}
+                {% if block.locationCityAddress %}
+                  <p>{{block.locationCityAddress}}</p>
+                {% endif %}
+              </div>
 
+              <div>
                 {% if block.locationPhone %}
-                  <p>Phone: 
+                   <p class="title">Contact</p>
+                  <p>
                     <a href="tel:{% if block.phoneClickToCall %}{{block.phoneClickToCall}} {% endif %}">{{block.locationPhone}}</a>
                   </p>
                 {% endif %}
 
                 {% if block.locationEmail %}
-                <p>Email: 
+                <p>
                     <a href="mailto:{{block.locationEmail}}">{{block.locationEmail}}</a>
                   </p>
                 {% endif %}
