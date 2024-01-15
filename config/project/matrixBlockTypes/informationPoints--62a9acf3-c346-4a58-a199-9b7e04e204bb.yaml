@@ -67,6 +67,18 @@ fieldLayouts:
             width: 100
           -
             elementCondition: null
+            fieldUid: 43412b10-aa0a-40c0-a898-e63b68baed11 # Location Email
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 6278dc9f-10f5-4ff0-baee-d8e02a5ceabc
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
             fieldUid: e98c7b30-832d-4bf4-ac02-02cad1c48797 # Location Phone
             instructions: null
             label: null
@@ -77,10 +89,189 @@ fieldLayouts:
             userCondition: null
             warning: null
             width: 100
+          -
+            elementCondition: null
+            fieldUid: 14345bfb-9b9b-49ef-9d81-513c55c551b8 # Phone Click to Call
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: e86d051d-b9b6-4361-99c1-48a27b5c8e16
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 85e48b7c-2acd-454e-8166-bd788d3317fb # Location Hours
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: d19c13f6-0ba1-4e1c-a2fe-1de44abb49a6
+            userCondition: null
+            warning: null
+            width: 100
         name: Content
         uid: 6386004b-b46e-4262-8aa3-f97bcc581ea2
         userCondition: null
 fields:
+  85e48b7c-2acd-454e-8166-bd788d3317fb: # Location Hours
+    columnSuffix: fniqgjvo
+    contentColumnType: text
+    fieldGroup: null
+    handle: locationHours
+    instructions: null
+    name: 'Location Hours'
+    searchable: false
+    settings:
+      addRowLabel: 'Add a row'
+      columnType: text
+      columns:
+        __assoc__:
+          -
+            - col1
+            -
+              __assoc__:
+                -
+                  - heading
+                  - Monday
+                -
+                  - handle
+                  - monday
+                -
+                  - width
+                  - ''
+                -
+                  - type
+                  - singleline
+          -
+            - col2
+            -
+              __assoc__:
+                -
+                  - heading
+                  - Tuesday
+                -
+                  - handle
+                  - tuesday
+                -
+                  - width
+                  - ''
+                -
+                  - type
+                  - singleline
+          -
+            - col3
+            -
+              __assoc__:
+                -
+                  - heading
+                  - Wednesday
+                -
+                  - handle
+                  - wednesday
+                -
+                  - width
+                  - ''
+                -
+                  - type
+                  - singleline
+          -
+            - col4
+            -
+              __assoc__:
+                -
+                  - heading
+                  - Thursday
+                -
+                  - handle
+                  - thursday
+                -
+                  - width
+                  - ''
+                -
+                  - type
+                  - singleline
+          -
+            - col5
+            -
+              __assoc__:
+                -
+                  - heading
+                  - Friday
+                -
+                  - handle
+                  - friday
+                -
+                  - width
+                  - ''
+                -
+                  - type
+                  - singleline
+          -
+            - col6
+            -
+              __assoc__:
+                -
+                  - heading
+                  - Saturday
+                -
+                  - handle
+                  - saturday
+                -
+                  - width
+                  - ''
+                -
+                  - type
+                  - singleline
+          -
+            - col7
+            -
+              __assoc__:
+                -
+                  - heading
+                  - Sunday
+                -
+                  - handle
+                  - sunday
+                -
+                  - width
+                  - ''
+                -
+                  - type
+                  - singleline
+      defaults:
+        -
+          __assoc__:
+            -
+              - col1
+              - ''
+            -
+              - col2
+              - ''
+            -
+              - col3
+              - ''
+            -
+              - col4
+              - ''
+            -
+              - col5
+              - ''
+            -
+              - col6
+              - ''
+            -
+              - col7
+              - ''
+      maxRows: null
+      minRows: null
+      staticRows: false
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\Table
   2894c14f-2a7a-4c2a-ae25-3cdd91d16ca2: # Location Booking Link
     columnSuffix: mgqxdicx
     contentColumnType: string(255)
@@ -96,6 +287,39 @@ fields:
     translationKeyFormat: null
     translationMethod: none
     type: craft\fields\Url
+  14345bfb-9b9b-49ef-9d81-513c55c551b8: # Phone Click to Call
+    columnSuffix: afafonrh
+    contentColumnType: text
+    fieldGroup: null
+    handle: phoneClickToCall
+    instructions: null
+    name: 'Phone Click to Call'
+    searchable: false
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: false
+      columnType: null
+      initialRows: 4
+      multiline: false
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
+  43412b10-aa0a-40c0-a898-e63b68baed11: # Location Email
+    columnSuffix: xidghdrm
+    contentColumnType: string
+    fieldGroup: null
+    handle: locationEmail
+    instructions: null
+    name: 'Location Email'
+    searchable: false
+    settings:
+      placeholder: null
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\Email
   80114a7c-1b2f-43ce-8bc8-fb9e3b364693: # Location Main Text
     columnSuffix: tajvommm
     contentColumnType: text

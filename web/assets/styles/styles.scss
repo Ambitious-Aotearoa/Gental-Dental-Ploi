@@ -1187,6 +1187,9 @@ nav {
 
 
 .services{
+  .style-one{
+    background-size:100%;
+  }
   .border-top{
     padding-top:$base-font-size*2;
     border-top:1px solid $light-grey
@@ -1290,7 +1293,6 @@ nav {
           padding-left:0;
           width:22%;
           margin-bottom:0;
-
         }
         &:nth-of-type(2){
           border-right:1px solid $accent-500;
@@ -1303,9 +1305,7 @@ nav {
         &:last-of-type{
           padding-right:0;
           width:22%;
-
         }
-        
       }
     }
   }
@@ -1454,123 +1454,152 @@ nav {
 
 
 
+.contact-us{
+  .GDTabs .best-responsive-tab,
+  .style-one{
+    background-color: $accent-800;
+    background-size: 100%;
+    img{
+      margin-top:$base-font-size*2;
+      margin-bottom:-$base-font-size;
+    }
+    .intro{
 
-//************************* tabs
-// .best-responsive-tab,
-// .best-responsive-tab * {
-//     box-sizing: border-box;
-// }
-.best-responsive-tab:not(.init),
-.best-responsive-tab-contents:not(.init) {
-    opacity: 0;
-    visibility: hidden;
-}
-.best-responsive-tab.init,
-.best-responsive-tab-contents.init {
-    opacity: 1;
-}
-
-// .best-responsive-tab.lgTabToggle-tab-responsive-active > .best-reponsive-tab-item {
-//     display: block;
-
-// }
-.best-responsive-tab.lgTabToggle-tab-responsive-active > .best-reponsive-tab-item > .best-reponsive-tab-item-trigger {
-    display: block;
-    padding: 10px 15px;
-    cursor: pointer;
-}
-
-
-.best-responsive-tab.lgTabToggle-tab-responsive-active > .best-reponsive-tab-item > .best-reponsive-tab-item-trigger.lgTabToggle-tab-active,
-.best-responsive-tab.lgTabToggle-tab-responsive-active > .best-reponsive-tab-item > .best-reponsive-tab-item-trigger:hover {
-    color: #fff;
-}
-.best-responsive-tab.lgTabToggle-tab-responsive-active > .best-reponsive-tab-item > .best-reponsive-tab-item-trigger.lgTabToggle-tab-active{
-  background-color: $accent-900;
-}
-
-
-
-.best-responsive-tab.lgTabToggle-tab-responsive-active > .best-reponsive-tab-item > .best-reponsive-tab-item-content-triggerer:not(.lgTabToggle-tab-content-active) {
-    display: none;
-}
-.best-responsive-tab > .best-reponsive-tab-item > .best-reponsive-tab-item-content-triggerer {
-    // padding: 10px 15px;
-    background-color: $accent-100;
-}
-.best-responsive-tab > .best-reponsive-tab-item:last-of-type > .best-reponsive-tab-item-content-triggerer {
-    border-bottom-color: #ddd;
-}
-.best-responsive-tab:not(.lgTabToggle-tab-responsive-active) {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    width: 100%;
-}
-.best-responsive-tab:not(.lgTabToggle-tab-responsive-active) > .best-reponsive-tab-item > .best-reponsive-tab-item-trigger {
-    display: block;
-    padding: 10px 15px;
-    cursor: pointer;
-}
-
-.best-responsive-tab:not(.lgTabToggle-tab-responsive-active) > .best-reponsive-tab-item > .best-reponsive-tab-item-trigger:hover,
-.best-responsive-tab:not(.lgTabToggle-tab-responsive-active) > .best-reponsive-tab-item > .best-reponsive-tab-item-trigger.lgTabToggle-tab-active {
-    background: $accent-900;
-    color: #fff;
-    border-top-left-radius: 10px;
-    border-top-right-radius: 10px;
-}
-
-.best-responsive-tab:not(.lgTabToggle-tab-responsive-active) > .best-reponsive-tab-item > .best-reponsive-tab-item-content-triggerer {
-    display: none;
-}
-.best-responsive-tab-contents:not(.lgTabToggle-tab-responsive-active) {
-    display: block;
-}
-.best-responsive-tab-contents.lgTabToggle-tab-responsive-active {
-    display: none;
-}
-.best-responsive-tab-contents:not(.lgTabToggle-tab-responsive-active) > .best-responsive-tab-content:not(.lgTabToggle-tab-content-active) {
-    display: none;
-}
-
-
-//************************* tabs  custom
-.best-responsive-tab{
-  background-color:$accent-150;
-  .best-reponsive-tab-item{
-    background-color:$accent-300;
-  }
-}
-.best-responsive-tab-contents{
-  background-color: $accent-100;
-}
-
-@media #{$mq-small}{
-  .best-responsive-tab{
-    padding-left:6vw;
-    padding-right:6vw;
-    display: flex;
-    justify-content: space-between;
-    .best-reponsive-tab-item{
-      width:100%;
-      &:first-of-type{
-        border-top-left-radius: 10px;
-      }
-      &:last-of-type{
-        border-top-right-radius: 10px;
+      margin-bottom:$base-font-size*2;
+      text-transform: uppercase;
+      p{
+        color:$accent-300;
+        margin-top:0;
       }
     }
   }
 
-  .best-responsive-tab-contents{
-    padding-left:6vw;
-    padding-right:6vw;
-
-  }
 }
 
 
+
+//************************* tabs copied code
+.GDTabs{
+  //************************* tabs
+  // .best-responsive-tab,
+  // .best-responsive-tab * {
+  //     box-sizing: border-box;
+  // }
+  .best-responsive-tab:not(.init),
+  .best-responsive-tab-contents:not(.init) {
+      opacity: 0;
+      visibility: hidden;
+  }
+  .best-responsive-tab.init,
+  .best-responsive-tab-contents.init {
+      opacity: 1;
+  }
+
+  // .best-responsive-tab.lgTabToggle-tab-responsive-active > .best-reponsive-tab-item {
+  //     display: block;
+
+  // }
+  .best-responsive-tab.lgTabToggle-tab-responsive-active > .best-reponsive-tab-item > .best-reponsive-tab-item-trigger {
+      display: block;
+      padding: 10px 15px;
+      cursor: pointer;
+  }
+
+  .best-responsive-tab.lgTabToggle-tab-responsive-active > .best-reponsive-tab-item > .best-reponsive-tab-item-trigger.lgTabToggle-tab-active,
+  .best-responsive-tab.lgTabToggle-tab-responsive-active > .best-reponsive-tab-item > .best-reponsive-tab-item-trigger:hover {
+      color: #fff;
+  }
+  .best-responsive-tab.lgTabToggle-tab-responsive-active > .best-reponsive-tab-item > .best-reponsive-tab-item-trigger.lgTabToggle-tab-active{
+    background-color: $accent-900;
+  }
+
+  .best-responsive-tab.lgTabToggle-tab-responsive-active > .best-reponsive-tab-item > .best-reponsive-tab-item-content-triggerer:not(.lgTabToggle-tab-content-active) {
+      display: none;
+  }
+  .best-responsive-tab > .best-reponsive-tab-item > .best-reponsive-tab-item-content-triggerer {
+      // padding: 10px 15px;
+      background-color: $accent-100;
+  }
+  .best-responsive-tab > .best-reponsive-tab-item:last-of-type > .best-reponsive-tab-item-content-triggerer {
+      border-bottom-color: #ddd;
+  }
+  .best-responsive-tab:not(.lgTabToggle-tab-responsive-active) {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      width: 100%;
+  }
+  .best-responsive-tab:not(.lgTabToggle-tab-responsive-active) > .best-reponsive-tab-item > .best-reponsive-tab-item-trigger {
+      display: flex;
+      padding: 10px 15px;
+      cursor: pointer;
+      svg{
+        fill:$accent-800
+      }
+  }
+
+  .best-responsive-tab:not(.lgTabToggle-tab-responsive-active) > .best-reponsive-tab-item > .best-reponsive-tab-item-trigger:hover,
+  .best-responsive-tab:not(.lgTabToggle-tab-responsive-active) > .best-reponsive-tab-item > .best-reponsive-tab-item-trigger.lgTabToggle-tab-active {
+      background: $accent-900;
+      color: #fff;
+      border-top-left-radius: 10px;
+      border-top-right-radius: 10px;
+      svg{
+        fill:#6EC1E4;
+      }
+  }
+
+  .best-responsive-tab:not(.lgTabToggle-tab-responsive-active) > .best-reponsive-tab-item > .best-reponsive-tab-item-content-triggerer {
+      display: none;
+  }
+  .best-responsive-tab-contents:not(.lgTabToggle-tab-responsive-active) {
+      display: block;
+  }
+  .best-responsive-tab-contents.lgTabToggle-tab-responsive-active {
+      display: none;
+  }
+  .best-responsive-tab-contents:not(.lgTabToggle-tab-responsive-active) > .best-responsive-tab-content:not(.lgTabToggle-tab-content-active) {
+      display: none;
+  }
+
+//************************* tabs  custom
+  .best-responsive-tab{
+    background-color:$accent-150;
+    svg{
+      width: $base-font-size*1.5;
+      margin-right:$base-font-size;
+    }
+    .best-reponsive-tab-item{
+      background-color:$accent-300;
+    }
+  }
+  .best-responsive-tab-contents{
+    background-color: $accent-100;
+  }
+
+  @media #{$mq-small}{
+    .best-responsive-tab{
+      padding-left:6vw;
+      padding-right:6vw;
+      display: flex;
+      justify-content: space-between;
+      .best-reponsive-tab-item{
+        width:100%;
+        &:first-of-type{
+          border-top-left-radius: 10px;
+        }
+        &:last-of-type{
+          border-top-right-radius: 10px;
+        }
+      }
+    }
+
+    .best-responsive-tab-contents{
+      padding-left:6vw;
+      padding-right:6vw;
+    }
+  }
+}
 //************************* tabs content custom
 .GDTabs{
   .flex-wrap{
@@ -1579,13 +1608,32 @@ nav {
       .cont-align-end p{
         margin-bottom:0
       }
+      .bttn{
+        margin-top:0;
+      }
     }
-
     &.bottom{
+      border:1px solid $light-font-color;
+      border-bottom-left-radius: 10px;
+      border-bottom-right-radius: 10px;
       .third{
         background-color:$light-grey;
         div{
           padding:20px;
+          .title{
+            text-transform: uppercase;
+            color:$accent-300;
+          }
+          p:not(.title){
+            margin-bottom:0;
+            font-family: $header-font;
+            a{
+              color:$accent-900;
+              &:hover{
+                text-decoration: underline;
+              }
+            }
+          }
         }
       }
       .half{
@@ -1597,10 +1645,63 @@ nav {
   @media #{$mq-medium}{
     .flex-wrap{
       &.top,
-      &.bottom div,
+      &.bottom .third div,
       &.bottom .half{
         padding:$md
       }
     }
   }
 }
+
+
+.contact-form{
+  margin-top:$base-font-size*2;
+  input#honeypooh{ display: none; }
+  .sr-only{
+    position:absolute;
+    left:-10000px;
+    top:auto;
+    width:1px;
+    height:1px;
+    overflow:hidden;
+  }
+
+  .form-layout{
+    padding:0;
+    div, input, textarea{
+      width:100%;
+    }
+  
+    div{
+      margin-right:$base-font-size*1.5;
+    }
+    p{
+      padding-top:$base-font-size;
+      font-weight:500;
+    }
+    textarea,
+    input{
+      padding:0 10px;
+      font-size:$base-font-size;
+      font-family: $body-font;
+      border-radius:0;
+      border-width:0;
+      background-color:transparent;
+      line-height: $base-font-size*2;
+      border-bottom: 1px solid $light-font-color;
+      &:focus-visible{
+        border-radius: 0;
+        outline-color:$light-font-color;
+      }
+    }
+  
+  
+  }
+  
+  button.bttn{
+    border-width:0;
+    background-color: transparent;
+    font-size:$base-font-size;
+  }
+}
+
