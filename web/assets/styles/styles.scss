@@ -1103,12 +1103,14 @@ nav {
     position: relative;
     overflow: hidden;
     padding:10px 0;
-    .marquee__inner {
+    .marquee__inner a {
       width: fit-content;
       display: flex;
       flex: auto;
       flex-direction: row;
-      .marquee__part{
+      color:$accent-900;
+      &:hover{color:$base-accent-color}
+       .marquee__part{
         flex-shrink: 0;
         padding: 0 4px;
         display: flex;

@@ -11,17 +11,19 @@
 
     <section class="marquee bg-100">
       <div class="marquee__inner" aria-hidden="true" ref="inner">
-        {% for i in 1..6 %}
-        <div class="marquee__part">
-              {% if entry.styleOneIntro %}
-                  <p>{{ entry.styleOneIntro }}</p>
-              {% endif %}
-              {% set imageBanner = entry.singleImage.one() %} 
-              {% if imageBanner %}
-                  <img src="{{ imageBanner.getUrl() }}" alt="{{ imageBanner.alt }}" />
-              {% endif %}
-        </div>
-        {% endfor %}
+        <a href="/payments">
+          {% for i in 1..6 %}
+            <div class="marquee__part">
+                  {% if entry.styleOneIntro %}
+                      <p>{{ entry.styleOneIntro }}</p>
+                  {% endif %}
+                  {% set imageBanner = entry.singleImage.one() %} 
+                  {% if imageBanner %}
+                      <img src="{{ imageBanner.getUrl() }}" alt="{{ imageBanner.alt }}" />
+                  {% endif %}
+            </div>
+          {% endfor %}
+          </a>
       </div>
     </section>
 

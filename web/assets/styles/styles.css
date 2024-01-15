@@ -1026,26 +1026,30 @@ nav .list-item li .dropdown-nav {
   overflow: hidden;
   padding: 10px 0;
 }
-.home .marquee .marquee__inner {
+.home .marquee .marquee__inner a {
   width: fit-content;
   display: flex;
   flex: auto;
   flex-direction: row;
+  color: #233876;
 }
-.home .marquee .marquee__inner .marquee__part {
+.home .marquee .marquee__inner a:hover {
+  color: #2cdcac;
+}
+.home .marquee .marquee__inner a .marquee__part {
   flex-shrink: 0;
   padding: 0 4px;
   display: flex;
   align-items: center;
   justify-content: space-between;
 }
-.home .marquee .marquee__inner .marquee__part p {
+.home .marquee .marquee__inner a .marquee__part p {
   font-family: "Recoleta", sans-serif;
   font-size: 1.2em;
   margin: 0;
   padding: 0 20px 0 15px;
 }
-.home .marquee .marquee__inner .marquee__part img {
+.home .marquee .marquee__inner a .marquee__part img {
   max-width: 100px;
 }
 

@@ -4,17 +4,12 @@
 {% set page = craft.entries().section('thankYou').all() %}
 
 {% block content %}
-
-            <div class="pad-all dark">
-                <p>Thanks {{ craft.app.request.getQueryParam('from') }}</p>
-                {% if craft.app.session.hasFlash('notice') %}
-                <p class="message notice">{{ craft.app.session.getFlash('notice') }}</p>
-                {% elseif craft.app.session.hasFlash('error') %}
-                    <p class="message error">{{ craft.app.session.getFlash('error') }}</p>
-                {% endif %}
-            </div>
-
-
-
-
+  <div class="pad-all dark">
+      <p>Thanks {{ craft.app.request.getQueryParam('from') }}</p>
+      {% if craft.app.session.hasFlash('notice') %}
+      <p class="message notice">{{ craft.app.session.getFlash('notice') }}</p>
+      {% elseif craft.app.session.hasFlash('error') %}
+          <p class="message error">{{ craft.app.session.getFlash('error') }}</p>
+      {% endif %}
+  </div>
 {% endblock %} 

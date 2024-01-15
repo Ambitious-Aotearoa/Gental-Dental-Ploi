@@ -1,4 +1,4 @@
-dateModified: 1705286012
+dateModified: 1705287923
 email:
   fromEmail: jennifer@ambitious.co.nz
   fromName: gentledental
@@ -207,6 +207,8 @@ plugins:
     edition: standard
     enabled: true
     schemaVersion: 1.0.0
+    settings:
+      honeypotParam: honeypooh
   copy:
     edition: standard
     enabled: true
