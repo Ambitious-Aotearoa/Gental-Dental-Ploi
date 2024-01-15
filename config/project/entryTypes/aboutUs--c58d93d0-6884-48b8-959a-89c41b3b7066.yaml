@@ -53,7 +53,7 @@ fieldLayouts:
             elementCondition: null
             fieldUid: e82dbb37-5c20-480c-9edb-c8cb30603cb8 # Style One Title
             instructions: null
-            label: null
+            label: 'Section Title'
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
@@ -65,7 +65,7 @@ fieldLayouts:
             elementCondition: null
             fieldUid: 3f0fc869-abab-4809-83cb-4804013ac713 # Style One Text
             instructions: null
-            label: null
+            label: 'Section Paragraph'
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
@@ -77,7 +77,7 @@ fieldLayouts:
             elementCondition: null
             fieldUid: 9f6531ad-88af-4137-99a6-15a7b7a9dd51 # Style One Image
             instructions: null
-            label: null
+            label: 'Main Image'
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
@@ -89,7 +89,7 @@ fieldLayouts:
             elementCondition: null
             fieldUid: e002b8b3-446b-45ca-8eb2-38ef159e9919 # Style One BG Image
             instructions: null
-            label: null
+            label: 'Background Image'
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
@@ -107,7 +107,7 @@ fieldLayouts:
             elementCondition: null
             fieldUid: 2c5804a3-422d-4a7c-8adc-bae448adb76d # USPs
             instructions: null
-            label: null
+            label: 'Unique Selling Points'
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
@@ -125,7 +125,7 @@ fieldLayouts:
             elementCondition: null
             fieldUid: 53e77d06-163d-4658-88fb-05be3873089b # General Title
             instructions: null
-            label: null
+            label: 'Section Title'
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
@@ -137,7 +137,7 @@ fieldLayouts:
             elementCondition: null
             fieldUid: 1efd98b6-0a32-41cf-8c3e-0b6cf7e61985 # Style Six Text Bold
             instructions: null
-            label: null
+            label: 'Section Bold Text'
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
@@ -149,7 +149,7 @@ fieldLayouts:
             elementCondition: null
             fieldUid: ada2559d-eaa9-4a99-8546-79c12deed182 # General Paragraph
             instructions: null
-            label: null
+            label: 'Section Paragraph'
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
@@ -161,7 +161,7 @@ fieldLayouts:
             elementCondition: null
             fieldUid: 4c18fc7f-7c51-4e3f-bd27-b71b70c6d3a6 # Group matrix
             instructions: null
-            label: null
+            label: 'Meet The Team'
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
@@ -179,7 +179,7 @@ fieldLayouts:
             elementCondition: null
             fieldUid: ac2de254-74f3-4e52-bc87-071b5dd1ada7 # Slider One Title
             instructions: null
-            label: null
+            label: 'Slider Title'
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
@@ -191,7 +191,7 @@ fieldLayouts:
             elementCondition: null
             fieldUid: c69928ed-19bc-4644-aa8d-1e98785c6de0 # General Text
             instructions: null
-            label: null
+            label: 'Section Paragraph'
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
@@ -203,7 +203,7 @@ fieldLayouts:
             elementCondition: null
             fieldUid: 55861a05-5a37-4493-99d8-b2376473b946 # Slider One Matrix
             instructions: null
-            label: null
+            label: 'Slider Content'
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
