@@ -33,7 +33,7 @@
   background-color: #a4cafe;
 }
 .GDTabs .best-responsive-tab .best-reponsive-tab-item-trigger {
-  padding: 3vw 6vw;
+  padding: 8vw 6vw;
   display: flex;
   cursor: pointer;
 }
@@ -104,6 +104,9 @@
     padding: 0;
   }
 }
+.GDTabs .flex-wrap.top {
+  padding-bottom: 8vw;
+}
 .GDTabs .flex-wrap.top .third .bttn {
   margin-top: 1em;
   margin-bottom: 1em;
@@ -141,6 +144,9 @@
   }
 }
 @media (min-width: 64em) {
+  .GDTabs .flex-wrap.top {
+    padding-bottom: 3vw;
+  }
   .GDTabs .flex-wrap.top .half {
     padding-right: 0;
   }

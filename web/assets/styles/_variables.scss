@@ -14,8 +14,8 @@ $bp-small: 48em; // 768px
 $bp-medium: 64em; // 1024px
 $bp-large: 85.375em; // 1366px
 $bp-figma:94em;
-$bp-xlarge: 100em; // 1920px
-$bp-xxlarge: 160em; // 2560px
+$bp-xlarge: 100em; 
+$bp-xxlarge: 126em; // 2016px
 
 // Media Queries
 $mq-small: "(min-width: #{$bp-small})";

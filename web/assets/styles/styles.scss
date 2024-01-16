@@ -255,7 +255,10 @@ svg {
 
 
 .pad-all{
-  padding:$base;
+  padding:$lg $base;
+  @media #{$mq-small}{
+    padding:$base;
+  }
 }
 
 .pad-sides{
@@ -274,12 +277,17 @@ svg {
 }
 
 .pad-top{
-  padding-top: $base;
-
+  padding-top: $lg;
+  @media #{$mq-small}{
+    padding-top:$base;
+  }
 }
 
 .pad-btm{
-  padding-bottom: $base;
+  padding-bottom: $lg;
+  @media #{$mq-small}{
+    padding-bottom:$base;
+  }
 }
 
 h2.pad{
@@ -531,6 +539,8 @@ nav {
     }
   }
 }
+
+
 
 //homepage
 .slider-testimonial{
@@ -843,9 +853,9 @@ nav {
       display: flex;
       align-items: center;
       justify-content: center;
-      @media #{$mq-medium} {
-        justify-content: flex-end;
-      }
+      // @media #{$mq-medium} {
+      //   justify-content: flex-end;
+      // }
 
       &.other{
         @media #{$mq-medium} {
@@ -853,7 +863,7 @@ nav {
         } 
       }
       img{
-        max-width:65%;
+        max-width:35%;
         margin-bottom: $sm;
         @media #{$mq-small} {
           max-width:100%;
@@ -866,8 +876,7 @@ nav {
     }
 
     .text-style-one{
-      padding-left:$sm;
-      padding-right:$sm;
+      min-width:60%;
       .bttn{
         justify-content: center;
       }
@@ -875,8 +884,15 @@ nav {
         h2{
           margin-bottom:$base-font-size;
         }
-
       }
+      @media #{$mq-small}{
+        padding-left:$sm;
+        padding-right:$sm;
+      }
+      @media #{$mq-medium}{
+        min-width:33.333%;
+      }
+
     }
 
   
@@ -887,7 +903,7 @@ nav {
       div:first-of-type{
         img{
           margin-top: 20px;
-          max-width: 40%;
+          max-width: 20%;
           @media #{$mq-small} {
             max-width:100%;
           }
@@ -902,7 +918,7 @@ nav {
       justify-content: flex-end;
         img{
         
-          max-width: 50%;
+          max-width: 30%;
           @media #{$mq-small} {
             max-width:100%;
           }
@@ -916,11 +932,17 @@ nav {
 
       &.other {
         div:first-of-type{
-          justify-content: center;
+          justify-content: flex-start;
+          @media #{$mq-medium} {
+            justify-content: center;
+          }
         }
     
         div:last-of-type{
-        justify-content: center;
+          justify-content: flex-end;
+          @media #{$mq-medium} {
+            justify-content: center;
+          }
 
           img{
             margin-top: 0px;
@@ -1128,6 +1150,10 @@ nav {
       }
     }
   }
+
+  .image-color{
+    filter:grayscale(0.8)
+  }
 }
 
 .what-to-expect{
@@ -1189,8 +1215,17 @@ nav {
 
 
 .services{
+  
+  h1{
+    margin-bottom: -$base;
+  }
   .style-one{
     background-size:100%;
+    background-position: 50% 80%;
+    .text-center{
+      display:flex;
+      flex-direction: column;
+    }
   }
   .border-top{
     padding-top:$base-font-size*2;

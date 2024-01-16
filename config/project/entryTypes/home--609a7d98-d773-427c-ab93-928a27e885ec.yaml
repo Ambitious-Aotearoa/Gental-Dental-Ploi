@@ -349,6 +349,14 @@ fieldLayouts:
             userCondition: null
             warning: null
             width: 100
+          -
+            dismissible: false
+            elementCondition: null
+            style: tip
+            tip: 'To update location contact details, go to the Contact Us Entires'
+            type: craft\fieldlayoutelements\Tip
+            uid: 154f2bee-5709-4840-87e4-faa006aa2574
+            userCondition: null
         name: 'Contact Intro'
         uid: 825a9a4e-6581-49bc-a547-3359400b8b61
         userCondition: null

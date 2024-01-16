@@ -27,7 +27,7 @@ body {
   font-size: 1em;
   line-height: 1.5;
 }
-@media (min-width: 160em) {
+@media (min-width: 126em) {
   body {
     font-size: 2em;
   }
@@ -135,7 +135,7 @@ p {
   margin-top: 40px;
   font-weight: 500;
 }
-@media (min-width: 160em) {
+@media (min-width: 126em) {
   .intro p {
     margin-top: 3vw;
   }
@@ -283,7 +283,12 @@ svg {
 }
 
 .pad-all {
-  padding: 6vw;
+  padding: 8vw 6vw;
+}
+@media (min-width: 48em) {
+  .pad-all {
+    padding: 6vw;
+  }
 }
 
 .pad-sides {
@@ -300,11 +305,21 @@ svg {
 }
 
 .pad-top {
-  padding-top: 6vw;
+  padding-top: 8vw;
+}
+@media (min-width: 48em) {
+  .pad-top {
+    padding-top: 6vw;
+  }
 }
 
 .pad-btm {
-  padding-bottom: 6vw;
+  padding-bottom: 8vw;
+}
+@media (min-width: 48em) {
+  .pad-btm {
+    padding-bottom: 6vw;
+  }
 }
 
 h2.pad {
@@ -677,7 +692,7 @@ nav .list-item li .dropdown-nav {
     padding-left: 2.4em;
   }
 }
-@media (min-width: 160em) {
+@media (min-width: 126em) {
   .num-point div {
     padding: 1.5em;
   }
@@ -796,17 +811,12 @@ nav .list-item li .dropdown-nav {
   justify-content: center;
 }
 @media (min-width: 64em) {
-  .style-six .visual .img-style-one {
-    justify-content: flex-end;
-  }
-}
-@media (min-width: 64em) {
   .style-six .visual .img-style-one.other {
     justify-content: center;
   }
 }
 .style-six .visual .img-style-one img {
-  max-width: 65%;
+  max-width: 35%;
   margin-bottom: 40px;
 }
 @media (min-width: 48em) {
@@ -821,8 +831,7 @@ nav .list-item li .dropdown-nav {
   }
 }
 .style-six .visual .text-style-one {
-  padding-left: 40px;
-  padding-right: 40px;
+  min-width: 60%;
 }
 .style-six .visual .text-style-one .bttn {
   justify-content: center;
@@ -830,12 +839,23 @@ nav .list-item li .dropdown-nav {
 .style-six .visual .text-style-one .intro h2 {
   margin-bottom: 1em;
 }
+@media (min-width: 48em) {
+  .style-six .visual .text-style-one {
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+}
+@media (min-width: 64em) {
+  .style-six .visual .text-style-one {
+    min-width: 33.333%;
+  }
+}
 .style-six .visual .img-style-two div {
   display: flex;
 }
 .style-six .visual .img-style-two div:first-of-type img {
   margin-top: 20px;
-  max-width: 40%;
+  max-width: 20%;
 }
 @media (min-width: 48em) {
   .style-six .visual .img-style-two div:first-of-type img {
@@ -852,7 +872,7 @@ nav .list-item li .dropdown-nav {
   justify-content: flex-end;
 }
 .style-six .visual .img-style-two div:last-of-type img {
-  max-width: 50%;
+  max-width: 30%;
 }
 @media (min-width: 48em) {
   .style-six .visual .img-style-two div:last-of-type img {
@@ -866,10 +886,20 @@ nav .list-item li .dropdown-nav {
   }
 }
 .style-six .visual .img-style-two.other div:first-of-type {
-  justify-content: center;
+  justify-content: flex-start;
+}
+@media (min-width: 64em) {
+  .style-six .visual .img-style-two.other div:first-of-type {
+    justify-content: center;
+  }
 }
 .style-six .visual .img-style-two.other div:last-of-type {
-  justify-content: center;
+  justify-content: flex-end;
+}
+@media (min-width: 64em) {
+  .style-six .visual .img-style-two.other div:last-of-type {
+    justify-content: center;
+  }
 }
 .style-six .visual .img-style-two.other div:last-of-type img {
   margin-top: 0px;
@@ -1052,6 +1082,9 @@ nav .list-item li .dropdown-nav {
 .home .marquee .marquee__inner a .marquee__part img {
   max-width: 100px;
 }
+.home .image-color {
+  filter: grayscale(0.8);
+}
 
 .what-to-expect .style-one .half.img-align-end {
   background-color: #a4cafe;
@@ -1108,8 +1141,16 @@ nav .list-item li .dropdown-nav {
   }
 }
 
+.services h1 {
+  margin-bottom: -6vw;
+}
 .services .style-one {
   background-size: 100%;
+  background-position: 50% 80%;
+}
+.services .style-one .text-center {
+  display: flex;
+  flex-direction: column;
 }
 .services .border-top {
   padding-top: 2em;
@@ -1254,7 +1295,7 @@ nav .list-item li .dropdown-nav {
     width: calc(25% - 20px);
   }
 }
-@media (min-width: 160em) {
+@media (min-width: 126em) {
   .about-us .team .wrapper h3 {
     font-size: 1.5vw;
   }

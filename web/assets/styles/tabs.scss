@@ -44,7 +44,7 @@
     }
 
     .best-reponsive-tab-item-trigger{
-      padding:$md $base;
+      padding:$lg $base;
       display: flex;
       cursor: pointer;
     
@@ -137,6 +137,7 @@
     }
 
     &.top{
+      padding-bottom:$lg;
       .third{
         .bttn{
           margin-top:$base-font-size;
@@ -188,6 +189,7 @@
         }
       }
       @media #{$mq-medium}{
+        padding-bottom:$md;
         .half {
           padding-right: 0;
           div{
