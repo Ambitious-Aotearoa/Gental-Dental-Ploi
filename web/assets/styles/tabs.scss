@@ -14,10 +14,13 @@
       opacity: 1;
   }
 
-  .best-responsive-tab.lgTabToggle-tab-responsive-active > .best-reponsive-tab-item > .best-reponsive-tab-item-trigger {
-      display: flex;
+  .best-reponsive-tab-item-trigger{
+    padding:$base-font-size $base;
+    display: flex;
+    cursor: pointer;
+    @media #{$mq-medium}{
       padding: 10px 15px;
-      cursor: pointer;
+    }
   }
 
   .best-responsive-tab.lgTabToggle-tab-responsive-active > .best-reponsive-tab-item > .best-reponsive-tab-item-trigger.lgTabToggle-tab-active,
@@ -46,7 +49,7 @@
   }
   .best-responsive-tab:not(.lgTabToggle-tab-responsive-active) > .best-reponsive-tab-item > .best-reponsive-tab-item-trigger {
       display: flex;
-      padding: 10px 15px;
+      // padding: 10px 15px;
       cursor: pointer;
       svg{
         fill:$accent-800
@@ -119,7 +122,6 @@
 
 //************************* tabs content custom
 .GDTabs{
-
   .best-reponsive-tab-item-trigger.lgTabToggle-tab-active{
     svg{
       fill:#6EC1E4;
@@ -133,8 +135,29 @@
 
 
   .flex-wrap{
+    &.top,
+    &.bottom .half,
+    &.bottom .third{
+      padding:$base;
+    }
     &.top{
-      padding:0 $md $md;
+      padding-top:0;
+    }
+
+
+    @media #{$mq-medium}{
+      &.top,
+      &.bottom .third div,
+      &.bottom .half{
+        padding:$md
+      }
+      &.bottom .third{
+        padding:0;
+      }
+
+    }
+
+    &.top{
       .third{
         .bttn{
           margin-top:$base-font-size;
@@ -147,7 +170,7 @@
           text-transform: uppercase;
           color:$accent-500;
         }
-        padding-right:$md;
+        // padding-right:$md;
         div:first-of-type{
           margin-bottom: $base-font-size;
         }
@@ -168,16 +191,17 @@
           display: flex;
           justify-content: space-between;
           align-items: center;
-          padding-left:$md;
-          padding-right:$md;
+          // padding-left:$md;
+          // padding-right:$md;
+
         }
         .half {
           display: flex;
           div{
             width:50%;
-            &:first-of-type{
-              padding-left:$md
-            }
+            // &:first-of-type{
+            //   padding-left:$md
+            // }
           }
           div:last-of-type{
             text-align: right;
@@ -199,6 +223,7 @@
           flex-direction: column;
           align-items:flex-start;
           padding-left: 0;
+
         }
       }
       @media #{$mq-large}{
@@ -208,15 +233,11 @@
       }
     }
 
-
-
-
-
     &.bottom{
       .third{
         background-color:$light-grey;
         div{
-          padding:$md;
+          padding:$md 0;
           .title{
             text-transform: uppercase;
             color:$accent-500;
@@ -227,9 +248,6 @@
         }
       }
 
-      .half{
-        padding:20px;
-      }
       @media #{$mq-small}{
         .third{
           .hours{
@@ -248,6 +266,9 @@
         border-bottom-right-radius: 10px;
         .third{
           flex-basis:20%;
+          div{
+            padding:$md;
+          }
           .hours{
             column-count: unset;
             column-gap:0;
@@ -282,17 +303,6 @@
 
     }
   }
-
-  @media #{$mq-medium}{
-    .flex-wrap{
-      &.top,
-      &.bottom .third div,
-      &.bottom .half{
-        padding:$md
-      }
-    }
-  }
-  
 }
 
 

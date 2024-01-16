@@ -7,10 +7,15 @@
 .GDTabs .best-responsive-tab-contents.init {
   opacity: 1;
 }
-.GDTabs .best-responsive-tab.lgTabToggle-tab-responsive-active > .best-reponsive-tab-item > .best-reponsive-tab-item-trigger {
+.GDTabs .best-reponsive-tab-item-trigger {
+  padding: 1em 6vw;
   display: flex;
-  padding: 10px 15px;
   cursor: pointer;
+}
+@media (min-width: 64em) {
+  .GDTabs .best-reponsive-tab-item-trigger {
+    padding: 10px 15px;
+  }
 }
 .GDTabs .best-responsive-tab.lgTabToggle-tab-responsive-active > .best-reponsive-tab-item > .best-reponsive-tab-item-trigger.lgTabToggle-tab-active,
 .GDTabs .best-responsive-tab.lgTabToggle-tab-responsive-active > .best-reponsive-tab-item > .best-reponsive-tab-item-trigger:hover {
@@ -36,7 +41,6 @@
 }
 .GDTabs .best-responsive-tab:not(.lgTabToggle-tab-responsive-active) > .best-reponsive-tab-item > .best-reponsive-tab-item-trigger {
   display: flex;
-  padding: 10px 15px;
   cursor: pointer;
 }
 .GDTabs .best-responsive-tab:not(.lgTabToggle-tab-responsive-active) > .best-reponsive-tab-item > .best-reponsive-tab-item-trigger svg {
@@ -106,15 +110,23 @@
 .GDTabs .best-reponsive-tab-item-trigger svg {
   fill: #233876;
 }
+.GDTabs .flex-wrap.top, .GDTabs .flex-wrap.bottom .half, .GDTabs .flex-wrap.bottom .third {
+  padding: 6vw;
+}
 .GDTabs .flex-wrap.top {
-  padding: 0 3vw 3vw;
+  padding-top: 0;
+}
+@media (min-width: 64em) {
+  .GDTabs .flex-wrap.top, .GDTabs .flex-wrap.bottom .third div, .GDTabs .flex-wrap.bottom .half {
+    padding: 3vw;
+  }
+  .GDTabs .flex-wrap.bottom .third {
+    padding: 0;
+  }
 }
 .GDTabs .flex-wrap.top .third .bttn {
   margin-top: 1em;
   margin-bottom: 1em;
-}
-.GDTabs .flex-wrap.top .half {
-  padding-right: 3vw;
 }
 .GDTabs .flex-wrap.top .half .title {
   text-transform: uppercase;
@@ -137,17 +149,12 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding-left: 3vw;
-    padding-right: 3vw;
   }
   .GDTabs .flex-wrap.top .half {
     display: flex;
   }
   .GDTabs .flex-wrap.top .half div {
     width: 50%;
-  }
-  .GDTabs .flex-wrap.top .half div:first-of-type {
-    padding-left: 3vw;
   }
   .GDTabs .flex-wrap.top .half div:last-of-type {
     text-align: right;
@@ -179,7 +186,7 @@
   background-color: #f3f4f6;
 }
 .GDTabs .flex-wrap.bottom .third div {
-  padding: 3vw;
+  padding: 3vw 0;
 }
 .GDTabs .flex-wrap.bottom .third div .title {
   text-transform: uppercase;
@@ -187,9 +194,6 @@
 }
 .GDTabs .flex-wrap.bottom .third div .hours {
   padding: 0;
-}
-.GDTabs .flex-wrap.bottom .half {
-  padding: 20px;
 }
 @media (min-width: 48em) {
   .GDTabs .flex-wrap.bottom .third .hours {
@@ -206,6 +210,9 @@
   }
   .GDTabs .flex-wrap.bottom .third {
     flex-basis: 20%;
+  }
+  .GDTabs .flex-wrap.bottom .third div {
+    padding: 3vw;
   }
   .GDTabs .flex-wrap.bottom .third .hours {
     column-count: unset;
@@ -230,11 +237,6 @@
   }
   .GDTabs .flex-wrap.bottom .third .hours p span {
     text-wrap: nowrap;
-  }
-}
-@media (min-width: 64em) {
-  .GDTabs .flex-wrap.top, .GDTabs .flex-wrap.bottom .third div, .GDTabs .flex-wrap.bottom .half {
-    padding: 3vw;
   }
 }
 
