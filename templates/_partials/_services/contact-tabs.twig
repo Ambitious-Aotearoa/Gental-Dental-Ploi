@@ -15,7 +15,7 @@
 		      <div data-target-index="{{ forloop.counter0 }}">
 
           {% include '_partials/location-icon.svg' %}
-          
+
           {% if block.locationName %}{{block.locationName}}{% endif %}
           </div>
         {% endif %}
@@ -83,10 +83,11 @@
           <div class="flex-wrap bg-100 bottom">
             <div class="third">
               <img src="/uploads/images/placeholder-5.jpeg" alt="">
-              <div>
+              <div >
                 <p class="title">Our Hours</p>
 
-                  {% for row in block.locationHours %}
+              <div class="hours">
+                    {% for row in block.locationHours %}
                     <p>Monday: <span>{{ row.monday }}</span></p>
                     <p>Tuesday: <span>{{ row.tuesday }}</span></p>
                     <p>Wednesday: <span>{{ row.wednesday }}</span></p>
@@ -95,12 +96,13 @@
                     <p>Saturday: <span>{{ row.saturday }}</span></p>
                     <p>Sunday: <span>{{ row.sunday }}</span></p>
                   {% endfor %}
+              </div>
 
 
               </div>
             </div>
 
-            <div class="half">
+            <div class="half form-wrapper">
               <h3>Send us a message</h3>
               {% include '_partials/form.twig' %}
             </div>

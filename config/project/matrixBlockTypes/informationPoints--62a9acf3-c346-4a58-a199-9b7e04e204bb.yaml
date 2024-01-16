@@ -19,7 +19,7 @@ fieldLayouts:
             width: 100
           -
             elementCondition: null
-            fieldUid: f4d2deca-1b76-43d7-bf4f-d651482944af # Location Title
+            fieldUid: f4d2deca-1b76-43d7-bf4f-d651482944af # Button Wording
             instructions: null
             label: null
             required: false
@@ -38,18 +38,6 @@ fieldLayouts:
             tip: null
             type: craft\fieldlayoutelements\CustomField
             uid: e2326014-df45-4b05-a0c9-85f4710207c5
-            userCondition: null
-            warning: null
-            width: 100
-          -
-            elementCondition: null
-            fieldUid: 80114a7c-1b2f-43ce-8bc8-fb9e3b364693 # Location Main Text
-            instructions: null
-            label: null
-            required: false
-            tip: null
-            type: craft\fieldlayoutelements\CustomField
-            uid: f281f1de-21f3-456f-ba67-f5d398001add
             userCondition: null
             warning: null
             width: 100
@@ -278,7 +266,7 @@ fields:
             -
               - col7
               - ''
-      maxRows: null
+      maxRows: 1
       minRows: null
       staticRows: false
     translationKeyFormat: null
@@ -332,30 +320,6 @@ fields:
     translationKeyFormat: null
     translationMethod: none
     type: craft\fields\Email
-  80114a7c-1b2f-43ce-8bc8-fb9e3b364693: # Location Main Text
-    columnSuffix: tajvommm
-    contentColumnType: text
-    fieldGroup: null
-    handle: locationMainText
-    instructions: null
-    name: 'Location Main Text'
-    searchable: false
-    settings:
-      availableTransforms: ''
-      availableVolumes: '*'
-      ckeConfig: e4cf4cf0-9fac-4d90-a42f-2bdb6eb23e8f # Just Paragrpah
-      columnType: text
-      defaultTransform: null
-      enableSourceEditingForNonAdmins: false
-      purifierConfig: null
-      purifyHtml: true
-      showUnpermittedFiles: false
-      showUnpermittedVolumes: false
-      showWordCount: false
-      wordLimit: null
-    translationKeyFormat: null
-    translationMethod: none
-    type: craft\ckeditor\Field
   cd0aa182-fd17-4b21-a799-d0ba8866da3e: # Location Name
     columnSuffix: gxlknhce
     contentColumnType: text
@@ -436,13 +400,13 @@ fields:
     translationKeyFormat: null
     translationMethod: none
     type: craft\fields\PlainText
-  f4d2deca-1b76-43d7-bf4f-d651482944af: # Location Title
+  f4d2deca-1b76-43d7-bf4f-d651482944af: # Button Wording
     columnSuffix: pfneamdb
     contentColumnType: text
     fieldGroup: null
     handle: locationTitle
     instructions: null
-    name: 'Location Title'
+    name: 'Button Wording'
     searchable: false
     settings:
       byteLimit: null
