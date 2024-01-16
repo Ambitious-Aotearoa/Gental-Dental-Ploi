@@ -1,5 +1,5 @@
   {% set bgImg = entry.styleOneBgImage.one() %}
-    <div class="dark flex-wrap bg-img-svg style-one pad-top" style="background-image: url('{{ bgImg.getUrl() }}');">
+    <div class="dark flex-wrap bg-img-svg style-one " style="background-image: url('{{ bgImg.getUrl() }}');">
       <div class="half pad-all just-cont-between">
 
         {% if entry.styleOneTitle %}
@@ -37,7 +37,7 @@
         </div>
       </div>
 
-      <div class="half pad-sides pad-top img-align-end">
+      <div class="half pad-top img-align-end">
         {% set imageOne = entry.styleOneImage.one() %}
         {% if imageOne %}
           <img src="{{ imageOne.getUrl() }}" alt="{{ imageOne.alt}}">

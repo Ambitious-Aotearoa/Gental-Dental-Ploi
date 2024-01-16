@@ -111,7 +111,7 @@
         {% if entry.sliderOneTitle %}
         <h2>{{ entry.sliderOneTitle }}</h2>
         {% endif %}
-        <div class="pad-top">
+        <div class="pad-top flex-wrap">
           {% set image = entry.sliderOneImage.one() %} {% if image %}
           <img src="{{ image.getUrl() }}" alt="{{ image.alt }}" />
           {% endif %}
@@ -122,7 +122,7 @@
     </div>
 
     {# testimonial slider #}
-    <div class="swiper slider-testimonial bg-100 pad-btm">
+    <div class="swiper slider-testimonial bg-100 ">
       <div class="text-center intro pad-top">
         <p>Testimonials</p>
         {% if entry.styleFourTitle %}

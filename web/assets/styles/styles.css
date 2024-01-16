@@ -820,6 +820,10 @@ nav .list-item li .dropdown-nav {
     margin-bottom: 0;
   }
 }
+.style-six .visual .text-style-one {
+  padding-left: 40px;
+  padding-right: 40px;
+}
 .style-six .visual .text-style-one .bttn {
   justify-content: center;
 }
