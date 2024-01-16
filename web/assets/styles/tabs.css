@@ -7,55 +7,8 @@
 .GDTabs .best-responsive-tab-contents.init {
   opacity: 1;
 }
-.GDTabs .best-reponsive-tab-item-trigger {
-  padding: 1em 6vw;
-  display: flex;
-  cursor: pointer;
-}
-@media (min-width: 64em) {
-  .GDTabs .best-reponsive-tab-item-trigger {
-    padding: 10px 15px;
-  }
-}
-.GDTabs .best-responsive-tab.lgTabToggle-tab-responsive-active > .best-reponsive-tab-item > .best-reponsive-tab-item-trigger.lgTabToggle-tab-active,
-.GDTabs .best-responsive-tab.lgTabToggle-tab-responsive-active > .best-reponsive-tab-item > .best-reponsive-tab-item-trigger:hover {
-  color: #fff;
-}
-.GDTabs .best-responsive-tab.lgTabToggle-tab-responsive-active > .best-reponsive-tab-item > .best-reponsive-tab-item-trigger.lgTabToggle-tab-active {
-  background-color: #233876;
-}
 .GDTabs .best-responsive-tab.lgTabToggle-tab-responsive-active > .best-reponsive-tab-item > .best-reponsive-tab-item-content-triggerer:not(.lgTabToggle-tab-content-active) {
   display: none;
-}
-.GDTabs .best-responsive-tab > .best-reponsive-tab-item > .best-reponsive-tab-item-content-triggerer {
-  background-color: #F9FAFB;
-}
-.GDTabs .best-responsive-tab > .best-reponsive-tab-item:last-of-type > .best-reponsive-tab-item-content-triggerer {
-  border-bottom-color: #ddd;
-}
-.GDTabs .best-responsive-tab:not(.lgTabToggle-tab-responsive-active) {
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  width: 100%;
-}
-.GDTabs .best-responsive-tab:not(.lgTabToggle-tab-responsive-active) > .best-reponsive-tab-item > .best-reponsive-tab-item-trigger {
-  display: flex;
-  cursor: pointer;
-}
-.GDTabs .best-responsive-tab:not(.lgTabToggle-tab-responsive-active) > .best-reponsive-tab-item > .best-reponsive-tab-item-trigger svg {
-  fill: #1e429f;
-}
-.GDTabs .best-responsive-tab:not(.lgTabToggle-tab-responsive-active) > .best-reponsive-tab-item > .best-reponsive-tab-item-trigger:hover,
-.GDTabs .best-responsive-tab:not(.lgTabToggle-tab-responsive-active) > .best-reponsive-tab-item > .best-reponsive-tab-item-trigger.lgTabToggle-tab-active {
-  background: #233876;
-  color: #fff;
-  border-top-left-radius: 10px;
-  border-top-right-radius: 10px;
-}
-.GDTabs .best-responsive-tab:not(.lgTabToggle-tab-responsive-active) > .best-reponsive-tab-item > .best-reponsive-tab-item-trigger:hover svg,
-.GDTabs .best-responsive-tab:not(.lgTabToggle-tab-responsive-active) > .best-reponsive-tab-item > .best-reponsive-tab-item-trigger.lgTabToggle-tab-active svg {
-  fill: #6EC1E4;
 }
 .GDTabs .best-responsive-tab:not(.lgTabToggle-tab-responsive-active) > .best-reponsive-tab-item > .best-reponsive-tab-item-content-triggerer {
   display: none;
@@ -79,8 +32,34 @@
 .GDTabs .best-responsive-tab .best-reponsive-tab-item {
   background-color: #a4cafe;
 }
-.GDTabs .best-responsive-tab-contents {
-  background-color: #F9FAFB;
+.GDTabs .best-responsive-tab .best-reponsive-tab-item-trigger {
+  padding: 3vw 6vw;
+  display: flex;
+  cursor: pointer;
+}
+.GDTabs .best-responsive-tab .best-reponsive-tab-item-trigger.lgTabToggle-tab-active, .GDTabs .best-responsive-tab .best-reponsive-tab-item-trigger:hover {
+  color: #fff;
+}
+.GDTabs .best-responsive-tab .best-reponsive-tab-item-trigger svg {
+  fill: #233876;
+}
+.GDTabs .best-responsive-tab .best-reponsive-tab-item-trigger.lgTabToggle-tab-active {
+  background-color: #233876;
+}
+.GDTabs .best-responsive-tab .best-reponsive-tab-item-trigger.lgTabToggle-tab-active svg {
+  fill: #6EC1E4;
+}
+@media (min-width: 64em) {
+  .GDTabs .best-responsive-tab .best-reponsive-tab-item {
+    background-color: #a4cafe;
+  }
+  .GDTabs .best-responsive-tab .best-reponsive-tab-item-trigger {
+    padding: 10px 15px;
+  }
+  .GDTabs .best-responsive-tab .best-reponsive-tab-item-trigger.lgTabToggle-tab-active {
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+  }
 }
 @media (min-width: 900px) {
   .GDTabs .best-responsive-tab {
@@ -94,22 +73,23 @@
   }
   .GDTabs .best-responsive-tab .best-reponsive-tab-item:first-of-type {
     border-top-left-radius: 10px;
+    overflow: hidden;
   }
   .GDTabs .best-responsive-tab .best-reponsive-tab-item:last-of-type {
     border-top-right-radius: 10px;
+    overflow: hidden;
   }
+}
+.GDTabs .best-responsive-tab-contents {
+  background-color: #F9FAFB;
+}
+@media (min-width: 900px) {
   .GDTabs .best-responsive-tab-contents {
     padding-left: 6vw;
     padding-right: 6vw;
   }
 }
 
-.GDTabs .best-reponsive-tab-item-trigger.lgTabToggle-tab-active svg {
-  fill: #6EC1E4;
-}
-.GDTabs .best-reponsive-tab-item-trigger svg {
-  fill: #233876;
-}
 .GDTabs .flex-wrap.top, .GDTabs .flex-wrap.bottom .half, .GDTabs .flex-wrap.bottom .third {
   padding: 6vw;
 }
