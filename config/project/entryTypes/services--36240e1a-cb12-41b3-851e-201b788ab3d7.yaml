@@ -53,7 +53,7 @@ fieldLayouts:
             elementCondition: null
             fieldUid: e82dbb37-5c20-480c-9edb-c8cb30603cb8 # Style One Title
             instructions: null
-            label: Title
+            label: 'Section Title'
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
@@ -65,7 +65,7 @@ fieldLayouts:
             elementCondition: null
             fieldUid: 9f6531ad-88af-4137-99a6-15a7b7a9dd51 # Style One Image
             instructions: null
-            label: Image
+            label: 'Section Main Image'
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
@@ -77,7 +77,7 @@ fieldLayouts:
             elementCondition: null
             fieldUid: e002b8b3-446b-45ca-8eb2-38ef159e9919 # Style One BG Image
             instructions: null
-            label: 'Image Background'
+            label: 'Section Background Image'
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
@@ -119,12 +119,26 @@ fieldLayouts:
             dismissible: false
             elementCondition: null
             style: tip
-            tip: 'Slider content comes from Home Page slider. Edit the slider from Home Page Section Four'
+            tip: 'Slider content comes from Home Page slider. Edit the slider from Home Page, Section Four'
             type: craft\fieldlayoutelements\Tip
             uid: 3f864546-a929-4d67-b3ba-8efb72b76823
             userCondition: null
         name: 'Section Two'
         uid: 77ceb593-ae39-4df7-9873-8514e5289232
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            dismissible: false
+            elementCondition: null
+            style: tip
+            tip: 'To edit the contact details go to Entries - Contact Us'
+            type: craft\fieldlayoutelements\Tip
+            uid: ab8f40bc-f11d-427e-881c-8066b3efb7f6
+            userCondition: null
+        name: 'Location Contact Details'
+        uid: c374be44-72c3-4587-9301-05aeb27d2388
         userCondition: null
 handle: services
 hasTitleField: false
