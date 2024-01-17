@@ -657,6 +657,11 @@ nav .list-item li .dropdown-nav {
 }
 
 @media (min-width: 64em) {
+  .invisalign .style-one {
+    padding-top: 6vw;
+  }
+}
+@media (min-width: 64em) {
   .invisalign .style-five .underlined-heading {
     padding-bottom: 0;
   }

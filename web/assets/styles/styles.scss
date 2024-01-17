@@ -650,6 +650,11 @@ nav {
 }
 
 .invisalign{
+  .style-one{
+    @media #{$mq-medium}{
+      padding-top:$base;
+    }
+  }
   .style-five{
     @media #{$mq-medium}{
       .underlined-heading{
