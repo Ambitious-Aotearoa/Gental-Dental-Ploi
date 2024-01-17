@@ -117,7 +117,7 @@ fieldLayouts:
         elements:
           -
             elementCondition: null
-            fieldUid: d702873b-a7c8-4bb1-bf9d-cf2b260d9dd0 # Locations Matrix
+            fieldUid: d702873b-a7c8-4bb1-bf9d-cf2b260d9dd0 # Locations Tabs
             instructions: null
             label: null
             required: false

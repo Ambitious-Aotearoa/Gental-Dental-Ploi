@@ -1,4 +1,4 @@
-dateModified: 1705446261
+dateModified: 1705457722
 email:
   fromEmail: jennifer@ambitious.co.nz
   fromName: gentledental
@@ -49,13 +49,13 @@ meta:
     6c68f10b-f403-4152-bf72-efc2d896cf4e: 'Style Three Image' # Style Three Image
     6dc51202-5dd8-4f99-8384-a017bb20cefe: 'Dental Implants' # Dental Implants
     6e0953c4-a259-4784-bcc9-db5a53d28bf0: Information # Information
-    6ee0aae4-fbcb-47a2-b227-8e1dee4b186b: 'Style Two Text Bold' # Style Two Text Bold
+    6ee0aae4-fbcb-47a2-b227-8e1dee4b186b: 'Section Text Bold' # Section Text Bold
     7ba9f6e6-56ec-4f5a-9c3f-e7654139bd14: 'Style Seven matrix' # Style Seven matrix
     7c9457e8-e7ef-40a3-b3e1-5d46613f7fa3: 'Dental Bridges' # Dental Bridges
     7cb4e7f3-3aa9-4a1e-8b36-6d4c7dc27084: 'Information Points' # Information Points
     7d58531e-2049-4843-ace7-fa736ce740dd: 'Root Canal Therapy' # Root Canal Therapy
     8af12146-1deb-434c-b8b8-3e58025e24fe: Payments # Payments
-    8d9a31ba-d65e-493b-9959-8e5325e6a347: 'Style Two Title' # Style Two Title
+    8d9a31ba-d65e-493b-9959-8e5325e6a347: 'Section Title' # Section Title
     8e29f58e-cc00-49b7-a6c6-4b56b719e48f: 'Style Two group' # Style Two group
     9c8f2362-5366-49fe-aa97-9bffefe2770a: 'What to Expect Title' # What to Expect Title
     9d715b00-d450-4320-91a3-366dee9abad2: 'Exam & X-ray' # Exam & X-ray
@@ -68,11 +68,11 @@ meta:
     33b24ddd-2b0e-4f41-8c1c-d5660e70d157: 'Digital Dentistry' # Digital Dentistry
     42f94671-ae18-4442-99f1-31d2a19832a4: 'Children’s Dentistry' # Children’s Dentistry
     43d169b0-ea27-4c52-9908-62021354d2b3: 'WTE Other Matrix' # WTE Other Matrix
-    49d813de-a352-4603-b185-eb0db3d87c25: 'Style Two BG Image' # Style Two BG Image
+    49d813de-a352-4603-b185-eb0db3d87c25: 'Section Background Image' # Section Background Image
     51c984ad-d340-474b-ac78-9ebd2646f21a: 'Gentle Braces' # Gentle Braces
     52be9314-c27e-4f0e-8ebe-4c4393ca4210: Information # Information
     53e77d06-163d-4658-88fb-05be3873089b: 'General Title' # General Title
-    54b14d4b-c86d-4d3b-b9df-d9e7d6ebf73f: 'Style Two Image' # Style Two Image
+    54b14d4b-c86d-4d3b-b9df-d9e7d6ebf73f: 'Section Main Image' # Section Main Image
     62a9acf3-c346-4a58-a199-9b7e04e204bb: 'Information Points' # Information Points
     65f491e7-0041-45dd-b19d-d53956e2cdd5: 'Style One Intro' # Style One Intro
     77d908c2-264d-4aff-9094-d72feb9be2ad: 'What to expect image ' # What to expect image 
@@ -86,6 +86,7 @@ meta:
     94bdfa68-a6c9-4dac-b08c-e74d16020db8: 'Amalgam Removal' # Amalgam Removal
     99e67643-418f-426c-8878-bdaf710cbec4: 'Hygiene Treatment ' # Hygiene Treatment 
     117b8151-9af2-4123-8cf1-2698f54ce4eb: 'Footer Image' # Footer Image
+    316f80e3-198e-4c5c-9d2a-db404d564625: 'Location Image' # Location Image
     404bd0ae-9bda-40d1-9caa-bd3084d4579b: 'What to expect' # What to expect
     453d4f2d-1ca5-455a-adbb-78369ad20816: 'Cosmetic Dentistry' # Cosmetic Dentistry
     481b4eaa-6d7c-45b1-b40d-69cafd4d3004: 'General Button Matrix' # General Button Matrix
@@ -154,7 +155,7 @@ meta:
     d364d3db-0381-4f81-be79-155c209a7739: 'Emergency Dentist' # Emergency Dentist
     d5322f2f-3fbe-4f16-95e0-12970b48e8e0: 'Info Title' # Info Title
     d556265d-fbd8-48ff-af0b-a118334febe3: 'Digital Dentistry' # Digital Dentistry
-    d702873b-a7c8-4bb1-bf9d-cf2b260d9dd0: 'Locations Matrix' # Locations Matrix
+    d702873b-a7c8-4bb1-bf9d-cf2b260d9dd0: 'Locations Tabs' # Locations Tabs
     dbd754d4-2b65-448b-9c75-ef57b823af07: Testimonials # Testimonials
     dcb1728e-5311-483d-a936-e5dd577ac435: 'Information Points' # Information Points
     e002b8b3-446b-45ca-8eb2-38ef159e9919: 'Style One BG Image' # Style One BG Image
@@ -163,7 +164,7 @@ meta:
     e5e38de3-800c-4d63-8202-e11a579c2ffb: Fillings # Fillings
     e9fddc4a-fb16-4c1c-afc2-3807def662a8: FAQs # FAQs
     e17d1087-9a94-4873-a162-18d74f187ea1: Images # Images
-    e70e3f4c-23b4-4dfd-9ba0-c0d7a0ec3886: 'Style Two Text' # Style Two Text
+    e70e3f4c-23b4-4dfd-9ba0-c0d7a0ec3886: 'Section Text' # Section Text
     e82dbb37-5c20-480c-9edb-c8cb30603cb8: 'Style One Title' # Style One Title
     e98c7b30-832d-4bf4-ac02-02cad1c48797: 'Location Phone' # Location Phone
     e2261ae6-7279-4b15-aeca-a29e038bde10: 'Periodontal Treatment' # Periodontal Treatment

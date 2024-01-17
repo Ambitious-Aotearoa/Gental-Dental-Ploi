@@ -218,7 +218,10 @@ img {
   width:100%;
   @include bg-img-pos( 100% 80%, 100%);
   @media #{$mq-medium} {
-    @include bg-img-pos(100% 50%, 60%);
+    @include bg-img-pos(100% 70%, 60%);
+  }
+  @media #{$mq-large} {
+    @include bg-img-pos(100% 60%, 60%);
   }
 }
 
@@ -1190,7 +1193,7 @@ nav {
 .digital-dentistry{
   .swiper-slide{
     img{
-      max-width:100px;
+      max-width:50px;
     }
     @media #{$mq-medium}{
       img{
@@ -1234,6 +1237,11 @@ nav {
 }
 
 .iv-sedation{
+  .style-one{
+    @media #{$mq-medium}{
+      padding-top:$base;
+    }
+  }
   .style-five.pad-all {
     @media #{$mq-medium}{
       padding-bottom:$base;
@@ -1267,6 +1275,9 @@ nav {
   }
  }
  .num-point{
+  .num-heading{
+    color:$light-font-color;
+  }
   @media #{$mq-medium}{
     div{
       padding-bottom:$md;
@@ -1496,9 +1507,16 @@ nav {
   .style-one{
     background-color: $accent-800;
     background-size: 100%;
+    background-position:50% 80%;
+    .text-center{
+      display: flex;
+      flex-direction: column;
+    }
     img{
       margin-top:$base-font-size*2;
-      margin-bottom:-$base-font-size;
+      @media #{$mq-medium}{
+        margin-bottom:-$base-font-size;
+      }
     }
     .intro{
 

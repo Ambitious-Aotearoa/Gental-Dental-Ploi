@@ -11,7 +11,7 @@
 {% block content %} 
   {% for entry in page %} 
       {% set bgImg = entry.styleOneBgImage.one() %}
-    <div class="dark bg-img-svg style-one pad-top" style="background-image: url('{{ bgImg.getUrl() }}');">
+    <div class="dark bg-img-svg style-one " style="background-image: url('{{ bgImg.getUrl() }}');">
       <div class="pad-sides pad-top text-center">
 
         {% if entry.styleOneIntro %}

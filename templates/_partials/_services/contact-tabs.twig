@@ -82,7 +82,10 @@
 
           <div class="flex-wrap bg-100 bottom">
             <div class="third">
-              <img src="/uploads/images/placeholder-5.jpeg" alt="">
+            {% set image = block.locationImage.one() %}
+            {% if image %}
+              <img src="{{ image.getUrl() }}" alt="{{ image.alt}}">
+            {% endif %} 
               <div >
                 <p class="title">Our Hours</p>
 

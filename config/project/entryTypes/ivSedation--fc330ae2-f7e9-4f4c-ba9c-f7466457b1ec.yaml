@@ -53,7 +53,7 @@ fieldLayouts:
             elementCondition: null
             fieldUid: e82dbb37-5c20-480c-9edb-c8cb30603cb8 # Style One Title
             instructions: null
-            label: Title
+            label: 'Section Title'
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
@@ -65,7 +65,7 @@ fieldLayouts:
             elementCondition: null
             fieldUid: 3f0fc869-abab-4809-83cb-4804013ac713 # Style One Text
             instructions: null
-            label: Text
+            label: 'Section Text'
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
@@ -97,18 +97,6 @@ fieldLayouts:
             userCondition: null
             warning: null
             width: 100
-          -
-            elementCondition: null
-            fieldUid: 481b4eaa-6d7c-45b1-b40d-69cafd4d3004 # General Button Matrix
-            instructions: null
-            label: Buttons
-            required: false
-            tip: null
-            type: craft\fieldlayoutelements\CustomField
-            uid: 4ec9897a-4a99-4f5e-97ae-4a66c0d3f3b7
-            userCondition: null
-            warning: null
-            width: 100
         name: 'Section One'
         uid: 540b8d41-fb0d-4a3c-9633-600eae30d3f3
         userCondition: null
@@ -137,7 +125,7 @@ fieldLayouts:
             elementCondition: null
             fieldUid: 0d1d7575-a60d-48c6-bdbe-80c379658af8 # Style Seven title
             instructions: null
-            label: Title
+            label: 'Section Title'
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
@@ -149,7 +137,7 @@ fieldLayouts:
             elementCondition: null
             fieldUid: 0f63631d-5866-4b8e-99ec-dfc569bc73b2 # Paragraph Matrix
             instructions: null
-            label: null
+            label: 'Column Group'
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
@@ -167,7 +155,7 @@ fieldLayouts:
             elementCondition: null
             fieldUid: f89c1aa7-8c8e-44f6-a609-1c87f95d517a # Style Three Title
             instructions: null
-            label: Title
+            label: 'Section Title'
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
@@ -179,7 +167,7 @@ fieldLayouts:
             elementCondition: null
             fieldUid: 3a233f41-129b-482b-82c0-b37d9513508d # Style Three Text Bold
             instructions: null
-            label: 'Text Bold'
+            label: 'Section Text Bold'
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
@@ -191,7 +179,7 @@ fieldLayouts:
             elementCondition: null
             fieldUid: d7f05bf0-5592-428f-ae47-3a27c9f7cf39 # Style Three Text
             instructions: null
-            label: Text
+            label: 'Section Text'
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
@@ -203,7 +191,7 @@ fieldLayouts:
             elementCondition: null
             fieldUid: 6c68f10b-f403-4152-bf72-efc2d896cf4e # Style Three Image
             instructions: null
-            label: Image
+            label: 'Section Main Image'
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField

@@ -1,4 +1,4 @@
-field: d702873b-a7c8-4bb1-bf9d-cf2b260d9dd0 # Locations Matrix
+field: d702873b-a7c8-4bb1-bf9d-cf2b260d9dd0 # Locations Tabs
 fieldLayouts:
   ce02190e-42b6-4dde-9244-4a2268967d2f:
     tabs:
@@ -110,6 +110,18 @@ fieldLayouts:
             tip: null
             type: craft\fieldlayoutelements\CustomField
             uid: d19c13f6-0ba1-4e1c-a2fe-1de44abb49a6
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 316f80e3-198e-4c5c-9d2a-db404d564625 # Location Image
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: f36484a4-4624-4a28-803f-73eb40c5e63d
             userCondition: null
             warning: null
             width: 100
@@ -272,6 +284,44 @@ fields:
     translationKeyFormat: null
     translationMethod: none
     type: craft\fields\Table
+  316f80e3-198e-4c5c-9d2a-db404d564625: # Location Image
+    columnSuffix: null
+    contentColumnType: string
+    fieldGroup: null
+    handle: locationImage
+    instructions: null
+    name: 'Location Image'
+    searchable: false
+    settings:
+      allowSelfRelations: false
+      allowSubfolders: false
+      allowUploads: true
+      allowedKinds:
+        - image
+      branchLimit: null
+      defaultUploadLocationSource: 'volume:e17d1087-9a94-4873-a162-18d74f187ea1' # Images
+      defaultUploadLocationSubpath: null
+      localizeRelations: false
+      maintainHierarchy: false
+      maxRelations: 1
+      minRelations: null
+      previewMode: full
+      restrictFiles: true
+      restrictLocation: false
+      restrictedDefaultUploadSubpath: null
+      restrictedLocationSource: 'volume:e17d1087-9a94-4873-a162-18d74f187ea1' # Images
+      restrictedLocationSubpath: null
+      selectionLabel: null
+      showSiteMenu: true
+      showUnpermittedFiles: false
+      showUnpermittedVolumes: false
+      sources: '*'
+      targetSiteId: null
+      validateRelatedElements: false
+      viewMode: large
+    translationKeyFormat: null
+    translationMethod: site
+    type: craft\fields\Assets
   2894c14f-2a7a-4c2a-ae25-3cdd91d16ca2: # Location Booking Link
     columnSuffix: mgqxdicx
     contentColumnType: string(255)

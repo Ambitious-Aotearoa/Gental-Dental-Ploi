@@ -3,7 +3,7 @@ contentColumnType: string
 fieldGroup: e1a24ec9-d230-4a95-bb50-3aad81ca10d0 # Common
 handle: locationsMatrix
 instructions: null
-name: 'Locations Matrix'
+name: 'Locations Tabs'
 searchable: false
 settings:
   contentTable: '{{%matrixcontent_locationsmatrix}}'
