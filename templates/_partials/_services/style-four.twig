@@ -5,7 +5,7 @@
         {% endif %}
 
         <div class="pad-top pad-btm">
-        {% set commImgOne = servicesPages.commonImageOne.one() %}
+        {% set commImgOne = entry.commonImageOne.one() %}
           <img src="{{ commImgOne.getUrl()  }}" alt="{{commImgOne.alt}}" />
         </div>
           {% if entry.styleFourText %}

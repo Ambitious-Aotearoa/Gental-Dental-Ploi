@@ -25,7 +25,7 @@ body {
   font-family: "Sweet Sans Pro", sans-serif;
   font-weight: 400;
   font-size: 1em;
-  line-height: 1.5;
+  line-height: 1.57;
 }
 @media (min-width: 126em) {
   body {
@@ -130,7 +130,7 @@ p {
 }
 
 .intro p {
-  font-size: 1.2em;
+  font-size: 1.5em;
   line-height: 1.25;
   margin-top: 40px;
   font-weight: 500;
@@ -655,12 +655,12 @@ nav .list-item li .dropdown-nav {
     max-width: 35vw;
   }
 }
-
-@media (min-width: 64em) {
-  .invisalign .style-one {
-    padding-top: 6vw;
+@media (min-width: 94em) {
+  .style-five .max-img-one img {
+    max-width: 25vw;
   }
 }
+
 @media (min-width: 64em) {
   .invisalign .style-five .underlined-heading {
     padding-bottom: 0;
@@ -810,6 +810,7 @@ nav .list-item li .dropdown-nav {
 
 .style-six .intro p {
   margin-top: 0;
+  margin-bottom: 1em;
 }
 @media (min-width: 48em) {
   .style-six .visual {
@@ -838,7 +839,7 @@ nav .list-item li .dropdown-nav {
 }
 @media (min-width: 64em) {
   .style-six .visual .img-style-one img {
-    max-width: 65%;
+    max-width: 50%;
     margin-bottom: 0;
   }
 }
@@ -859,7 +860,7 @@ nav .list-item li .dropdown-nav {
 }
 @media (min-width: 64em) {
   .style-six .visual .text-style-one {
-    min-width: 33.333%;
+    min-width: 40%;
   }
 }
 .style-six .visual .img-style-two div {
@@ -877,7 +878,7 @@ nav .list-item li .dropdown-nav {
 @media (min-width: 64em) {
   .style-six .visual .img-style-two div:first-of-type img {
     margin-top: 0;
-    max-width: 40%;
+    max-width: 30%;
   }
 }
 .style-six .visual .img-style-two div:last-of-type {
@@ -894,7 +895,7 @@ nav .list-item li .dropdown-nav {
 @media (min-width: 64em) {
   .style-six .visual .img-style-two div:last-of-type img {
     margin-top: -40px;
-    max-width: 50%;
+    max-width: 40%;
   }
 }
 .style-six .visual .img-style-two.other div:first-of-type {
@@ -1006,16 +1007,45 @@ nav .list-item li .dropdown-nav {
   transform: rotate(-180deg);
 }
 
+.dentures .style-three,
+.amalgam .style-three,
 .dental-implants .style-three,
 .dental-crowns .style-three,
 .periodontal .style-three {
   flex-direction: column-reverse;
 }
 @media (min-width: 64em) {
+  .dentures .style-three,
+  .amalgam .style-three,
   .dental-implants .style-three,
   .dental-crowns .style-three,
   .periodontal .style-three {
     flex-direction: row;
+  }
+}
+
+@media (min-width: 64em) {
+  .dental-crowns .style-one,
+  .dental-implants .style-one,
+  .dental-bridges .style-one,
+  .dentures .style-one,
+  .veneers .style-one,
+  .fillings .style-one,
+  .braces .style-one,
+  .invisalign .style-one {
+    padding-top: 6vw;
+  }
+}
+
+@media (min-width: 85.375em) {
+  .dental-bridges .style-five .max-img-one img,
+  .exam .style-five .max-img-one img,
+  .hygiene .style-five .max-img-one img,
+  .periodontal .style-five .max-img-one img,
+  .childrens .style-five .max-img-one img,
+  .emergency .style-five .max-img-one img,
+  .dental-crowns .style-five .max-img-one img {
+    max-width: 90%;
   }
 }
 

@@ -7,7 +7,7 @@ name: 'Style Seven matrix'
 searchable: false
 settings:
   contentTable: '{{%matrixcontent_stylesevenmatrix}}'
-  maxBlocks: null
+  maxBlocks: 6
   minBlocks: null
   propagationKeyFormat: null
   propagationMethod: all

@@ -122,8 +122,8 @@ ul {
 
  p {
   margin: 0 0 $base-spacing;
-
 }
+
 
 .text-center{
   text-align: center;
@@ -144,7 +144,7 @@ ul {
 }
 
 .intro p{
-  font-size: calc($base-font-size*1.2);
+  font-size: calc($base-font-size*1.5);
   line-height: 1.25;
   margin-top:$sm;
   font-weight:500;
@@ -617,14 +617,7 @@ nav {
 
 //style block 5
 .style-five{
-  &.pad-all{
-    // @media #{$mq-small}{
-    //   padding-bottom:0;
-    // }
-    // @media #{$mq-medium}{
-    //   padding-bottom:3%;
-    // }
-  }
+
 
   > .flex-wrap{
     @media #{$mq-medium}{
@@ -646,15 +639,16 @@ nav {
       }
 
     }
+    @media #{$mq-figma} {
+      img{
+        max-width:25vw
+      }
+    }
+
   }
 }
 
 .invisalign{
-  .style-one{
-    @media #{$mq-medium}{
-      padding-top:$base;
-    }
-  }
   .style-five{
     @media #{$mq-medium}{
       .underlined-heading{
@@ -663,6 +657,8 @@ nav {
     }
   }
 }
+
+
 
 
 
@@ -848,7 +844,8 @@ nav {
 //style block 6 fillings page
 .style-six{
   .intro p{
-    margin-top:0
+    margin-top:0;
+    margin-bottom:$base-font-size;
   }
 
   .visual{
@@ -877,7 +874,7 @@ nav {
           max-width:100%;
         }
         @media #{$mq-medium} {
-          max-width:65%;
+          max-width:50%;
           margin-bottom: 0;
         }
       }
@@ -898,7 +895,8 @@ nav {
         padding-right:$sm;
       }
       @media #{$mq-medium}{
-        min-width:33.333%;
+        min-width:40%;
+        
       }
 
     }
@@ -917,7 +915,7 @@ nav {
           }
           @media #{$mq-medium} {
             margin-top: 0;
-            max-width: 40%;
+            max-width: 30%;
           }
         }
       }
@@ -932,7 +930,7 @@ nav {
           }
           @media #{$mq-medium} {
             margin-top: -40px;
-            max-width:50%;
+            max-width:40%;
           }
 
         }
@@ -1063,6 +1061,9 @@ nav {
 
 
 //******************page specifics ****************/
+
+.dentures,
+.amalgam,
 .dental-implants,
 .dental-crowns,
 .periodontal{
@@ -1070,6 +1071,38 @@ nav {
     flex-direction: column-reverse;
     @media #{$mq-medium} {
       flex-direction: row;
+    }
+  }
+}
+.dental-crowns,
+.dental-implants,
+.dental-bridges,
+.dentures,
+.veneers,
+.fillings,
+.braces,
+.invisalign{
+  .style-one{
+    @media #{$mq-medium}{
+      padding-top:$base;
+    }
+  }
+}
+
+.dental-bridges,
+.exam,
+.hygiene,
+.periodontal,
+.childrens,
+.emergency,
+.dental-crowns{
+  .style-five{
+    @media #{$mq-large}{
+      .max-img-one{
+        img{
+          max-width:90%;
+        }
+      }
     }
   }
 }

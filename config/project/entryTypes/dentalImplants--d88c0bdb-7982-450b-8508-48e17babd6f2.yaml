@@ -53,7 +53,7 @@ fieldLayouts:
             elementCondition: null
             fieldUid: e82dbb37-5c20-480c-9edb-c8cb30603cb8 # Style One Title
             instructions: null
-            label: null
+            label: 'Section Title'
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
@@ -65,7 +65,7 @@ fieldLayouts:
             elementCondition: null
             fieldUid: 3f0fc869-abab-4809-83cb-4804013ac713 # Style One Text
             instructions: null
-            label: null
+            label: 'Section Paragraph'
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
@@ -77,7 +77,7 @@ fieldLayouts:
             elementCondition: null
             fieldUid: 9f6531ad-88af-4137-99a6-15a7b7a9dd51 # Style One Image
             instructions: null
-            label: null
+            label: 'Section Main Image'
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
@@ -89,7 +89,7 @@ fieldLayouts:
             elementCondition: null
             fieldUid: e002b8b3-446b-45ca-8eb2-38ef159e9919 # Style One BG Image
             instructions: null
-            label: null
+            label: 'Section Background Image'
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
@@ -97,19 +97,7 @@ fieldLayouts:
             userCondition: null
             warning: null
             width: 100
-          -
-            elementCondition: null
-            fieldUid: 481b4eaa-6d7c-45b1-b40d-69cafd4d3004 # General Button Matrix
-            instructions: null
-            label: null
-            required: false
-            tip: null
-            type: craft\fieldlayoutelements\CustomField
-            uid: f2d9f80e-53c2-4008-ac86-aef9f4d33bef
-            userCondition: null
-            warning: null
-            width: 100
-        name: One
+        name: 'Section One'
         uid: f2cb1f86-bd40-4a10-a80f-60a8cef2f652
         userCondition: null
       -
@@ -119,7 +107,7 @@ fieldLayouts:
             elementCondition: null
             fieldUid: ec565f82-1fc1-404f-a28c-8534ba0fe1f6 # Style Two Matrix
             instructions: null
-            label: null
+            label: 'Section Group'
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
@@ -127,7 +115,7 @@ fieldLayouts:
             userCondition: null
             warning: null
             width: 100
-        name: Two
+        name: 'Section Two'
         uid: 5ad8b6c7-0685-43ca-9163-5f4de88a7d46
         userCondition: null
       -
@@ -137,7 +125,7 @@ fieldLayouts:
             elementCondition: null
             fieldUid: a4e6d74d-d154-4eeb-9700-cb668d206f43 # Style Four title
             instructions: null
-            label: null
+            label: 'Section Title'
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
@@ -147,9 +135,21 @@ fieldLayouts:
             width: 100
           -
             elementCondition: null
+            fieldUid: 32c7d1f0-b971-4de2-b8d0-d501f8c8ff25 # Common Image One
+            instructions: null
+            label: 'Section Main Image'
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 6f462ecf-e284-449d-a674-21d42a0eeed1
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
             fieldUid: 5d199612-68da-4dc7-b52f-beb7a567ab2b # Style Four Text 
             instructions: null
-            label: null
+            label: 'Section Paragraph'
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
@@ -157,7 +157,7 @@ fieldLayouts:
             userCondition: null
             warning: null
             width: 100
-        name: Four
+        name: 'Section Three'
         uid: 6fd0121f-0031-485e-ac73-a7f539cbef63
         userCondition: null
       -
@@ -167,7 +167,7 @@ fieldLayouts:
             elementCondition: null
             fieldUid: f89c1aa7-8c8e-44f6-a609-1c87f95d517a # Style Three Title
             instructions: null
-            label: null
+            label: 'Section Title'
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
@@ -179,7 +179,7 @@ fieldLayouts:
             elementCondition: null
             fieldUid: 3a233f41-129b-482b-82c0-b37d9513508d # Style Three Text Bold
             instructions: null
-            label: null
+            label: 'Section Bold Text'
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
@@ -191,7 +191,7 @@ fieldLayouts:
             elementCondition: null
             fieldUid: d7f05bf0-5592-428f-ae47-3a27c9f7cf39 # Style Three Text
             instructions: null
-            label: null
+            label: 'Section Paragraph'
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
@@ -203,7 +203,7 @@ fieldLayouts:
             elementCondition: null
             fieldUid: 6c68f10b-f403-4152-bf72-efc2d896cf4e # Style Three Image
             instructions: null
-            label: null
+            label: 'Section Main Image'
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
@@ -211,7 +211,7 @@ fieldLayouts:
             userCondition: null
             warning: null
             width: 100
-        name: Three
+        name: 'Section Four'
         uid: 46396c76-aa34-4e79-9673-4fece31ad51d
         userCondition: null
       -
@@ -221,7 +221,7 @@ fieldLayouts:
             elementCondition: null
             fieldUid: 9c8f2362-5366-49fe-aa97-9bffefe2770a # What to Expect Title
             instructions: null
-            label: null
+            label: 'Section Title'
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
@@ -233,7 +233,7 @@ fieldLayouts:
             elementCondition: null
             fieldUid: 77d908c2-264d-4aff-9094-d72feb9be2ad # What to expect image 
             instructions: null
-            label: null
+            label: 'Section Main Image'
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
@@ -245,7 +245,7 @@ fieldLayouts:
             elementCondition: null
             fieldUid: 404bd0ae-9bda-40d1-9caa-bd3084d4579b # What to expect
             instructions: null
-            label: null
+            label: 'Section Group'
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
@@ -253,7 +253,7 @@ fieldLayouts:
             userCondition: null
             warning: null
             width: 100
-        name: Five
+        name: 'Section Five'
         uid: 5a5b77cf-b827-4f5f-a426-51fc7245c510
         userCondition: null
       -
