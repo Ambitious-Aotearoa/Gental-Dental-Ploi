@@ -6,7 +6,7 @@
       <title>{{ docTitle ?? siteName }}</title>
       <meta content="width=device-width, initial-scale=1.0" name="viewport">
       <meta name="description" content="{{ metaDesc|default('Gentle Dental meta') }}">
-      <link rel="icon" href="/uploads/images/favicon.png" type="image/x-icon" />
+      {# <link rel="icon" href="/uploads/images/favicon.png" type="image/x-icon" /> #}
       <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css"/>
       {% do craft.app.view.registerCssFile('@web/assets/styles/styles.css') %}
     {% endblock %}
