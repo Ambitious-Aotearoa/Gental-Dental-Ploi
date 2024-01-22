@@ -1,4 +1,4 @@
-dateModified: 1705546745
+dateModified: 1705959864
 email:
   fromEmail: jennifer@ambitious.co.nz
   fromName: gentledental
@@ -214,6 +214,10 @@ plugins:
     edition: standard
     enabled: true
     schemaVersion: 1.0.0
+  fortrabbit-object-storage:
+    edition: standard
+    enabled: false
+    schemaVersion: '2.0'
   postmark:
     edition: standard
     enabled: true
