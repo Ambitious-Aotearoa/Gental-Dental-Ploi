@@ -64,4 +64,4 @@ sortOrder: 1
 titleTranslationKeyFormat: null
 titleTranslationMethod: site
 transformFs: ''
-transformSubpath: ''
+transformSubpath: /transforms
