@@ -172,6 +172,36 @@ fieldLayouts:
         name: 'Section Three'
         uid: 8cb1c26a-60e8-4bba-832c-b5dd74e18411
         userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 53e77d06-163d-4658-88fb-05be3873089b # General Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: bd88373b-634c-46d1-a278-cdeae708a0b6
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 61856465-fe44-4360-9757-4284f11ca307 # Article matrix
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 8ecff50c-2093-4c11-9c27-a2753ec027a5
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Section Four'
+        uid: 35e82188-7060-4d91-95a6-ce81b528b4b7
+        userCondition: null
 handle: oralHealthTips
 hasTitleField: false
 name: 'Oral Health Tips '

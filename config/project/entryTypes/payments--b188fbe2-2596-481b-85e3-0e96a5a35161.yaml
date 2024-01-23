@@ -34,6 +34,306 @@ fieldLayouts:
         name: Content
         uid: b9f7007a-d09a-4d2d-bfda-930e08b1a814
         userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: e82dbb37-5c20-480c-9edb-c8cb30603cb8 # Style One Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 97d1e9e3-2251-4d91-b5c8-3c5f9fb02abe
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: c69928ed-19bc-4644-aa8d-1e98785c6de0 # General Text
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 8c7579ee-bb49-4d6b-99a1-ae5dc4726897
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 3f0fc869-abab-4809-83cb-4804013ac713 # Style One Text
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 75dc02e4-3889-4c2a-8df7-092cd9f059db
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: e002b8b3-446b-45ca-8eb2-38ef159e9919 # Style One BG Image
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 5d35d99a-3bbc-4043-a994-33c9332735bb
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Section One'
+        uid: cbe4f1f9-b080-412d-b2f6-c95bffa88e0d
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: f89c1aa7-8c8e-44f6-a609-1c87f95d517a # Style Three Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: bbd34a42-c4f7-4cf4-b0e0-2958bea616c6
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 3a233f41-129b-482b-82c0-b37d9513508d # Style Three Text Bold
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: b94be8b7-e6ba-4f6a-b3aa-822c168ec509
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: d7f05bf0-5592-428f-ae47-3a27c9f7cf39 # Style Three Text
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 1d2d9470-573c-4276-a7e5-9d6c347dc4e2
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 6c68f10b-f403-4152-bf72-efc2d896cf4e # Style Three Image
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: c9c34323-c7ef-4c11-9ba5-3fef7c9f0d1b
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 4892c3f6-d712-47dc-a88a-68c47ffeccb6 # External Button Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 90ad6dda-b250-4511-95d4-9bb1cdcf71ae
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 2dc7d816-3880-4b54-8009-7d6134456938 # External Button Link
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 73aa8f99-c034-49d9-a687-d0d75990ec90
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Section Two'
+        uid: 86c799a1-457c-4992-8d4e-40a6453ee7e4
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 5abd7d2b-1c00-4a9b-8e22-ee8fe0abf3c9 # Single Image
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: faea35d3-11fa-48fd-9d18-f507716f4e51
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 1efd98b6-0a32-41cf-8c3e-0b6cf7e61985 # Style Six Text Bold
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: b2df380f-432b-4b68-a3f9-a62772069339
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 47434d50-7052-4bd6-ba93-3fcf9e79eb9a # Style Six Text
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 16184421-132a-4dd9-99f7-4e44dcda3530
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: b2a91915-e231-478c-a98b-785b01ed7563 # Style Six Image
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 702f4efb-83bb-468a-a262-a3c09e8da1fa
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 53e77d06-163d-4658-88fb-05be3873089b # General Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 4e5f0bb0-ad64-4b69-befc-42d8dd17a200
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: af660c92-92f2-40b4-a212-48293ee4c5c7 # Url Link
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: b05232e4-6cce-48ce-8a60-56c9b9b5e5d3
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Section Three'
+        uid: 974bd4c4-7875-4b6c-8d8d-4cea952bb4a9
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 7ca3f4e6-92ef-44d1-b6ef-74b955ada7eb # New Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 6fd54610-12e7-4362-b19e-1c92d6155e22
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 876105a7-1b99-49f7-ba13-3621866076f1 # New Bold Text
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: fdd6ac99-c0a5-4ed5-b06b-9db0b4cbf370
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 10f1127e-6d6e-4adb-9202-e604f2c29ec7 # New Paragraph
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: bb1f019f-eac8-48fc-b9d6-6960771da0fb
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: cd64a181-dbf2-4618-be74-8fbafa6dbcff # New Main Image
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 3d9efca0-79a5-491d-88b4-ae46a4ddece4
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: bd6ff484-a3e8-4c42-ac14-545320aaa5f4 # New Bg Image
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: d8523426-48a8-435e-a795-7c3674273c06
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 7ff10c66-c81e-4bcf-bc0b-c5a7c456fbf5 # New Button Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 77e13ed2-8c32-4bf1-b9ca-2818b9dbac89
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: ff4a4891-f132-484f-b172-c778e7404550 # New Url
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: bc407247-2dc7-4aa7-bef3-5c6f2d956421
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Section Four'
+        uid: 30c7b8d5-b494-47da-a340-4c0f93a64e95
+        userCondition: null
 handle: payments
 hasTitleField: false
 name: Payments

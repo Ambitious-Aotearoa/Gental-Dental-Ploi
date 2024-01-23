@@ -42,5 +42,63 @@
         </div>
       </div>
     </div>
+
+<div class="bg-50 articles">
+  <h2>
+    {% if entry.generalTitle %}
+      {{entry.generalTitle}}
+    {% endif %}
+  </h2>
+<div class="flex-wrap">
+{% for block in entry.articleMatrix %}
+{% if block.type == 'informationPoints' %}
+  <div class="wrap">
+      <p>
+        {% if block.smallText %}
+          {{block.smallText}}
+        {% endif %}
+      </p>
+      <p class="large">
+        {% if block.largeText %}
+          {{block.largeText}}
+        {% endif %}
+      </p>
+
+      <p>
+        {% if block.secondSmallText %}
+          {{block.secondSmallText}}
+        {% endif %}
+      
+      </p>
+      <div class="content">
+          {% set iconImg = block.icon.one() %}
+          {% if iconImg %}
+            <img src="{{ iconImg.getUrl() }}" alt="{{iconImg.alt}}" />
+          {% endif %}
+          <p>           
+            {% if block.information %}
+              {{block.information}}
+            {% endif %}
+          </p>
+      </div>
+      {% for linkEntry in block.buttonLink %}
+          <div class="bttn {% block class %} default {% endblock %}">
+              {% if linkEntry.title %}
+                  <a href="{{ linkEntry.url }}">
+                  <p>{{ block.buttonText }}</p>
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 21 20" fill="none">
+                    <path d="M15.8935 14.5061L15.8935 6.02087L4.1656 17.7488L2.75138 16.3346L14.4793 4.60665L5.99402 4.60665V2.60665H17.8935V14.5061L15.8935 14.5061Z" />
+                    </svg>
+                  </a>
+              {% endif %}
+          </div>
+      {% endfor %}
+  </div>
+
+{% endif %}
+{% endfor %}
+  </div>
+</div>
+
  {% endfor %}
 {% endblock %}

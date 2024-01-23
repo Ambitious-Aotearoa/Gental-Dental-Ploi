@@ -4,6 +4,173 @@
 {% set metaDesc = entry.metaDescription %}
 {% set page = craft.entries().section('payments').all() %}
 
-{% block body %}
+{% block content %} 
+  {% for entry in page %} 
 
+    {% set bgImg = entry.styleOneBgImage.one() %}
+    <div class="dark bg-img-svg style-one " style="background-image: url('{{ bgImg.getUrl() }}');">
+      <div class="pad-sides pad-top pad-btm text-center">
+        {% if entry.styleOneTitle %}
+            <h1>{{entry.styleOneTitle}}</h1>
+        {% endif %}
+
+        {% if entry.generalText %}
+            <div class="intro">
+              <p>{{entry.generalText}}</p>
+            </div>
+        {% endif %}
+
+        {% if entry.styleOneText %}
+            {{entry.styleOneText}}
+        {% endif %} 
+      </div>
+    </div>
+
+
+    <div class="flex-wrap bg-50  style-three {% block wrapper %}  {% endblock %}">
+      <div class="half pad-sides pad-btm  pad-top cont-align-end">
+        {% if entry.styleThreeTitle %}
+          <h2>{{entry.styleThreeTitle}}</h2>
+        {% endif %}
+          <div class="intro">
+          {% if entry.styleThreeTextBold %}
+            {{entry.styleThreeTextBold}}
+          {% endif %}
+        </div>
+        {% if entry.styleThreeText %}
+          {{entry.styleThreeText}}
+        {% endif %}
+        {% embed '_partials/button.twig' %} 
+            {% block url %}
+            {% if entry.externalButtonLink %}
+                  {{entry.externalButtonLink}}
+              {% endif %} 
+            {% endblock %} 
+            {% block title %} 
+                {% if entry.externalButtonTitle %}
+                  {{entry.externalButtonTitle}}
+              {% endif %} 
+             {% endblock %} 
+        {% endembed %}
+      </div>
+
+      <div class="half grow-vis  pad-sides pad-btm no-left ">
+        {% set imageThree = entry.styleThreeImage.one() %}
+        {% if imageThree %}
+          <img src="{{ imageThree.getUrl() }}" alt="{{ imageThree.alt}}">
+        {% endif %}
+      </div>
+    </div>
+
+
+
+
+
+
+  <div class="bg-100 style-six pad-all">
+      {% set image = entry.styleSixImage.all() %}
+      <div class="align-items-center text-center pad-btm">
+        <div class="pad-top flex-wrap just-cont-center-row visual">
+
+          <div class="third img-style-one other">
+            {% if image|length >= 2 %}
+            <img src="{{ image[0].getUrl() }}" alt="{{ image[0].alt }}" />
+            {% endif %}
+          </div>
+
+          <div class="text-style-one just-cont-center">
+            <div class="intro">
+              {% set imageTitle = entry.singleImage.one() %}
+              {% if imageTitle %}
+                <img src="{{ imageTitle.getUrl() }}" alt="{{ imageTitle.alt}}">
+              {% endif %}
+              
+              {% if entry.styleSixTextBold %}
+              {{ entry.styleSixTextBold }}
+              {% endif %}
+            </div>
+            {% if entry.styleSixText %}
+            {{ entry.styleSixText }}
+            {% endif %} 
+            
+        {% embed '_partials/button.twig' %} 
+            {% block url %}
+            {% if entry.urlLink %}
+                  {{entry.urlLink}}
+              {% endif %} 
+            {% endblock %} 
+            {% block title %} 
+                {% if entry.generalTitle %}
+                  {{entry.generalTitle}}
+              {% endif %} 
+             {% endblock %} 
+        {% endembed %}
+          </div>
+
+          <div class="third img-style-two other just-cont-between">
+            <div>
+              {% if image|length >= 2 %}
+              <img src="{{ image[1].getUrl() }}" alt="{{ image[1].alt }}" />
+              {% endif %}
+            </div>
+            <div>
+              {% if image|length >= 2 %}
+              <img src="{{ image[2].getUrl() }}" alt="{{ image[2].alt }}" />
+              {% endif %}
+            </div>
+          </div>
+        </div>
+    </div>
+
+      {% set image2 = entry.styleThreeImage.one() %} {% if image2 %}
+      <img class="image-color" src="{{ image2.getUrl() }}" alt="{{ image2.alt }}" />
+      {% endif %}
+  </div>
+  
+
+
+
+  <div class="style-two">
+    <div class="flex-wrap">
+      {% set bgImgTwo = entry.newBgImage.one() %}
+      
+      <div class="half pad-sides pad-top  bg-300 img-align-end bg-cover" style="background-image: url('{{ bgImgTwo.getUrl() }}');">
+        {% set imageTwo = entry.newMainImage.one() %}
+        {% if imageTwo %}
+          <img src="{{ imageTwo.getUrl() }}" alt="{{ imageTwo.alt}}">
+        {% endif %}
+      </div>
+
+      <div class="half pad-all bg-100 just-cont-center">
+        {% if entry.newTitle %}
+          <h2>{{entry.newTitle}}</h2>
+        {% endif %}
+
+        <div class="intro">
+          {% if entry.newBoldText %}
+           <p> {{entry.newBoldText}}</p>
+          {% endif %}
+        </div>
+        {% if entry.newParagraph %}
+         <p>{{entry.newParagraph}}</p> 
+        {% endif %}
+
+              {% embed '_partials/button.twig' %} 
+            {% block url %}
+            {% if entry.newUrl %}
+                  {{entry.newUrl}}'
+              {% endif %} 
+            {% endblock %} 
+            {% block title %} 
+                {% if entry.newButtonTitle %}
+                  {{entry.newButtonTitle}}
+              {% endif %} 
+             {% endblock %} 
+        {% endembed %}
+      </div>
+    </div>
+  </div>
+
+
+  {% endfor %}
 {% endblock %}

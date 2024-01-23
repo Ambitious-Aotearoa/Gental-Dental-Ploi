@@ -1,4 +1,4 @@
-dateModified: 1705959864
+dateModified: 1705976178
 email:
   fromEmail: jennifer@ambitious.co.nz
   fromName: gentledental
@@ -33,6 +33,7 @@ meta:
     2b772ce1-3c56-4bd5-a89a-dceaf3e5e8e8: Information # Information
     2c5804a3-422d-4a7c-8adc-bae448adb76d: USPs # USPs
     2d1ed3d8-c821-4adc-8e4b-91c606b26465: 'Teeth Whitening' # Teeth Whitening
+    2dc7d816-3880-4b54-8009-7d6134456938: 'External Button Link' # External Button Link
     2f022349-da09-40f0-b408-a18c8078d206: 'Page Link' # Page Link
     3a233f41-129b-482b-82c0-b37d9513508d: 'Style Three Text Bold' # Style Three Text Bold
     3a153748-38c8-484f-b564-9946e764a562: Logo # Logo
@@ -46,15 +47,21 @@ meta:
     5d199612-68da-4dc7-b52f-beb7a567ab2b: 'Style Four Text ' # Style Four Text 
     5e64048a-c6bf-4933-811f-51e93b2efbb0: 'Amalgam Removal' # Amalgam Removal
     6a400a24-b4c5-401b-ae8d-84752a7c14b6: Information # Information
+    6ace914a-416f-4ba4-873b-55c36beb89de: 'Information Points' # Information Points
     6c68f10b-f403-4152-bf72-efc2d896cf4e: 'Style Three Image' # Style Three Image
     6dc51202-5dd8-4f99-8384-a017bb20cefe: 'Dental Implants' # Dental Implants
     6e0953c4-a259-4784-bcc9-db5a53d28bf0: Information # Information
     6ee0aae4-fbcb-47a2-b227-8e1dee4b186b: 'Section Text Bold' # Section Text Bold
     7ba9f6e6-56ec-4f5a-9c3f-e7654139bd14: 'Style Seven matrix' # Style Seven matrix
+    7c504a6c-b126-4d0b-bea0-e9e8e8b1ec97: Icon # Icon
     7c9457e8-e7ef-40a3-b3e1-5d46613f7fa3: 'Dental Bridges' # Dental Bridges
+    7ca3f4e6-92ef-44d1-b6ef-74b955ada7eb: 'New Title' # New Title
     7cb4e7f3-3aa9-4a1e-8b36-6d4c7dc27084: 'Information Points' # Information Points
     7d58531e-2049-4843-ace7-fa736ce740dd: 'Root Canal Therapy' # Root Canal Therapy
+    7ff10c66-c81e-4bcf-bc0b-c5a7c456fbf5: 'New Button Title' # New Button Title
     8af12146-1deb-434c-b8b8-3e58025e24fe: Payments # Payments
+    8c54049f-51b2-4d3d-8203-b44147a1952d: 'Small text' # Small text
+    8ce62eca-8fec-4a88-bef7-1f67bb892542: 'Button text' # Button text
     8d9a31ba-d65e-493b-9959-8e5325e6a347: 'Section Title' # Section Title
     8e29f58e-cc00-49b7-a6c6-4b56b719e48f: 'Image and Content Group - Max 2' # Image and Content Group - Max 2
     9c8f2362-5366-49fe-aa97-9bffefe2770a: 'What to Expect Title' # What to Expect Title
@@ -62,6 +69,7 @@ meta:
     9e13c565-0c39-4311-9482-c7fd2e9687c5: 'IV Sedation ' # IV Sedation 
     9ef8a5e5-a9a9-4267-9b4c-00c286bae17c: 'Paragraph Matrix Large' # Paragraph Matrix Large
     9f6531ad-88af-4137-99a6-15a7b7a9dd51: 'Style One Image' # Style One Image
+    10f1127e-6d6e-4adb-9202-e604f2c29ec7: 'New Paragraph' # New Paragraph
     19b76073-df98-4d44-907f-433ea8dcc491: 'Extractions & Wisdom Teeth' # Extractions & Wisdom Teeth
     30b3c509-d7dd-4236-89ac-0c5eb8d3e1e8: Veneers # Veneers
     32c7d1f0-b971-4de2-b8d0-d501f8c8ff25: 'Common Image One' # Common Image One
@@ -100,6 +108,7 @@ meta:
     2894c14f-2a7a-4c2a-ae25-3cdd91d16ca2: 'Location Booking Link' # Location Booking Link
     3362dad8-dbcf-4b25-9742-be0c95ac388c: Services # Services
     4503af49-dbfd-44e2-b013-c487224ab8b9: 'Exam & X-ray' # Exam & X-ray
+    4892c3f6-d712-47dc-a88a-68c47ffeccb6: 'External Button Title' # External Button Title
     6559a804-b843-4bb6-bca5-e1ec814c419e: Simple # Simple
     8094ee3a-05fe-44e6-b9d3-51a6561f5be0: 'Info Title' # Info Title
     9440fb59-9a0c-4447-99cc-7650bc984f49: 'WTE Other Text' # WTE Other Text
@@ -113,11 +122,14 @@ meta:
     76557e3e-f62b-49ba-a346-41bfbc961d37: 'Cosmetic Dentistry' # Cosmetic Dentistry
     486804e2-2852-455e-8538-94ed3c5220cb: Fillings # Fillings
     678567e8-7ba0-4a2c-8f98-5e1811aff168: 'Teeth Whitening' # Teeth Whitening
+    876105a7-1b99-49f7-ba13-3621866076f1: 'New Bold Text' # New Bold Text
     6494302b-0e12-4f9d-9edb-4e0069a82e40: 'Contact Us' # Contact Us
     37057673-0304-4a8f-8fbb-d7bbb6427154: 'Button Link' # Button Link
     57989829-02c2-4417-b994-0a51afbfd3e5: 'Contact Us' # Contact Us
+    61856465-fe44-4360-9757-4284f11ca307: 'Article matrix' # Article matrix
     a1fba123-040e-4eae-8808-589c81511e3a: 'External Button Matrix' # External Button Matrix
     a4e6d74d-d154-4eeb-9700-cb668d206f43: 'Style Four title' # Style Four title
+    a432f367-b157-4ac3-82dc-a42e53d1c129: Information # Information
     a6935e00-3863-47c8-b7c9-9406f726a4d5: Testimonials # Testimonials
     abb58424-a7ba-44ae-8f21-160d31e05234: Information # Information
     ac2de254-74f3-4e52-bc87-071b5dd1ada7: 'Slider One Title' # Slider One Title
@@ -133,6 +145,8 @@ meta:
     b188fbe2-2596-481b-85e3-0e96a5a35161: Payments # Payments
     b454ab12-0bbe-435c-89a3-478f946d7408: 'Dental Crowns' # Dental Crowns
     b727dcae-b429-41a0-8818-d330b9af7c12: 'Information Points' # Information Points
+    bcad9542-f512-4326-9cbb-beb230689ffc: 'Button Link' # Button Link
+    bd6ff484-a3e8-4c42-ac14-545320aaa5f4: 'New Bg Image' # New Bg Image
     c0c99712-082d-4260-bc9d-9068d7fe6846: Dentures # Dentures
     c3ff56a2-a801-4506-86de-1a7e8be34e2d: 'Internal Page Button' # Internal Page Button
     c5b9823f-d2a1-46cc-a82e-2dc668e61646: Information # Information
@@ -143,8 +157,10 @@ meta:
     c183bb56-42dd-4a59-b70b-0d40b9d2a72f: 'Slider Two Matrix' # Slider Two Matrix
     c22979d9-6eb8-4f37-9a36-a616abd12bda: 'Children’s Dentistry' # Children’s Dentistry
     c69928ed-19bc-4644-aa8d-1e98785c6de0: 'General Text' # General Text
+    c994346d-54e3-401a-9a53-774808cb5157: 'Second Small Text' # Second Small Text
     cd0aa182-fd17-4b21-a799-d0ba8866da3e: 'Location Name' # Location Name
     cd63c26e-303f-482d-a135-a7b3de15de87: 'Info Image' # Info Image
+    cd64a181-dbf2-4618-be74-8fbafa6dbcff: 'New Main Image' # New Main Image
     d0007008-5070-47e4-ad89-d88491ce25e9: 'Oral Health Tips ' # Oral Health Tips 
     d6c19b68-5c18-490f-916f-58129c74e6fd: 'Information Points' # Information Points
     d7f05bf0-5592-428f-ae47-3a27c9f7cf39: 'Style Three Text' # Style Three Text
@@ -184,9 +200,11 @@ meta:
     f65144ba-3668-443a-9f65-e0ae94ea878f: 'Information Points' # Information Points
     f120877b-9fe9-4afe-974a-f682dc330ab5: 'Root Canal Therapy' # Root Canal Therapy
     f2048266-79ae-45cc-a519-a5e573eb03a9: 'Information Points' # Information Points
+    fa5eb863-b55a-4789-a8fd-b30753d23a31: 'Large text' # Large text
     fc330ae2-f7e9-4f4c-ba9c-f7466457b1ec: 'IV Sedation ' # IV Sedation 
     fca6705e-526c-4c70-83bc-54630efd43f2: 'Info Title' # Info Title
     fe1aa105-960c-44e6-b8e5-d4ac5970c14d: Information # Information
+    ff4a4891-f132-484f-b172-c778e7404550: 'New Url' # New Url
     ffc5a2dc-02e3-4226-92ea-68ccec164ef8: Information # Information
 plugins:
   ckeditor:

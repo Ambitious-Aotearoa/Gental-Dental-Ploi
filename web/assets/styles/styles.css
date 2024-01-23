@@ -1357,6 +1357,61 @@ nav .list-item li .dropdown-nav {
   padding-left: 3vw;
 }
 
+.oral-health .articles {
+  padding: 6vw;
+  padding-left: 3vw;
+  padding-right: 3vw;
+}
+.oral-health .articles h2 {
+  text-align: center;
+  margin-bottom: 6vw;
+}
+.oral-health .articles .wrap {
+  padding: 3vw;
+}
+.oral-health .articles p {
+  margin-bottom: 0;
+  color: #233876;
+}
+.oral-health .articles .large {
+  line-height: 1;
+  font-size: 3em;
+  font-family: "Recoleta", sans-serif;
+}
+.oral-health .articles .content {
+  margin-top: 1em;
+}
+.oral-health .articles .content img {
+  max-width: 50px;
+}
+.oral-health .articles .content p {
+  padding-top: 1em;
+}
+@media (min-width: 64em) {
+  .oral-health .articles .wrap {
+    padding: 0 3vw;
+    border-right: 1px solid #C3DDFD;
+  }
+  .oral-health .articles .wrap:last-of-type {
+    border-width: 0;
+  }
+}
+@media (min-width: 85.375em) {
+  .oral-health .articles .content {
+    display: flex;
+  }
+  .oral-health .articles .content p {
+    color: #374151;
+    padding-left: 40px;
+    padding-top: 0;
+  }
+}
+
+.payments .style-six .text-style-one img {
+  max-width: 60%;
+  margin-bottom: 2em;
+}
+
 .footer h2 {
   font-size: 8vw;
 }
