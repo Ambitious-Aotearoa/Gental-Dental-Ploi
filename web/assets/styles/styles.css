@@ -843,8 +843,12 @@ nav .list-item li .dropdown-nav {
 }
 @media (min-width: 64em) {
   .style-six .visual .img-style-one img {
-    max-width: 50%;
     margin-bottom: 0;
+  }
+}
+@media (min-width: 85.375em) {
+  .style-six .visual .img-style-one img {
+    max-width: 50%;
   }
 }
 .style-six .visual .text-style-one {
@@ -879,7 +883,7 @@ nav .list-item li .dropdown-nav {
     max-width: 100%;
   }
 }
-@media (min-width: 64em) {
+@media (min-width: 85.375em) {
   .style-six .visual .img-style-two div:first-of-type img {
     margin-top: 0;
     max-width: 30%;
@@ -926,7 +930,7 @@ nav .list-item li .dropdown-nav {
     max-width: 100%;
   }
 }
-@media (min-width: 64em) {
+@media (min-width: 85.375em) {
   .style-six .visual .img-style-two.other div:last-of-type img {
     max-width: 50%;
   }
@@ -1422,13 +1426,20 @@ nav .list-item li .dropdown-nav {
   max-width: 60%;
   margin-bottom: 2em;
 }
+@media (min-width: 48em) {
+  .payments p {
+    max-width: 60%;
+  }
+  .payments p, .payments .intro {
+    margin: 0 auto;
+  }
+  .payments .intro {
+    margin-bottom: 1em;
+  }
+}
 @media (min-width: 64em) {
   .payments .style-one h1 {
     padding-top: 3vw;
-  }
-  .payments .style-one .text-center {
-    max-width: 60%;
-    margin: 0 auto;
   }
   .payments .style-two .flex-it {
     display: flex;

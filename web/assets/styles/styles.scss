@@ -878,8 +878,10 @@ nav {
           max-width:100%;
         }
         @media #{$mq-medium} {
-          max-width:50%;
           margin-bottom: 0;
+        }
+        @media #{$mq-large} {
+          max-width:50%;
         }
       }
     }
@@ -917,7 +919,7 @@ nav {
           @media #{$mq-small} {
             max-width:100%;
           }
-          @media #{$mq-medium} {
+          @media #{$mq-large} {
             margin-top: 0;
             max-width: 30%;
           }
@@ -959,7 +961,7 @@ nav {
             @media #{$mq-small} {
               max-width:100%;
             }
-            @media #{$mq-medium} {
+            @media #{$mq-large} {
               max-width:50%;
             }
           }
@@ -1527,6 +1529,8 @@ nav {
   .intro{
     margin-bottom:$base-font-size;
   }
+
+
 }
   .style-six{
     .text-style-one{
@@ -1537,15 +1541,21 @@ nav {
     }
   }
 
-
+  @media #{$mq-small}{
+    p{
+      max-width:60%
+    }
+    p, .intro{
+      margin: 0 auto;
+    }
+    .intro{
+      margin-bottom:$base-font-size;
+    }
+  }
   @media #{$mq-medium}{
     .style-one{
       h1{
         padding-top:$md
-      }
-      .text-center{
-        max-width:60%;
-        margin: 0 auto;
       }
     }
     .style-two{
