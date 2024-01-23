@@ -209,6 +209,10 @@ h3{font-size: calc($base-font-size*1.8); line-height:1.12em}
 /**
  * image related
  */
+
+ .image-color{
+  filter:grayscale(0.8)
+}
 img {
   width:100%;
   max-width: 100%;
@@ -1061,7 +1065,7 @@ nav {
 
 
 //******************page specifics ****************/
-
+.payments,
 .dentures,
 .amalgam,
 .dental-implants,
@@ -1074,6 +1078,10 @@ nav {
     }
   }
 }
+
+
+
+
 .dental-crowns,
 .dental-implants,
 .dental-bridges,
@@ -1192,9 +1200,7 @@ nav {
     }
   }
 
-  .image-color{
-    filter:grayscale(0.8)
-  }
+
 }
 
 .what-to-expect{
@@ -1514,6 +1520,14 @@ nav {
 
 
 .payments{
+.style-one{
+  position: relative;
+  background-size: cover;
+  background-position: 50% 80%;
+  .intro{
+    margin-bottom:$base-font-size;
+  }
+}
   .style-six{
     .text-style-one{
       img{
@@ -1522,7 +1536,29 @@ nav {
       }
     }
   }
+
+
+  @media #{$mq-medium}{
+    .style-one{
+      h1{
+        padding-top:$md
+      }
+      .text-center{
+        max-width:60%;
+        margin: 0 auto;
+      }
+    }
+    .style-two{
+      .flex-it{
+        display: flex;
+      }
+    }
+  }
 }
+
+
+
+
 
 .footer{
   h2{

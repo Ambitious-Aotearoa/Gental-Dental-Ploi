@@ -238,6 +238,10 @@ h3 {
 /**
  * image related
  */
+.image-color {
+  filter: grayscale(0.8);
+}
+
 img {
   width: 100%;
   max-width: 100%;
@@ -1007,6 +1011,7 @@ nav .list-item li .dropdown-nav {
   transform: rotate(-180deg);
 }
 
+.payments .style-three,
 .dentures .style-three,
 .amalgam .style-three,
 .dental-implants .style-three,
@@ -1015,6 +1020,7 @@ nav .list-item li .dropdown-nav {
   flex-direction: column-reverse;
 }
 @media (min-width: 64em) {
+  .payments .style-three,
   .dentures .style-three,
   .amalgam .style-three,
   .dental-implants .style-three,
@@ -1123,9 +1129,6 @@ nav .list-item li .dropdown-nav {
 }
 .home .marquee .marquee__inner a .marquee__part img {
   max-width: 100px;
-}
-.home .image-color {
-  filter: grayscale(0.8);
 }
 
 .what-to-expect .style-one .half.img-align-end {
@@ -1407,9 +1410,29 @@ nav .list-item li .dropdown-nav {
   }
 }
 
+.payments .style-one {
+  position: relative;
+  background-size: cover;
+  background-position: 50% 80%;
+}
+.payments .style-one .intro {
+  margin-bottom: 1em;
+}
 .payments .style-six .text-style-one img {
   max-width: 60%;
   margin-bottom: 2em;
+}
+@media (min-width: 64em) {
+  .payments .style-one h1 {
+    padding-top: 3vw;
+  }
+  .payments .style-one .text-center {
+    max-width: 60%;
+    margin: 0 auto;
+  }
+  .payments .style-two .flex-it {
+    display: flex;
+  }
 }
 
 .footer h2 {
