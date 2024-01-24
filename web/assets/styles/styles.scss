@@ -1566,7 +1566,20 @@ nav {
   }
 }
 
+.four-o-four{
 
+  .bttn{
+    justify-content: center;
+  }
+
+  @media #{$mq-medium}{
+    .text-center{
+      img{
+        max-width:50%;
+      }
+    }
+  }
+}
 
 
 

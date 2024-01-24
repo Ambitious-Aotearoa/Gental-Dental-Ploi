@@ -1446,6 +1446,15 @@ nav .list-item li .dropdown-nav {
   }
 }
 
+.four-o-four .bttn {
+  justify-content: center;
+}
+@media (min-width: 64em) {
+  .four-o-four .text-center img {
+    max-width: 50%;
+  }
+}
+
 .footer h2 {
   font-size: 8vw;
 }

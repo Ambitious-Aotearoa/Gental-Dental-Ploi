@@ -1,0 +1,39 @@
+{% extends "_layout.twig" %} 
+{% set bodyAttributes ={ class: "four-o-four" } %} 
+{% set docTitle = entry.title %} 
+{% set metaDesc = entry.metaDescription %}
+{% set page = craft.entries().section('errorPage').all() %}
+
+
+{% block content %} 
+  {% for entry in page %} 
+    <div class="bg-800 dark">
+      <div class="pad-sides pad-btm pad-top text-center">
+
+        {% set imageOne = entry.commonImageOne.one() %}
+        {% if imageOne %}
+          <img src="{{ imageOne.getUrl() }}" alt="{{ imageOne.alt}}">
+        {% endif %}
+
+
+        {% if entry.generalTitle %}
+           <h1>{{entry.generalTitle}}</h1>
+        {% endif %}
+
+        {% if entry.generalText %}
+                    <div class="intro">
+              <p >{{entry.generalText}}</p>
+            </div>
+           
+        {% endif %}
+
+        {% embed '_partials/button.twig' %}
+        {% block url %} '/' {% endblock %}
+        {% block title %}Back to Home {% endblock %}
+        {% endembed %}
+
+      </div>
+    </div>
+
+  {% endfor %}
+{% endblock %}
