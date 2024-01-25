@@ -72,6 +72,9 @@ ul {
   align-items: center;
   font-family: "Recoleta", sans-serif;
   border-radius: 6vw;
+  transition-property: all;
+  transition-duration: 0.3s;
+  transition-timing-function: ease-in;
 }
 .bttn a p {
   color: #233876;
@@ -79,11 +82,26 @@ ul {
   line-height: 1em;
   margin-right: 0.8em;
   margin-bottom: 0;
+  transition-property: all;
+  transition-duration: 0.3s;
+  transition-timing-function: ease-in;
 }
 .bttn a svg {
   fill: #233876;
   transform: rotate(45deg);
   width: 1.2em;
+}
+.bttn:hover a {
+  background-color: #4be1b8;
+  transition-property: all;
+  transition-duration: 0.3s;
+  transition-timing-function: ease-in;
+}
+.bttn:hover a p {
+  margin-right: 1.2em;
+  transition-property: all;
+  transition-duration: 0.3s;
+  transition-timing-function: ease-in;
 }
 
 .underlined-heading {

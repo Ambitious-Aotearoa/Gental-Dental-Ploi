@@ -86,18 +86,29 @@ ul {
     align-items: center;
     font-family: $header-font;
     border-radius: $base;
+    @include transition;
     p{
       color:$accent-900;
       font-weight:500;
       line-height: 1em;
       margin-right: $base-font-size*0.8;
       margin-bottom: 0;
+      @include transition;
       
     }
     svg{
       fill:$accent-900;
       transform: rotate(45deg);
       width: $base-font-size*1.2;
+    }
+  }
+  &:hover a{
+      background-color: lighten($base-accent-color, 7%);
+      @include transition;
+    
+    p{
+      margin-right: $base-font-size*1.2;
+      @include transition;
     }
   }
 }

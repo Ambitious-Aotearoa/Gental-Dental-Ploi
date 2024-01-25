@@ -8,7 +8,10 @@
       <meta name="description" content="{{ metaDesc|default('Gentle Dental meta') }}">
       <link rel="icon" href="/uploads/images/favicon.png" type="image/x-icon" />
       <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css"/>
+      <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css"> 
       {% do craft.app.view.registerCssFile('@web/assets/styles/styles.css') %}
+      <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.js"></script>
+      <script>$( function() {$( "#menu" ).menu();} );</script>
     {% endblock %}
 </head>
 
