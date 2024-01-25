@@ -1,12 +1,13 @@
-dateModified: 1706149275
+dateModified: 1706150617
 email:
   fromEmail: jennifer@ambitious.co.nz
   fromName: gentledental
   replyToEmail: null
   template: null
   transportSettings:
-    command: '/usr/sbin/sendmail -bs'
-  transportType: craft\mail\transportadapters\Sendmail
+    messageStream: ''
+    token: $POSTMARK
+  transportType: craftcms\postmark\Adapter
 fs:
   hardDisk:
     hasUrls: true
