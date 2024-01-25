@@ -1,15 +1,44 @@
+
 {% extends "_layout.twig" %} 
 {% set bodyAttributes ={ class: "thank-you" } %} 
-{% set docTitle = 'Thank you' %} 
+{% set docTitle = entry.title %} 
+{% set metaDesc = entry.metaDescription %}
 {% set page = craft.entries().section('thankYou').all() %}
 
-{% block content %}
-  <div class="pad-all dark">
-      <p>Thanks {{ craft.app.request.getQueryParam('from') }}</p>
-      {% if craft.app.session.hasFlash('notice') %}
-      <p class="message notice">{{ craft.app.session.getFlash('notice') }}</p>
-      {% elseif craft.app.session.hasFlash('error') %}
-          <p class="message error">{{ craft.app.session.getFlash('error') }}</p>
-      {% endif %}
-  </div>
-{% endblock %} 
+
+{% block content %} 
+  {% for entry in page %} 
+    <div class="bg-800 dark">
+      <div class="pad-sides pad-btm pad-top text-center">
+
+          {% set imageOne = entry.commonImageOne.one() %}
+          {% if imageOne %}
+            <img src="{{ imageOne.getUrl() }}" alt="{{ imageOne.alt}}">
+          {% endif %}
+
+
+          <h1>Thanks <span>{{ craft.app.request.getQueryParam('from') }}</span></h1>
+          {% if craft.app.session.hasFlash('notice') %}
+          <p class="message notice">{{ craft.app.session.getFlash('notice') }}</p>
+          {% elseif craft.app.session.hasFlash('error') %}
+              <p class="message error">{{ craft.app.session.getFlash('error') }}</p>
+          {% endif %}
+
+
+        {% if entry.generalText %}
+            <div class="intro">
+              <p >{{entry.generalText}}</p>
+            </div>
+           
+        {% endif %}
+
+        {% embed '_partials/button.twig' %}
+        {% block url %} '/' {% endblock %}
+        {% block title %}Back to Home {% endblock %}
+        {% endembed %}
+
+      </div>
+    </div>
+
+  {% endfor %}
+{% endblock %}

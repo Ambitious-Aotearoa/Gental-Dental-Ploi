@@ -1448,13 +1448,24 @@ nav .list-item li .dropdown-nav {
   }
 }
 
+.thank-you .bttn,
 .four-o-four .bttn {
   justify-content: center;
 }
+.thank-you h1 span,
+.four-o-four h1 span {
+  display: block;
+  font-size: 0.5em;
+}
 @media (min-width: 64em) {
+  .thank-you .text-center img,
   .four-o-four .text-center img {
     max-width: 50%;
   }
+}
+
+.thank-you h1 {
+  margin-bottom: 0;
 }
 
 .footer h2 {

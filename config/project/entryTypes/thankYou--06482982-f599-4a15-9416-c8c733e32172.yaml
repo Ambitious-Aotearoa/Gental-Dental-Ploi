@@ -1,0 +1,89 @@
+fieldLayouts:
+  4465a7a8-cefe-4a8a-9da2-f79b5a396fb3:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            autocapitalize: true
+            autocomplete: false
+            autocorrect: true
+            class: null
+            disabled: false
+            elementCondition: null
+            id: null
+            inputType: null
+            instructions: null
+            label: null
+            max: null
+            min: null
+            name: null
+            orientation: null
+            placeholder: null
+            readonly: false
+            requirable: false
+            size: null
+            step: null
+            tip: null
+            title: null
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: e441276a-137d-4d33-adc8-3aaf154f0289
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 90c9b16f-c7c3-4dd9-96ca-aa26cf907067 # Meta Description
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: e9595f94-d103-41cc-8e29-843f9c4bf260
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: c12a2629-37ca-4aba-af62-37d7f6582d03
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 32c7d1f0-b971-4de2-b8d0-d501f8c8ff25 # Common Image One
+            instructions: null
+            label: 'Thank You Image'
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 42d07139-a2c9-4965-818b-978bbeb4bda8
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: c69928ed-19bc-4644-aa8d-1e98785c6de0 # General Text
+            instructions: null
+            label: 'Thank you paragraph'
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 81beb7c8-d262-4b75-a29c-faa66a8cd83e
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Section One'
+        uid: f4c54152-d604-4eb1-864c-cc88fd23d123
+        userCondition: null
+handle: thankYou
+hasTitleField: false
+name: 'Thank You'
+section: aa707e0d-65db-4196-aa9d-ccf995eb6b5c # Thank You
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+sortOrder: 1
+titleFormat: '{section.name|raw}'
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

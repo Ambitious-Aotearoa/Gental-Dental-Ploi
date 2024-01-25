@@ -1,4 +1,4 @@
-dateModified: 1706150617
+dateModified: 1706151991
 email:
   fromEmail: jennifer@ambitious.co.nz
   fromName: gentledental
@@ -129,6 +129,7 @@ meta:
     486804e2-2852-455e-8538-94ed3c5220cb: Fillings # Fillings
     678567e8-7ba0-4a2c-8f98-5e1811aff168: 'Teeth Whitening' # Teeth Whitening
     876105a7-1b99-49f7-ba13-3621866076f1: 'New Bold Text' # New Bold Text
+    06482982-f599-4a15-9416-c8c733e32172: 'Thank You' # Thank You
     6494302b-0e12-4f9d-9edb-4e0069a82e40: 'Contact Us' # Contact Us
     37057673-0304-4a8f-8fbb-d7bbb6427154: 'Button Link' # Button Link
     57989829-02c2-4417-b994-0a51afbfd3e5: 'Contact Us' # Contact Us
@@ -137,6 +138,7 @@ meta:
     a4e6d74d-d154-4eeb-9700-cb668d206f43: 'Style Four title' # Style Four title
     a432f367-b157-4ac3-82dc-a42e53d1c129: Information # Information
     a6935e00-3863-47c8-b7c9-9406f726a4d5: Testimonials # Testimonials
+    aa707e0d-65db-4196-aa9d-ccf995eb6b5c: 'Thank You' # Thank You
     abb58424-a7ba-44ae-8f21-160d31e05234: Information # Information
     ac2de254-74f3-4e52-bc87-071b5dd1ada7: 'Slider One Title' # Slider One Title
     ada2559d-eaa9-4a99-8546-79c12deed182: 'General Paragraph' # General Paragraph
@@ -223,8 +225,8 @@ plugins:
     settings:
       allowAttachments: ''
       allowedMessageFields: null
-      prependSender: 'On behalf of'
-      prependSubject: 'New message from gentledental'
+      prependSender: 'Gentle dental Website'
+      prependSubject: 'New message from Gentle Dental'
       successFlashMessage: 'Your message has been sent.'
       toEmail: jennifer@ambitious.co.nz
   contact-form-honeypot:

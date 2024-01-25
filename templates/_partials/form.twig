@@ -8,7 +8,7 @@
         {# {% if block.locationName %}
             <input type="hidden" name="locationName" value="{{ block.locationName }}">
         {% endif %} #}
-        {{ input('hidden', 'message[LocationName]', block.locationName ?? '', {
+        {{ input('hidden', 'message[Location Query for]', block.locationName ?? '', {
             id: 'locationName',
         }) }}
 
