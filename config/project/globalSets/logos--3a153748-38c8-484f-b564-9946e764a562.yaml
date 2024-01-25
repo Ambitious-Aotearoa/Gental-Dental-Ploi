@@ -1,0 +1,60 @@
+fieldLayouts:
+  ee646afa-eda5-48fd-a49f-f86bf3889646:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: cd64a181-dbf2-4618-be74-8fbafa6dbcff # New Main Image
+            instructions: null
+            label: 'Navigation Logo'
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 0f3bfa30-ec58-423a-97f8-d8842b2ff26e
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 5abd7d2b-1c00-4a9b-8e22-ee8fe0abf3c9 # Single Image
+            instructions: null
+            label: 'Blog Logo Banner'
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 0b03c624-0b0a-4dd9-b637-a0bf54acd886
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 32c7d1f0-b971-4de2-b8d0-d501f8c8ff25 # Common Image One
+            instructions: null
+            label: 'Footer Logo'
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 2c2a9d18-6e8b-4fa6-8a62-2f8fb7e66a02
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: bd6ff484-a3e8-4c42-ac14-545320aaa5f4 # New Bg Image
+            instructions: null
+            label: 'Footer Image'
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: ae959a5d-fbc5-492d-90c9-42cdef288fe1
+            userCondition: null
+            warning: null
+            width: 100
+        name: Logo
+        uid: 3be9ba76-fd92-4d4c-8e66-798f11ef9271
+        userCondition: null
+handle: logos
+name: Logos
+sortOrder: 4

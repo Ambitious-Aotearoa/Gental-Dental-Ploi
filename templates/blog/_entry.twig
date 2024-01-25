@@ -1,0 +1,84 @@
+{% extends "_layout.twig" %}
+{% set bodyAttributes ={ class: "blog-entry"} %}
+{% set docTitle = entry.title %}
+{% set metaDesc = entry.metaDescription %}
+
+{% set currentEntry = entry %}
+
+{% set entries = craft.entries()
+    .section('blog')
+    .id('not ' ~ currentEntry.id)
+    .limit(5)
+    .all()
+%}
+
+
+{% block content %}
+
+<div class="dark bg-900 pad-all hero">
+  <p>{{ currentEntry.postDate | date('d-m-Y') }}</p>
+  {% if currentEntry.title %}
+      <h1>
+          {{currentEntry.title}}
+      </h1>
+  {% endif %}
+  {% set mainImg = currentEntry.newMainImage.one() %}
+  <div class="img-wrapper" style="background-image: url('{{ mainImg.getUrl() }}')">
+    {% include '_partials/blogIcon.twig' %}
+  </div>
+
+  <div class="blog-accent">
+    {% include '_partials/blogAccent.twig' %}
+  </div>
+
+</div>
+
+<div class="bg-100 pad-all flex-wrap blog-content">
+  <div class="third">
+    <p class="readMore">Read More</p>
+    <ul>
+      {% for otherEntry in entries %}
+          <li>
+            <a href="{{ otherEntry.url }}">
+              <p class="otherBlogTitle">{{ otherEntry.title }}</p>
+
+              {% if otherEntry.postDate %}
+                <p class="date">{{ otherEntry.postDate|date('d-m-Y') }}</p>
+              {% endif %} 
+
+              {% if otherEntry.generalText %}
+                {% set blogIntro =  otherEntry.generalText|split(' ') %}
+                {% set introChop = blogIntro|slice(0, 20)|join(' ') %}
+
+                <p>{{introChop}} ...</p>
+              {% endif %}
+          </a> 
+          </li>
+      {% endfor %}
+    </ul>
+  </div>
+
+
+  <div class="half">
+    {% if currentEntry.generalText %}
+        <p class="intro">
+          {{currentEntry.generalText}}
+        </p>
+    {% endif %}
+
+      {% if currentEntry.generalParagraph %}
+          {{currentEntry.generalParagraph}}
+    {% endif %}
+
+    {% set blogImg = currentEntry.singleImage.one() %}
+    {% if blogImg %}
+        <img src="{{ blogImg.getUrl() }}" alt="{{ blogImg.alt}}">
+    {% endif %} 
+
+    {% if currentEntry.newParagraph %}
+          {{currentEntry.newParagraph}}
+    {% endif %}
+  </div>
+</div>
+
+{% endblock %}

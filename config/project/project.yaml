@@ -1,4 +1,4 @@
-dateModified: 1706067037
+dateModified: 1706149275
 email:
   fromEmail: jennifer@ambitious.co.nz
   fromName: gentledental
@@ -36,7 +36,7 @@ meta:
     2dc7d816-3880-4b54-8009-7d6134456938: 'External Button Link' # External Button Link
     2f022349-da09-40f0-b408-a18c8078d206: 'Page Link' # Page Link
     3a233f41-129b-482b-82c0-b37d9513508d: 'Style Three Text Bold' # Style Three Text Bold
-    3a153748-38c8-484f-b564-9946e764a562: Logo # Logo
+    3a153748-38c8-484f-b564-9946e764a562: Logos # Logos
     3f0fc869-abab-4809-83cb-4804013ac713: 'Style One Text' # Style One Text
     4a7a0920-a2cb-4432-be51-afefad05a771: Invisalign # Invisalign
     4b2f8cca-63bd-4a4d-a08f-a5f0df8881d9: 'Button Text' # Button Text
@@ -50,6 +50,7 @@ meta:
     6a760468-367d-413d-bfaa-39a419c9741c: 'Error Page' # Error Page
     6ace914a-416f-4ba4-873b-55c36beb89de: 'Information Points' # Information Points
     6c68f10b-f403-4152-bf72-efc2d896cf4e: 'Style Three Image' # Style Three Image
+    6cfeba67-c530-4616-9cdd-1829dae8e4d3: 'Blog Entry' # Blog Entry
     6dc51202-5dd8-4f99-8384-a017bb20cefe: 'Dental Implants' # Dental Implants
     6e0953c4-a259-4784-bcc9-db5a53d28bf0: Information # Information
     6ee0aae4-fbcb-47a2-b227-8e1dee4b186b: 'Section Text Bold' # Section Text Bold
@@ -94,9 +95,9 @@ meta:
     93e2e968-4eee-4a2c-ae9f-926cd6ffae0a: 'Information Points' # Information Points
     94bdfa68-a6c9-4dac-b08c-e74d16020db8: 'Amalgam Removal' # Amalgam Removal
     99e67643-418f-426c-8878-bdaf710cbec4: 'Hygiene Treatment ' # Hygiene Treatment 
-    117b8151-9af2-4123-8cf1-2698f54ce4eb: 'Footer Image' # Footer Image
     316f80e3-198e-4c5c-9d2a-db404d564625: 'Location Image' # Location Image
     404bd0ae-9bda-40d1-9caa-bd3084d4579b: 'What to expect' # What to expect
+    445febbb-905f-47a7-b4ee-594f3ed33721: 'Blog Page' # Blog Page
     453d4f2d-1ca5-455a-adbb-78369ad20816: 'Cosmetic Dentistry' # Cosmetic Dentistry
     481b4eaa-6d7c-45b1-b40d-69cafd4d3004: 'General Button Matrix' # General Button Matrix
     609a7d98-d773-427c-ab93-928a27e885ec: Home # Home
@@ -114,6 +115,7 @@ meta:
     7320ebc2-4493-487d-8677-c46e7e51aa5d: 'Error Page' # Error Page
     8094ee3a-05fe-44e6-b9d3-51a6561f5be0: 'Info Title' # Info Title
     9440fb59-9a0c-4447-99cc-7650bc984f49: 'WTE Other Text' # WTE Other Text
+    9623f1dc-d3b1-4ea2-a5d4-4e5f7ece13a6: 'Blog Page' # Blog Page
     14345bfb-9b9b-49ef-9d81-513c55c551b8: 'Phone Click to Call' # Phone Click to Call
     36240e1a-cb12-41b3-851e-201b788ab3d7: Services # Services
     43412b10-aa0a-40c0-a898-e63b68baed11: 'Location Email' # Location Email
@@ -121,6 +123,7 @@ meta:
     47648a26-21e3-4737-b6b8-52276e9c1238: Dentures # Dentures
     55360e20-c905-4ab8-8fe7-605d96e419c6: 'Information Points' # Information Points
     55861a05-5a37-4493-99d8-b2376473b946: 'Slider One Matrix' # Slider One Matrix
+    71026f51-1096-43ff-90d8-2927379c7ae6: 'Blog Entries' # Blog Entries
     76557e3e-f62b-49ba-a346-41bfbc961d37: 'Cosmetic Dentistry' # Cosmetic Dentistry
     486804e2-2852-455e-8538-94ed3c5220cb: Fillings # Fillings
     678567e8-7ba0-4a2c-8f98-5e1811aff168: 'Teeth Whitening' # Teeth Whitening
@@ -135,7 +138,6 @@ meta:
     a6935e00-3863-47c8-b7c9-9406f726a4d5: Testimonials # Testimonials
     abb58424-a7ba-44ae-8f21-160d31e05234: Information # Information
     ac2de254-74f3-4e52-bc87-071b5dd1ada7: 'Slider One Title' # Slider One Title
-    ad67a2d0-eda4-4bc6-9913-a2d7ce2139f5: 'Services Pages' # Services Pages
     ada2559d-eaa9-4a99-8546-79c12deed182: 'General Paragraph' # General Paragraph
     ae39b74a-37a5-4bc5-b33f-ab9f35cfe627: 'Info Image' # Info Image
     af660c92-92f2-40b4-a212-48293ee4c5c7: 'Url Link' # Url Link

@@ -1,0 +1,101 @@
+fieldLayouts:
+  d10f880f-6a20-46f0-a0de-2e7d5b0bcd53:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            autocapitalize: true
+            autocomplete: false
+            autocorrect: true
+            class: null
+            disabled: false
+            elementCondition: null
+            id: null
+            inputType: null
+            instructions: null
+            label: null
+            max: null
+            min: null
+            name: null
+            orientation: null
+            placeholder: null
+            readonly: false
+            requirable: false
+            size: null
+            step: null
+            tip: null
+            title: null
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: c192fdc1-672a-42fa-b26d-590e58a690c7
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: b3f74a1e-f18d-4fa1-ab2d-4d8da3384949
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: e82dbb37-5c20-480c-9edb-c8cb30603cb8 # Style One Title
+            instructions: null
+            label: 'Section Title'
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: a9eacf1e-c0be-41a4-80fd-4ea796958345
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 3f0fc869-abab-4809-83cb-4804013ac713 # Style One Text
+            instructions: null
+            label: 'Section Paragraph'
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 9d04340a-7eb1-44cf-960c-c78d118e03ba
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 9f6531ad-88af-4137-99a6-15a7b7a9dd51 # Style One Image
+            instructions: null
+            label: 'Section Main Image'
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 2dc98beb-a7aa-45c8-9d75-8a229c653aff
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: e002b8b3-446b-45ca-8eb2-38ef159e9919 # Style One BG Image
+            instructions: null
+            label: 'Section Background Image'
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: dd0f0488-fc4c-4f60-8e39-01e0d0f2153e
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Section One'
+        uid: 08ff0b82-72ca-4dac-8fea-d0b1d778cdde
+        userCondition: null
+handle: blogPage
+hasTitleField: false
+name: 'Blog Page'
+section: 445febbb-905f-47a7-b4ee-594f3ed33721 # Blog Page
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+sortOrder: 1
+titleFormat: '{section.name|raw}'
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
