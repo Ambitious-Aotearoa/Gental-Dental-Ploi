@@ -1762,17 +1762,20 @@ nav .secondLevel li {
     width: 100%;
   }
   nav .topLevel li {
-    display: inline-block;
     width: 100%;
-  }
-  nav .topLevel li:hover ul {
-    display: flex;
-  }
-  nav .secondLevel {
-    position: absolute;
   }
   nav .topLevel li a {
     justify-content: flex-start;
+  }
+  nav .topLevel li:hover .secondLevel {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  nav .secondLevel li {
+    width: 25%;
+  }
+  nav .secondLevel {
+    position: absolute;
   }
 }
 

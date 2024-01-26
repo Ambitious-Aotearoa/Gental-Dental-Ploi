@@ -1914,18 +1914,26 @@ nav{
         position: relative;
         width: 100%;
         li {
-          display: inline-block;
           width:100%;
-          &:hover ul{
-            display: flex;
+          a{
+            justify-content: flex-start;
+          }
+          &:hover{
+            .secondLevel{
+              display: flex;
+              flex-wrap: wrap;
+            }
           }
         }
       }
+      .secondLevel{
+        li{
+          width:25%
+        }
+      }
+
       .secondLevel {
         position: absolute;
-      }
-      .topLevel li a{
-        justify-content: flex-start;
       }
     }
   }
