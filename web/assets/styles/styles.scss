@@ -1917,3 +1917,35 @@ nav {
   }
 }
 
+#menu{
+  .one{
+    position: relative;
+    .dropdown{
+      position:absolute;
+      display: none;
+    }
+    &.active{
+      .dropdown{
+        position:relative;
+        display: block;
+      }
+    }
+  }
+
+  @media #{$mq-medium}{
+    display: flex;
+    justify-content: space-between;
+    .one{
+      .dropdown{
+        position:absolute;
+        display: none;
+      }
+      &.active{
+        .dropdown{
+          position:absolute;
+          display: block;
+        }
+      }
+    }
+  }
+}
