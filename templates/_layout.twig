@@ -47,41 +47,45 @@
                 }
               );
             });
-            {# $(document).ready(function() {
-              function toggleDropdown($element) {
-                if ($element.hasClass('active')) {
-                  $element.removeClass('active');
-                  $element.find('.dropdown').stop(true, true).slideUp('fast');
-                } else {
-                  $element.addClass('active');
-                  $element.find('.dropdown').stop(true, true).slideDown('fast');
-                }
-              }
 
-              // Use click event for mobile devices (under 900px)
+            
+           {# $(document).ready(function() {
               if ($(window).width() < 900) {
-                $('#menu .one').click(function(e) {
-                  e.preventDefault(); // Prevent default link behavior
-                  toggleDropdown($(this));
-                });
 
+              $('#menu .one').hover(
+                function() {
+                  var $this = $(this);
+                  $this.addClass('active');
+                  $this.find('.dropdown').stop(true, true).slideDown('fast');
+                },
+                function() {
+                  var $this = $(this);
+                  // Introduce a delay before removing the 'active' class
+                  setTimeout(function() {
+                    $this.removeClass('active');
+                    $this.find('.dropdown').stop(true, true).slideUp('fast');
+                  }); 
+                }
+              );
 
               } else {
-                // Use hover event for larger screens
-                $('#menu .one').hover(
-                  function() {
-                    var $this = $(this);
-                    $this.addClass('active');
-                    $this.find('.dropdown').stop(true, true).slideDown('fast');
-                  },
-                  function() {
-                    var $this = $(this);
-                    setTimeout(function() {
-                      $this.removeClass('active');
-                      $this.find('.dropdown').stop(true, true).slideUp('fast');
-                    }, 300);
-                  }
-                );
+              $('#menu .one').hover(
+                function() {
+                  var $this = $(this);
+                  $this.addClass('active');
+                  $this.find('.dropdown').stop(true, true).slideDown('fast');
+                },
+                function() {
+                  var $this = $(this);
+                  // Introduce a delay before removing the 'active' class
+                  setTimeout(function() {
+                    $this.removeClass('active');
+                    $this.find('.dropdown').stop(true, true).slideUp('fast');
+                  }, 500); // Adjust the delay time (in milliseconds) as needed
+                }
+              );
+
+
               }
             }); #}
     </script>

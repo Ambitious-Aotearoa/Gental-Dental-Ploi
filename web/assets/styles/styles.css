@@ -1784,6 +1784,10 @@ nav .list-item li .dropdown-nav {
   position: relative;
   display: block;
 }
+#menu .one .dropdown div {
+  display: flex;
+  flex-direction: column;
+}
 @media (min-width: 64em) {
   #menu {
     display: flex;
@@ -1795,7 +1799,12 @@ nav .list-item li .dropdown-nav {
   }
   #menu .one.active .dropdown {
     position: absolute;
+    left: 0;
     display: block;
+  }
+  #menu .one .dropdown div {
+    display: flex;
+    flex-direction: row;
   }
 }
 

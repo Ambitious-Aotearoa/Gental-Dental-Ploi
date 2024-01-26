@@ -1930,6 +1930,12 @@ nav {
         display: block;
       }
     }
+    .dropdown{
+      div{
+        display: flex;
+        flex-direction: column;
+      }
+    }
   }
 
   @media #{$mq-medium}{
@@ -1943,7 +1949,16 @@ nav {
       &.active{
         .dropdown{
           position:absolute;
+          left:0;
           display: block;
+        }
+      }
+
+      .dropdown{
+        div{
+          display: flex;
+          // flex-wrap:wrap
+          flex-direction: row;
         }
       }
     }
