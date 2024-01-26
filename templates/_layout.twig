@@ -26,68 +26,18 @@
   {% block scripts %}
     <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js"></script>
+        <script src="https://kit.fontawesome.com/b3510dc66a.js" crossorigin="anonymous"></script>
     <script  src="/assets/js/script.js"></script>
     <script  type="module" src="/assets/js/slider.js"></script>
     <script  type="module" src="/assets/js/tabs.js"></script>
     <script>
-            $(document).ready(function() {
-              $('#menu .one').hover(
-                function() {
-                  var $this = $(this);
-                  $this.addClass('active');
-                  $this.find('.dropdown').stop(true, true).slideDown('fast');
-                },
-                function() {
-                  var $this = $(this);
-                  // Introduce a delay before removing the 'active' class
-                  setTimeout(function() {
-                    $this.removeClass('active');
-                    $this.find('.dropdown').stop(true, true).slideUp('fast');
-                  }, 300); // Adjust the delay time (in milliseconds) as needed
-                }
-              );
-            });
+         $('nav .hamburger').click(function () {
+        $('.topLevel').toggle()
+      })
 
-            
-           {# $(document).ready(function() {
-              if ($(window).width() < 900) {
-
-              $('#menu .one').hover(
-                function() {
-                  var $this = $(this);
-                  $this.addClass('active');
-                  $this.find('.dropdown').stop(true, true).slideDown('fast');
-                },
-                function() {
-                  var $this = $(this);
-                  // Introduce a delay before removing the 'active' class
-                  setTimeout(function() {
-                    $this.removeClass('active');
-                    $this.find('.dropdown').stop(true, true).slideUp('fast');
-                  }); 
-                }
-              );
-
-              } else {
-              $('#menu .one').hover(
-                function() {
-                  var $this = $(this);
-                  $this.addClass('active');
-                  $this.find('.dropdown').stop(true, true).slideDown('fast');
-                },
-                function() {
-                  var $this = $(this);
-                  // Introduce a delay before removing the 'active' class
-                  setTimeout(function() {
-                    $this.removeClass('active');
-                    $this.find('.dropdown').stop(true, true).slideUp('fast');
-                  }, 500); // Adjust the delay time (in milliseconds) as needed
-                }
-              );
-
-
-              }
-            }); #}
+      $('.topLevel li').click(function () {
+        $(this).find('ul').toggle()
+      })
     </script>
   {% endblock %}
 </body>

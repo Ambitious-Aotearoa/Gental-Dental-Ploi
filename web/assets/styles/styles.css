@@ -458,78 +458,6 @@ header {
   margin-bottom: 0;
 }
 
-nav {
-  background-color: #fff;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: center;
-}
-nav .icon {
-  flex: 1;
-  width: 100%;
-}
-nav .icon .toggle {
-  float: right;
-  margin: 20px;
-  color: #222;
-  font-size: 30px;
-  padding: 0px 5px;
-  border-radius: 4px;
-  cursor: pointer;
-}
-nav .list-item {
-  width: 100%;
-  margin: 0;
-  padding: 0;
-  position: relative;
-  top: -4px;
-  display: none;
-  padding-bottom: 20px;
-}
-nav .list-item li {
-  padding: 10px;
-  margin-right: 20px;
-  text-align: center;
-  display: block;
-  float: none;
-  position: relative;
-}
-@media (min-width: 64em) {
-  nav .list-item li {
-    position: unset;
-  }
-}
-nav .list-item li a {
-  color: #222;
-}
-nav .list-item li a:hover {
-  color: #233876;
-}
-nav .list-item li .dropdown-nav {
-  display: none;
-  width: 100%;
-  background-color: #fff;
-  position: relative;
-  left: 0;
-  display: flex;
-  flex-wrap: wrap;
-}
-@media (min-width: 992px) {
-  nav {
-    flex-wrap: nowrap;
-  }
-  nav .icon {
-    display: none;
-  }
-  nav .list-item {
-    display: flex;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    padding-bottom: 0;
-  }
-}
-
 .swiper {
   width: 100%;
 }
@@ -1773,38 +1701,78 @@ nav .list-item li .dropdown-nav {
   margin-bottom: 2em;
 }
 
-#menu .one {
-  position: relative;
-}
-#menu .one .dropdown {
-  position: absolute;
-  display: none;
-}
-#menu .one.active .dropdown {
-  position: relative;
+nav .hamburger {
+  background: lightgrey;
+  color: #292929;
+  font-size: 24px;
+  padding: 0.6em;
+  cursor: pointer;
   display: block;
 }
-#menu .one .dropdown div {
-  display: flex;
-  flex-direction: column;
+nav .topLevel {
+  display: none;
+  position: static;
+  background: #e3e3e3;
+  margin: 0;
+  padding: 0;
+  list-style-type: none;
+  background: #e3e3e3;
 }
-@media (min-width: 64em) {
-  #menu {
-    display: flex;
-    justify-content: space-between;
-  }
-  #menu .one .dropdown {
-    position: absolute;
+nav .topLevel li {
+  display: block;
+}
+nav .topLevel li:hover {
+  background: lightgrey;
+}
+nav .topLevel li:hover ul {
+  display: none;
+}
+nav .topLevel li a {
+  color: #292929 !important;
+  text-decoration: none !important;
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+nav .topLevel li a i {
+  color: #292929;
+  float: right;
+  padding-left: 20px;
+}
+nav .secondLevel {
+  display: none;
+  position: static;
+  min-width: 200px;
+  background: lightgrey;
+  left: 0px;
+  width: 100%;
+}
+nav .secondLevel li {
+  display: block;
+  background: #e3e3e3;
+}
+@media (min-width: 768px) {
+  nav .hamburger {
     display: none;
   }
-  #menu .one.active .dropdown {
-    position: absolute;
-    left: 0;
-    display: block;
-  }
-  #menu .one .dropdown div {
+  nav .topLevel {
     display: flex;
-    flex-direction: row;
+    position: relative;
+    width: 100%;
+  }
+  nav .topLevel li {
+    display: inline-block;
+    width: 100%;
+  }
+  nav .topLevel li:hover ul {
+    display: flex;
+  }
+  nav .secondLevel {
+    position: absolute;
+  }
+  nav .topLevel li a {
+    justify-content: flex-start;
   }
 }
 

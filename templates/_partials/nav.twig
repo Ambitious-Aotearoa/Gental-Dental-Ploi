@@ -1,113 +1,46 @@
-  <header class="bg-100">
-    <div id="menu">
 
-      <div class="one">
-        <div><a href="/about-us">About Us</a></div>
-        <div class="dropdown">
-            <div>          
-              <a href="/exam-xray">What to Expect</a>
-              <a href="/hygiene-treatment">Digital Dentistry</a>
-              <a href="periodontal-treatment">IV Sedation</a>
-              <a href="/childrens-dentistry">Oral Health Tips</a>
-              <a href="/emergency-dentist">Payments</a>
-            </div>
-        </div>
-      </div>
-
-      <div class="one">
-        <div>services</div>
-        <div class="dropdown">
-            <div> 
-              <a href="/amalgam-removal">Amalgam Removal</a>  
-              <a href="/childrens-dentistry">Children's Dentistry</a> 
-              <a href="/cosmetic-dentistry">Cosmetic Dentistry</a>  
-              <a href="/dental-bridges">Dental Bridges</a>
-              <a href="/dental-crowns">Dental Crowns</a>
-               <a href="/dental-implants">Dental Implants</a>
-               <a href="/dentures">Dentures</a>
-              <a href="/emergency-dentist">Emergency Dentistry</a>
-              <a href="/exam-xray">Exam X-ray</a>
-              <a href="/extractions-wisdom-teeth">Extractions</a>
-              <a href="/fillings">Fillings</a>
-               <a href="/gentle-braces">Gentle Braces</a>
-              <a href="/hygiene-treatment">Hygiene Treatments</a>
-              <a href="/invisalign">Invisalign</a>
-              <a href="periodontal-treatment">Periodontal Treatments</a>
-              <a href="root-canal-therapy">Root Canal Therapy</a>
-              <a href="/teeth-whitening"> Teeth Whitening</a>
-              <a href="/veneers">Veneers</a>
-            </div>
-            <div>
-              <div>blog article</div>
-            </div>
-        </div>
-      </div>
-
-      <div class="one">
-        <div>Blog</div>
-      </div>
-
-      <div class="one">
-        <div>Contact</div>
-      </div>
-
-    </div>
-  </header>
-
-
-    
-    
-    
-    {# <header>
-    <div class="banner flex-wrap pad-sides">
-      <div class="dark">
-      <p>Select Location</p>
-      </div>
-      <div>
-        <a href="/" class="logo">
-          {% set logo = logo.commonImageOne.one() %}
-          <img src="{{ logo.getUrl()  }}" alt="{{logo.alt}}" />
-        </a>
-      </div>
-        {% embed '_partials/button.twig' %}
-         {% block title %} Book Online{% endblock %}
-         {% block url %} /contact-us{% endblock %}
-        {% endembed %}
-
-    </div> #}
-    {# <nav class="">
-      <div class="icon">
-        <span class="toggle">☰</span>
-      </div>
-      <ul class="list-item">
-        <li>
-          <a href="/">About Us</a>
-        </li>
-        <li>
-          <a href="/hygiene-treatment" class="dropdown">Services</a>
-          <ul class="dropdown-nav">
-            <li><a href="/exam-xray">Exam X-ray</a></li>
-            <li><a href="/hygiene-treatment">Hygiene</a></li>
-            <li><a href="periodontal-treatment">Periodontal</a></li>
-            <li><a href="/childrens-dentistry">Childrens</a></li>
-            <li><a href="/emergency-dentist">Emergency</a></li>
-            <li><a href="root-canal-therapy">Root Canal Therapy</a></li>
-            <li><a href="/fillings">Fillings</a></li>
-            <li><a href="/dental-crowns">Crowns</a></li>
-            <li><a href="/dental-bridges">Bridges</a></li>
-            <li><a href="/dental-implants">Dental Implants</a></li>
-            <li><a href="/invisalign">Invisalign</a></li>
-            <li><a href="/gentle-braces">Gentle braces</a></li>
-            <li><a href="/extractions-wisdom-teeth">Extraction</a></li>
-            <li><a href="/dentures">Dentures</a></li>
-            <li><a href="/cosmetic-dentistry">Cosmetic</a></li>
-            <li><a href="/veneers">Veneers</a></li>
-            <li><a href="/teeth-whitening">Whitening</a></li>
-            <li><a href="/amalgam-removal">Amalgam</a></li>
-          </ul>
-        </li>
-        <li><a href="/">Blog</a></li>
-        <li><a href="/">Contact</a></li>
-      </ul>
-    </nav> #}
-    {# </header> #}
+    <header>
+      <nav>
+        <div class="hamburger"><i class="fa fa-bars"></i></div>
+        <ul class="topLevel">
+          <li>
+            <a href="#">Home</a>
+          </li>
+          <li>
+            <a href="#">About Us <i class="fa-solid fa-plus"></i></a>
+            <ul class="secondLevel">
+              <li><a href="/exam-xray">What to Expect</a></li>
+             <li> <a href="/hygiene-treatment">Digital Dentistry</a></li>
+             <li> <a href="periodontal-treatment">IV Sedation</a></li>
+             <li> <a href="/childrens-dentistry">Oral Health Tips</a></li>
+             <li> <a href="/emergency-dentist">Payments</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="#">Services<i class="fa-solid fa-plus"></i></a>
+            <ul class="secondLevel">
+              <li><a href="/amalgam-removal">Amalgam Removal</a>  </li>
+              <li><a href="/childrens-dentistry">Children's Dentistry</a> </li>
+              <li><a href="/cosmetic-dentistry">Cosmetic Dentistry</a>  </li>
+              <li><a href="/dental-bridges">Dental Bridges</a></li>
+              <li><a href="/dental-crowns">Dental Crowns</a></li>
+               <li><a href="/dental-implants">Dental Implants</a></li>
+               <li><a href="/dentures">Dentures</a></li>
+              <li><a href="/emergency-dentist">Emergency Dentistry</a></li>
+              <li><a href="/exam-xray">Exam X-ray</a></li>
+              <li><a href="/extractions-wisdom-teeth">Extractions</a></li>
+              <li><a href="/fillings">Fillings</a></li>
+               <li><a href="/gentle-braces">Gentle Braces</a></li>
+             <li><a href="/hygiene-treatment">Hygiene Treatments</a></li>
+              <li><a href="/invisalign">Invisalign</a></li>
+              <li><a href="periodontal-treatment">Periodontal Treatments</a></li>
+              <li><a href="root-canal-therapy">Root Canal Therapy</a></li>
+              <li><a href="/teeth-whitening"> Teeth Whitening</a></li>
+              <li><a href="/veneers">Veneers</a></li>
+            </ul>
+          </li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">FAQ</a></li>
+        </ul>
+      </nav>
+    </header>
