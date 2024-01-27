@@ -1722,6 +1722,7 @@ nav .topLevel {
   margin: 0;
   padding: 0;
   list-style-type: none;
+  height: 100vh;
 }
 nav .topLevel div {
   display: block;
@@ -1767,6 +1768,7 @@ nav .secondLevel ul li {
     display: none;
   }
   nav .topLevel {
+    height: unset;
     display: flex;
     position: relative;
     width: 100%;
