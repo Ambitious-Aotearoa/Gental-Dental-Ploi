@@ -28,6 +28,7 @@
 }
 
 body {
+  z-index: 1;
   position: relative;
   height: 100%;
   margin: 0;
@@ -394,13 +395,7 @@ h2.pad-t{
 
 ////navigation
 
-header{
-  background-color: $accent-900;
-  position: relative;
-  z-index: 5;
-  position: fixed;
-  width: 100%;
-}
+
 
 .banner{
   align-items: center;
@@ -1849,8 +1844,15 @@ header{
 }
 
 
-
+header{
+  background-color: $accent-900;
+  position: relative;
+  z-index: 5;
+  position: fixed;
+  width: 100%;
+}
 nav{
+  z-index: 10;
   max-height: 100vh;
   overflow-y: scroll;
   .hamburger{
@@ -1865,11 +1867,11 @@ nav{
   .topLevel{
     display: none;
     position: static;
-    background: #e3e3e3;
+    background: red;
     margin: 0;
     padding: 0;
     list-style-type: none;
-    background: #e3e3e3;
+    height:100vh;
     div {
       display: block;
       &:hover {
