@@ -1867,14 +1867,14 @@ nav{
   }
   
   .topLevel{
-    height:100vh;
+    min-height:100vh;
     display: none;
     position: static;
     background: red;
     margin: 0;
     padding: 0;
     list-style-type: none;
- 
+    padding-bottom: 50vh;
     div {
       display: block;
       &:hover {
@@ -1899,7 +1899,6 @@ nav{
     }
     > div:last-of-type{
       background-color: purple;
-      padding-bottom: 100vh;
     }
   }
   
@@ -1924,11 +1923,13 @@ nav{
       .hamburger{
         display: none;
       }
+
      .topLevel{
-        height: unset;
+        min-height: unset;
         display: flex;
         position: relative;
         width: 100%;
+        padding-bottom: unset;
         div {
           width:100%;
           a{
@@ -1943,7 +1944,6 @@ nav{
         }
         > div:last-of-type{
           background-color: purple;
-          padding-bottom: 0;
         }
       }
       .secondLevel ul{
