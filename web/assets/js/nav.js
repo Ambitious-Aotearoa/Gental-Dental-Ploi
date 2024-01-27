@@ -18,17 +18,17 @@ function navigation() {
   })
 
   // Close hamburger menu and ul toggles when clicking outside on mobile devices
-  $(document).click(function (event) {
-    if (window.innerWidth <= 768) {
-      var target = $(event.target)
+  // $(document).click(function (event) {
+  //   if (window.innerWidth <= 768) {
+  //     var target = $(event.target)
 
-      // Check if the clicked element is not within the navigation menu or the hamburger button
-      if (!target.closest('nav').length && !target.hasClass('hamburger')) {
-        $('.topLevel').hide()
-        $('.topLevel div ul').hide() // Close ul elements inside topLevel
-      }
-    }
-  })
+  //     // Check if the clicked element is not within the navigation menu or the hamburger button
+  //     if (!target.closest('nav').length && !target.hasClass('hamburger')) {
+  //       $('.topLevel').hide()
+  //       $('.topLevel div ul').hide() // Close ul elements inside topLevel
+  //     }
+  //   }
+  // })
 }
 
 function checkMediaQuery() {
