@@ -1901,6 +1901,7 @@ nav{
     background: lightgrey;
     left: 0px;
     width: 100%;
+    margin: 0;
     li{
       display: block;
       background: #e3e3e3;
@@ -1908,6 +1909,8 @@ nav{
   }
   
     @media(min-width: 768px){
+      max-height: unset;
+      overflow-y: unset;
       .hamburger{
         display: none;
       }

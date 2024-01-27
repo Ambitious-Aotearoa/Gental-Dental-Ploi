@@ -1751,12 +1751,17 @@ nav .secondLevel ul {
   background: lightgrey;
   left: 0px;
   width: 100%;
+  margin: 0;
 }
 nav .secondLevel ul li {
   display: block;
   background: #e3e3e3;
 }
 @media (min-width: 768px) {
+  nav {
+    max-height: unset;
+    overflow-y: unset;
+  }
   nav .hamburger {
     display: none;
   }
