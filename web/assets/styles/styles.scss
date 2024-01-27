@@ -1855,6 +1855,8 @@ nav{
   z-index: 10;
   max-height: 100vh;
   overflow-y: scroll;
+  background:yellow;
+
   .hamburger{
     background: lightgrey;
     color: #292929;
@@ -1865,13 +1867,14 @@ nav{
   }
   
   .topLevel{
+    height:100vh;
     display: none;
     position: static;
     background: red;
     margin: 0;
     padding: 0;
     list-style-type: none;
-    height:100vh;
+ 
     div {
       display: block;
       &:hover {
@@ -1894,6 +1897,10 @@ nav{
         }
       }
     }
+    > div:last-of-type{
+      background-color: purple;
+      padding-bottom: 100vh;
+    }
   }
   
   .secondLevel ul{
@@ -1913,6 +1920,7 @@ nav{
     @media(min-width: 768px){
       max-height: unset;
       overflow-y: unset;
+
       .hamburger{
         display: none;
       }
@@ -1932,6 +1940,10 @@ nav{
               flex-wrap: wrap;
             }
           }
+        }
+        > div:last-of-type{
+          background-color: purple;
+          padding-bottom: 0;
         }
       }
       .secondLevel ul{

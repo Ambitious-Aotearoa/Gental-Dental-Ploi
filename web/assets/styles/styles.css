@@ -1706,6 +1706,7 @@ nav {
   z-index: 10;
   max-height: 100vh;
   overflow-y: scroll;
+  background: yellow;
 }
 nav .hamburger {
   background: lightgrey;
@@ -1716,13 +1717,13 @@ nav .hamburger {
   display: block;
 }
 nav .topLevel {
+  height: 100vh;
   display: none;
   position: static;
   background: red;
   margin: 0;
   padding: 0;
   list-style-type: none;
-  height: 100vh;
 }
 nav .topLevel div {
   display: block;
@@ -1745,6 +1746,10 @@ nav .topLevel div a i {
   color: #292929;
   float: right;
   padding-left: 20px;
+}
+nav .topLevel > div:last-of-type {
+  background-color: purple;
+  padding-bottom: 100vh;
 }
 nav .secondLevel ul {
   display: none;
@@ -1782,6 +1787,10 @@ nav .secondLevel ul li {
   nav .topLevel div:hover .secondLevel ul {
     display: flex;
     flex-wrap: wrap;
+  }
+  nav .topLevel > div:last-of-type {
+    background-color: purple;
+    padding-bottom: 0;
   }
   nav .secondLevel ul li {
     width: 20%;
