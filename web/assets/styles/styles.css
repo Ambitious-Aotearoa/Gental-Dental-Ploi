@@ -1717,13 +1717,14 @@ nav .hamburger {
   display: block;
 }
 nav .topLevel {
-  height: 100vh;
+  min-height: 100vh;
   display: none;
   position: static;
   background: red;
   margin: 0;
   padding: 0;
   list-style-type: none;
+  padding-bottom: 50vh;
 }
 nav .topLevel div {
   display: block;
@@ -1749,7 +1750,6 @@ nav .topLevel div a i {
 }
 nav .topLevel > div:last-of-type {
   background-color: purple;
-  padding-bottom: 100vh;
 }
 nav .secondLevel ul {
   display: none;
@@ -1773,10 +1773,11 @@ nav .secondLevel ul li {
     display: none;
   }
   nav .topLevel {
-    height: unset;
+    min-height: unset;
     display: flex;
     position: relative;
     width: 100%;
+    padding-bottom: unset;
   }
   nav .topLevel div {
     width: 100%;
@@ -1790,7 +1791,6 @@ nav .secondLevel ul li {
   }
   nav .topLevel > div:last-of-type {
     background-color: purple;
-    padding-bottom: 0;
   }
   nav .secondLevel ul li {
     width: 20%;
