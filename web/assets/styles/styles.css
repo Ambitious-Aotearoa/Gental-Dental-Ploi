@@ -1814,5 +1814,10 @@ nav .topLevel > div .secondLevel ul li a {
     min-width: 33.333%;
   }
 }
+@media (min-width: 1300px) {
+  nav .topLevel div .secondLevel ul li {
+    min-width: 20%;
+  }
+}
 
 /*# sourceMappingURL=styles.css.map */
