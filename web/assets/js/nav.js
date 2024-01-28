@@ -20,15 +20,15 @@ function navigation() {
     }
   })
 
-  ////show dropdowns when clicking on menu items
+  //show dropdowns when clicking on menu items
   $('.topLevel div').click(function (e) {
     e.stopPropagation()
     $(this).find('ul').toggle()
   })
 
-  // Close hamburger menu and ul toggles when clicking outside on mobile devices
+  /////Close hamburger menu and ul toggles when clicking outside on mobile devices
   $(document).click(function (event) {
-    if (window.innerWidth <= 768) {
+    if (window.innerWidth <= 600) {
       var target = $(event.target)
 
       // Check if the clicked element is not within the navigation menu or the hamburger button
@@ -44,7 +44,7 @@ function navigation() {
 
 //stop menu from disappearing when adjusting browser from mobile to desktop
 function checkMediaQuery() {
-  const mediaQuery = window.matchMedia('(min-width: 768px)')
+  const mediaQuery = window.matchMedia('(min-width: 600px)')
   // Check if the media query matches
   if (!mediaQuery.matches) {
     $('.topLevel').css('display', 'none')

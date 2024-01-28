@@ -1708,7 +1708,7 @@ nav {
   overflow-y: scroll;
 }
 nav .hamburger {
-  background: lightgrey;
+  background: #fff;
   color: #292929;
   font-size: 24px;
   padding: 0.6em;
@@ -1722,46 +1722,58 @@ nav .topLevel {
   padding: 0;
   list-style-type: none;
 }
-nav .topLevel div {
+nav .topLevel > div {
   display: block;
   background: white;
+  padding: 15px;
+  border-bottom: 1px solid #E1EFFE;
 }
-nav .topLevel div:hover {
-  background: lightgrey;
+nav .topLevel > div:hover {
+  background: #E1EFFE;
 }
-nav .topLevel div:hover ul {
+nav .topLevel > div:hover ul {
   display: none;
 }
-nav .topLevel div a {
+nav .topLevel > div a {
   color: #292929 !important;
   text-decoration: none !important;
+}
+nav .topLevel > div a span {
   padding: 15px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
+  margin: 0;
 }
-nav .topLevel div a i {
-  color: #292929;
-  float: right;
-  padding-left: 20px;
+nav .topLevel > div.drop {
+  padding: 0;
+  padding-top: 15px;
 }
-nav .topLevel > div:last-of-type {
-  background-color: purple;
+nav .topLevel > div .secondLevel {
+  margin-top: 15px;
 }
-nav .secondLevel ul {
+nav .topLevel > div .secondLevel ul {
   display: none;
   position: static;
   min-width: 200px;
-  background: lightgrey;
+  background: #EBF5FF;
   left: 0px;
   width: 100%;
   margin: 0;
 }
-nav .secondLevel ul li {
+nav .topLevel > div .secondLevel ul li {
   display: block;
-  background: #e3e3e3;
 }
-@media (min-width: 768px) {
+nav .topLevel > div .secondLevel ul li:hover {
+  background: #E1EFFE;
+}
+nav .topLevel > div .secondLevel ul li a img {
+  width: 40px;
+  margin-right: 10px;
+}
+nav .topLevel > div .secondLevel ul li a {
+  display: flex;
+  align-items: center;
+  padding: 15px;
+}
+@media (min-width: 600px) {
   nav {
     max-height: unset;
     overflow-y: unset;
@@ -1778,23 +1790,28 @@ nav .secondLevel ul li {
     width: 100%;
   }
   nav .topLevel div a {
-    justify-content: flex-start;
+    display: block;
   }
   nav .topLevel div:hover .secondLevel ul {
     display: flex;
     flex-wrap: wrap;
   }
-  nav .topLevel > div:last-of-type {
-    background-color: purple;
+  nav .topLevel div .secondLevel ul {
+    display: none;
   }
-  nav .secondLevel ul li {
-    width: 20%;
+  nav .topLevel div .secondLevel ul li {
+    min-width: 50%;
   }
-  nav .secondLevel ul #services {
-    width: 20%;
+  nav .topLevel div .secondLevel ul li a {
+    justify-content: flex-start;
   }
-  nav .secondLevel ul {
+  nav .topLevel div .secondLevel ul {
     position: absolute;
+  }
+}
+@media (min-width: 800px) {
+  nav .topLevel div .secondLevel ul li {
+    min-width: 33.333%;
   }
 }
 
