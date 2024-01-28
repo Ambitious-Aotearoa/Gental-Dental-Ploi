@@ -20,7 +20,7 @@ function navigation() {
     }
   })
 
-  // show dropdowns when clicking on menu items
+  ////show dropdowns when clicking on menu items
   $('.topLevel div').click(function (e) {
     e.stopPropagation()
     $(this).find('ul').toggle()
