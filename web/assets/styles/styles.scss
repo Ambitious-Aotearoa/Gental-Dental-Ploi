@@ -27,12 +27,8 @@
   box-sizing: border-box;
 }
 
-html{
-  overscroll-behavior: none;
-}
 
 body {
-  overscroll-behavior: none;
   z-index: 1;
   position: relative;
   height: 100%;
@@ -1860,7 +1856,6 @@ nav{
   z-index: 10;
   max-height: 100vh;
   overflow-y: scroll;
-  background:yellow;
 
   .hamburger{
     background: lightgrey;
@@ -1872,16 +1867,14 @@ nav{
   }
   
   .topLevel{
-    min-height:100vh;
     display: none;
     position: static;
-    background: red;
     margin: 0;
     padding: 0;
     list-style-type: none;
-    padding-bottom: 50vh;
     div {
       display: block;
+      background: white;
       &:hover {
         background: lightgrey;
       }
@@ -1930,11 +1923,9 @@ nav{
       }
 
      .topLevel{
-        min-height: unset;
         display: flex;
         position: relative;
         width: 100%;
-        padding-bottom: unset;
         div {
           width:100%;
           a{
