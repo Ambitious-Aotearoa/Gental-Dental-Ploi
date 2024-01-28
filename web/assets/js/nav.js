@@ -1,12 +1,9 @@
-var hamburgerToggled = false
-
 function navigation() {
   // Toggle hamburger menu
   $('nav .hamburger').click(function (event) {
     event.stopPropagation()
     var topLevel = $('.topLevel')
     topLevel.toggle()
-    hamburgerToggled = !hamburgerToggled
 
     if (!topLevel.is(':visible')) {
       // If hamburger menu is closed, hide all ul elements inside topLevel
@@ -65,5 +62,4 @@ $(document).ready(function () {
 // Check on browser resize
 $(window).resize(function () {
   checkMediaQuery()
-  location.reload()
 })
