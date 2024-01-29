@@ -2094,6 +2094,9 @@ nav{
         .secondLevel{
           .viewWrapper{
             display:flex !important;
+            .blogNav{
+              max-width:25%;
+            }
           }
         }
       }

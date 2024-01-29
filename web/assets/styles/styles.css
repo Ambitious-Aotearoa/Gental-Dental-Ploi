@@ -1904,6 +1904,9 @@ nav .topLevel .viewWrapper, nav .topLevel:hover .secondLevel .viewWrapper {
   nav .topLevel div:hover .secondLevel .viewWrapper {
     display: flex !important;
   }
+  nav .topLevel div:hover .secondLevel .viewWrapper .blogNav {
+    max-width: 25%;
+  }
 }
 
 /*# sourceMappingURL=styles.css.map */
