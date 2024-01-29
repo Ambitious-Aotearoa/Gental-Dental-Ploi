@@ -1867,26 +1867,16 @@ nav{
   }
   
   .topLevel{
-      //mobile jq
-    display: none;
     position: static;
     margin: 0;
     padding: 0;
     list-style-type: none;
-    > div {
-
+    > div{
       display: block;
       background: white;
-      
       padding:15px;
       border-bottom:1px solid $accent-150;
-      &:hover {
-        background:$accent-150;
-      }
-      &:hover ul{
-        ////mobile jq
-        display: none;
-      }
+
       a {
         color: #292929 !important;
         text-decoration: none !important;
@@ -1896,41 +1886,41 @@ nav{
         }
       }
 
-      &.drop{
+      &.dropdown{
         padding:0;
         padding-top:15px;
-        
       }
+
       .secondLevel{
         margin-top:15px;
-      }
-      .secondLevel ul{
-        ////mobile jq
-       display: none; 
-        position: static;
-        min-width: 200px;
-        background:$accent-50;
-        left: 0px;
-        width: 100%;
-        margin: 0;
-        li{
-          display: block;
-          &:hover{
-            background:$accent-150;
-          }
-          a img{
-            width:40px;
-            margin-right: 10px;
-          }
-          a{
-            display: flex;
-            align-items: center;
-            padding: 15px;
+        ul{
+          position: static;
+          min-width: 200px;
+          background:$accent-50;
+          left: 0px;
+          width: 100%;
+          margin: 0;
+          li{
+            display: block;
+            &:hover{
+              background:$accent-150;
+            }
+            a img{
+              width:40px;
+              margin-right: 10px;
+            }
+            a{
+              display: flex;
+              align-items: center;
+              padding: 15px;
+            }
           }
         }
       }
+      &:hover {
+        background:$accent-150;
+      }
     }
-
     .blogNav{
       padding: 15px;
       @include transition;
@@ -1959,6 +1949,14 @@ nav{
         background-color: $accent-700;
       }
 
+    }
+
+
+    ////mobile jq
+    .topLevel,
+    .viewWrapper,
+    &:hover .secondLevel .viewWrapper{
+      display: none;
     }
   }
   

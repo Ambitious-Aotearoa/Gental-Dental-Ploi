@@ -1716,7 +1716,6 @@ nav .hamburger {
   display: block;
 }
 nav .topLevel {
-  display: none;
   position: static;
   margin: 0;
   padding: 0;
@@ -1728,12 +1727,6 @@ nav .topLevel > div {
   padding: 15px;
   border-bottom: 1px solid #E1EFFE;
 }
-nav .topLevel > div:hover {
-  background: #E1EFFE;
-}
-nav .topLevel > div:hover ul {
-  display: none;
-}
 nav .topLevel > div a {
   color: #292929 !important;
   text-decoration: none !important;
@@ -1742,7 +1735,7 @@ nav .topLevel > div a span {
   padding: 15px;
   margin: 0;
 }
-nav .topLevel > div.drop {
+nav .topLevel > div.dropdown {
   padding: 0;
   padding-top: 15px;
 }
@@ -1750,7 +1743,6 @@ nav .topLevel > div .secondLevel {
   margin-top: 15px;
 }
 nav .topLevel > div .secondLevel ul {
-  display: none;
   position: static;
   min-width: 200px;
   background: #EBF5FF;
@@ -1772,6 +1764,9 @@ nav .topLevel > div .secondLevel ul li a {
   display: flex;
   align-items: center;
   padding: 15px;
+}
+nav .topLevel > div:hover {
+  background: #E1EFFE;
 }
 nav .topLevel .blogNav {
   padding: 15px;
@@ -1802,6 +1797,10 @@ nav .topLevel .blogNav:hover {
   transition-duration: 0.3s;
   transition-timing-function: ease-in;
   background-color: #1a56db;
+}
+nav .topLevel .topLevel,
+nav .topLevel .viewWrapper, nav .topLevel:hover .secondLevel .viewWrapper {
+  display: none;
 }
 @media (min-width: 600px) {
   nav {

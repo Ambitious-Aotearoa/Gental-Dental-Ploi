@@ -23,7 +23,7 @@ function navigation() {
   //show dropdowns when clicking on menu items
   $('.topLevel div').click(function (e) {
     e.stopPropagation()
-    $(this).find('ul').toggle()
+    $(this).find('.viewWrapper').toggle()
   })
 
   /////Close hamburger menu and ul toggles when clicking outside on mobile devices

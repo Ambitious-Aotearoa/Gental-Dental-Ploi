@@ -10,10 +10,11 @@
       <nav>
         <div class="hamburger"><i class="fa fa-bars"></i></div>
         <div class="topLevel">
-          <div class="drop">
+          <div class="dropdown">
             <a href="/about-us"><span>About Us </span></a>
             <div class="secondLevel">
-              <ul>
+              <div class="viewWrapper">
+                <ul>
                 {{ _self.navItem('What to Expect', 'what-to-expect', 'tooth-2.svg') }}
                 {{ _self.navItem('Digital Dentistry', 'digital-dentistry', 'computer-1.svg') }}
                 {{ _self.navItem('IV Sedation', 'iv-sedation', 'medicine-1.svg') }}
@@ -21,55 +22,56 @@
                 {{ _self.navItem('Payments', 'payments', 'smart-card-1.svg') }}
               </ul>
             </div>
+            </div>
           </div>
 
-          <div class="drop">
+          <div class="dropdown">
             <a href="/services"><span>Services</span></a>
             <div class="secondLevel" id="services">
-              <ul>
+              <div class="viewWrapper">
+                  <ul>
+                    {{ _self.navItem('Amalgam Removal', 'amalgam-removal', 'amalgam.svg') }}
+                    {{ _self.navItem("Children's Dentistry", 'childrens-dentistry', 'childrens.svg') }}
+                    {{ _self.navItem('Cosmetic Dentistry', 'cosmetic-dentistry', 'cosmetic.svg') }}
+                    {{ _self.navItem('Dental Bridges', 'dental-bridges', 'bridges.svg') }}
+                    {{ _self.navItem('Dental Crowns', 'dental-crowns', 'crowns.svg') }}
+                    {{ _self.navItem('Dental Implants', 'dental-implants', 'implants.svg') }}
+                    {{ _self.navItem('Dentures', 'dentures', 'dentures.svg') }}
+                    {{ _self.navItem('Emergency Dentistry', 'emergency-dentist', 'emergency-dental.svg') }}
+                    {{ _self.navItem('Exam X-ray', 'exam-xray', 'exam-xray.svg') }}
+                    {{ _self.navItem('Extractions', 'extractions-wisdom-teeth', 'extractions.svg') }}
 
-                {# {{ _self.navItem('Amalgam Removal', 'amalgam-removal', 'amalgam.svg') }}
-                {{ _self.navItem("Children's Dentistry", 'childrens-dentistry', 'childrens.svg') }}
-                {{ _self.navItem('Cosmetic Dentistry', 'cosmetic-dentistry', 'cosmetic.svg') }}
-                {{ _self.navItem('Dental Bridges', 'dental-bridges', 'bridges.svg') }}
-                {{ _self.navItem('Dental Crowns', 'dental-crowns', 'crowns.svg') }}
-                {{ _self.navItem('Dental Implants', 'dental-implants', 'implants.svg') }}
-                {{ _self.navItem('Dentures', 'dentures', 'dentures.svg') }}
-                {{ _self.navItem('Emergency Dentistry', 'emergency-dentist', 'emergency-dental.svg') }}
-                {{ _self.navItem('Exam X-ray', 'exam-xray', 'exam-xray.svg') }}
-                {{ _self.navItem('Extractions', 'extractions-wisdom-teeth', 'extractions.svg') }} #}
-
-                {# {{ _self.navItem('Fillings', 'fillings', 'fillings.svg') }}
-                {{ _self.navItem('Gentle Braces', 'gentle-braces', 'bracers.svg') }}
-                {{ _self.navItem('Hygiene Treatments', 'hygiene-treatment', 'hygeine.svg') }}
-                {{ _self.navItem('Invisalign', 'invisalign', 'invisalign.svg') }}
-                {{ _self.navItem('Periodontal Treatments', 'periodontal-treatment', 'periodontal.svg') }}
-                {{ _self.navItem('Root Canal Therapy', 'root-canal-therapy', 'root-canal.svg') }}
-                {{ _self.navItem('Teeth Whitening', 'teeth-whitening', 'whitening.svg') }} #}
-                {{ _self.navItem('Veneers', 'veneers', 'veneers.svg') }}
-              </ul>
-              <div class="blogNav bg-900 dark">
-                <a href="{{ mostRecentPostX.url}}">
-                    {% set blogImg = logos.miniBlogImage.one() %}
-                    <div>
-                      <img src="{{ blogImg.getUrl()  }}" alt="{{blogImg.alt}}" />
-                    </div>
-                    <p class="date">{{ mostRecentPostX.postDate|date('d-m-Y')}}</p>
-                    {% if mostRecentPostX.title %}
-                    <p class="title">{{mostRecentPostX.title}}</p>
-                    {% endif %}
-                    {% if mostRecentPostX.generalText %}
-                    {% set blogIntro =  mostRecentPostX.generalText|split(' ') %}
-                    {% set introChop = blogIntro|slice(0, 20)|join(' ') %}
-                    <p>{{introChop}} ...</p>
-                    {% endif %}
-                </a>
+                    {{ _self.navItem('Fillings', 'fillings', 'fillings.svg') }}
+                    {{ _self.navItem('Gentle Braces', 'gentle-braces', 'bracers.svg') }}
+                    {{ _self.navItem('Hygiene Treatments', 'hygiene-treatment', 'hygeine.svg') }}
+                    {{ _self.navItem('Invisalign', 'invisalign', 'invisalign.svg') }}
+                    {{ _self.navItem('Periodontal Treatments', 'periodontal-treatment', 'periodontal.svg') }}
+                    {{ _self.navItem('Root Canal Therapy', 'root-canal-therapy', 'root-canal.svg') }}
+                    {{ _self.navItem('Teeth Whitening', 'teeth-whitening', 'whitening.svg') }}
+                    {{ _self.navItem('Veneers', 'veneers', 'veneers.svg') }}
+                  </ul>
+                  <div class="blogNav bg-900 dark">
+                    <a href="{{ mostRecentPostX.url}}">
+                        {% set blogImg = logos.miniBlogImage.one() %}
+                        <div>
+                          <img src="{{ blogImg.getUrl()  }}" alt="{{blogImg.alt}}" />
+                        </div>
+                        <p class="date">{{ mostRecentPostX.postDate|date('d-m-Y')}}</p>
+                        {% if mostRecentPostX.title %}
+                        <p class="title">{{mostRecentPostX.title}}</p>
+                        {% endif %}
+                        {% if mostRecentPostX.generalText %}
+                        {% set blogIntro =  mostRecentPostX.generalText|split(' ') %}
+                        {% set introChop = blogIntro|slice(0, 20)|join(' ') %}
+                        <p>{{introChop}} ...</p>
+                        {% endif %}
+                    </a>
+                  </div>
               </div>
             </div>
           </div>
 
           <div><a href="/blogs">Blogs</a></div>
-          
           <div><a href="contact-us">Contact</a></div>
         </div>
       </nav>
