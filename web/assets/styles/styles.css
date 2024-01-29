@@ -1773,6 +1773,36 @@ nav .topLevel > div .secondLevel ul li a {
   align-items: center;
   padding: 15px;
 }
+nav .topLevel .blogNav {
+  padding: 15px;
+  transition-property: all;
+  transition-duration: 0.3s;
+  transition-timing-function: ease-in;
+}
+nav .topLevel .blogNav a {
+  text-wrap: wrap;
+}
+nav .topLevel .blogNav a .date {
+  color: #2cdcac;
+}
+nav .topLevel .blogNav a div {
+  display: flex;
+  justify-content: flex-end;
+}
+nav .topLevel .blogNav a div img {
+  max-width: 100px;
+}
+nav .topLevel .blogNav a .title {
+  font-family: "Recoleta", sans-serif;
+  font-size: 1.2em;
+  line-height: 1;
+}
+nav .topLevel .blogNav:hover {
+  transition-property: all;
+  transition-duration: 0.3s;
+  transition-timing-function: ease-in;
+  background-color: #1a56db;
+}
 @media (min-width: 600px) {
   nav {
     max-height: unset;

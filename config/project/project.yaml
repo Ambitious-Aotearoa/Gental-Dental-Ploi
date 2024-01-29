@@ -1,4 +1,4 @@
-dateModified: 1706151991
+dateModified: 1706488650
 email:
   fromEmail: jennifer@ambitious.co.nz
   fromName: gentledental
@@ -152,6 +152,7 @@ meta:
     b188fbe2-2596-481b-85e3-0e96a5a35161: Payments # Payments
     b454ab12-0bbe-435c-89a3-478f946d7408: 'Dental Crowns' # Dental Crowns
     b727dcae-b429-41a0-8818-d330b9af7c12: 'Information Points' # Information Points
+    bc03364c-612d-4dc6-9d13-b661baf48e2f: 'Mini Blog Image' # Mini Blog Image
     bcad9542-f512-4326-9cbb-beb230689ffc: 'Button Link' # Button Link
     bd6ff484-a3e8-4c42-ac14-545320aaa5f4: 'New Bg Image' # New Bg Image
     c0c99712-082d-4260-bc9d-9068d7fe6846: Dentures # Dentures

@@ -52,6 +52,18 @@ fieldLayouts:
             userCondition: null
             warning: null
             width: 100
+          -
+            elementCondition: null
+            fieldUid: bc03364c-612d-4dc6-9d13-b661baf48e2f # Mini Blog Image
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 8acc0d87-4b5a-4d57-832b-c2d7b3300fe3
+            userCondition: null
+            warning: null
+            width: 100
         name: Logo
         uid: 3be9ba76-fd92-4d4c-8e66-798f11ef9271
         userCondition: null

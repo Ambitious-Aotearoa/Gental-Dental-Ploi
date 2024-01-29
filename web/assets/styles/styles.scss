@@ -1867,6 +1867,7 @@ nav{
   }
   
   .topLevel{
+      //mobile jq
     display: none;
     position: static;
     margin: 0;
@@ -1883,7 +1884,7 @@ nav{
         background:$accent-150;
       }
       &:hover ul{
-        //mobile jq
+        ////mobile jq
         display: none;
       }
       a {
@@ -1904,7 +1905,7 @@ nav{
         margin-top:15px;
       }
       .secondLevel ul{
-        //mobile jq
+        ////mobile jq
        display: none; 
         position: static;
         min-width: 200px;
@@ -1928,6 +1929,36 @@ nav{
           }
         }
       }
+    }
+
+    .blogNav{
+      padding: 15px;
+      @include transition;
+      a{
+        text-wrap: wrap;
+        .date{
+          color:$base-accent-color
+        }
+        div{
+          display: flex;
+          justify-content: flex-end;
+          img{
+            max-width:100px;
+          }
+        }
+
+        .title{
+          font-family: $header-font;
+          font-size:$base-font-size*1.2;
+          line-height: 1;
+        }
+
+      }
+      &:hover{
+        @include transition;
+        background-color: $accent-700;
+      }
+
     }
   }
   
