@@ -1698,6 +1698,9 @@ h2.pad-t{
     .blog-entry{
       padding: 20px;
       text-wrap: wrap;
+      white-space: normal;
+      display: inline-block;
+      word-break: break-word;
       @include transition;
       p{
         color: $base-font-color;
@@ -1789,6 +1792,9 @@ h2.pad-t{
     }
     a{
       text-wrap: wrap;
+      white-space: normal;
+      display: inline-block;
+      word-break: break-word;
       color:$base-font-color;
       &:hover{
         p{
@@ -1965,6 +1971,9 @@ nav{
       @include transition;
       a{
         text-wrap: wrap;
+        white-space: normal;
+        display: inline-block;
+        word-break: break-word;
         text-align: left;
         .date{
           color:$base-accent-color
