@@ -48,7 +48,6 @@ a {
   color: #2cdcac;
   transition: color 0.3s ease-in-out;
   text-decoration: none;
-  white-space: nowrap;
 }
 a:hover, a:focus {
   color: #1eb78d;
@@ -1545,7 +1544,6 @@ h2.pad-t {
 }
 .blogs .blog-entry-wrap .blog-entry {
   padding: 20px;
-  text-wrap: wrap;
   transition-property: all;
   transition-duration: 0.2s;
   transition-timing-function: ease-in;
@@ -1637,7 +1635,6 @@ h2.pad-t {
   border-bottom-width: 0;
 }
 .blog-entry .third a {
-  text-wrap: wrap;
   color: #374151;
 }
 .blog-entry .third a:hover p {
@@ -1749,6 +1746,7 @@ nav .topLevel {
 nav .topLevel > div {
   display: block;
   background: white;
+  background-color: pink;
   padding: 15px;
   border-bottom: 1px solid #E1EFFE;
   transition-property: all;
@@ -1813,7 +1811,6 @@ nav .topLevel .blogNav {
   transition-timing-function: ease-in;
 }
 nav .topLevel .blogNav a {
-  text-wrap: wrap;
   text-align: left;
 }
 nav .topLevel .blogNav a .date {

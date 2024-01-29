@@ -61,7 +61,7 @@ a {
   color: $base-accent-color;
   transition: color $base-transition-duration $base-transition-timing;
   text-decoration: none;
-  white-space: nowrap;
+  // white-space: nowrap;
   &:hover,
   &:focus {
     color: darken($base-accent-color, 10%);
@@ -1697,10 +1697,7 @@ h2.pad-t{
     padding:calc($base - 40px);
     .blog-entry{
       padding: 20px;
-      text-wrap: wrap;
-      white-space: normal;
-      display: inline-block;
-      word-break: break-word;
+      // text-wrap: wrap;
       @include transition;
       p{
         color: $base-font-color;
@@ -1791,10 +1788,7 @@ h2.pad-t{
       }
     }
     a{
-      text-wrap: wrap;
-      white-space: normal;
-      display: inline-block;
-      word-break: break-word;
+      // text-wrap: wrap;
       color:$base-font-color;
       &:hover{
         p{
@@ -1909,6 +1903,7 @@ nav{
     > div{
       display: block;
       background: white;
+      background-color:pink;
       padding:15px;
       border-bottom:1px solid $accent-150;
 
@@ -1970,10 +1965,7 @@ nav{
       padding: 15px;
       @include transition;
       a{
-        text-wrap: wrap;
-        white-space: normal;
-        display: inline-block;
-        word-break: break-word;
+        // text-wrap: wrap;
         text-align: left;
         .date{
           color:$base-accent-color
