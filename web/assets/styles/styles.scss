@@ -1599,7 +1599,10 @@ h2.pad-t{
   }
 
   .logo img{
-    max-width:150px
+    max-width:600px;
+    @media (min-width:600px){
+      max-width:150px;
+    }
   }
 
   ul li a{
@@ -1851,6 +1854,18 @@ header{
   z-index: 5;
   position: fixed;
   width: 100%;
+  .logo{
+    padding:10px 10vw;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    img{
+      width:100px;
+    }
+    .bttn{
+      margin-top:0;
+    }
+  }
 }
 
 
@@ -1978,6 +1993,7 @@ nav{
       display: flex;
       position: relative;
       width: 100%;
+      text-align: center;
       > div {
         width:100%;
         a{
@@ -1985,10 +2001,12 @@ nav{
         }
 
         .secondLevel {
+          background-color: $white;
           position: absolute;
           width: 100vw;
           left:0px;
           ul{
+            background-color: $white;
             display: flex;
             flex-wrap: wrap;
             li{
