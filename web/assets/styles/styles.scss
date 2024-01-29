@@ -105,7 +105,7 @@ ul {
     }
   }
   &:hover a{
-      background-color: lighten($base-accent-color, 7%);
+      background-color: lighten($base-accent-color, 10%);
       @include transition;
     
     p{
@@ -394,7 +394,13 @@ h2.pad-t{
   width: 100%;
 }
 
-////navigation
+
+
+
+
+
+
+
 
 
 
@@ -559,8 +565,6 @@ h2.pad-t{
 
 //style block 5
 .style-five{
-
-
   > .flex-wrap{
     @media #{$mq-medium}{
       padding-top:4%;
@@ -1023,20 +1027,8 @@ h2.pad-t{
 
 
 
-.dental-crowns,
-.dental-implants,
-.dental-bridges,
-.dentures,
-.veneers,
-.fillings,
-.braces,
-.invisalign{
-  .style-one{
-    @media #{$mq-medium}{
-      padding-top:$base;
-    }
-  }
-}
+
+
 
 .dental-bridges,
 .exam,
@@ -1222,11 +1214,11 @@ h2.pad-t{
 }
 
 .iv-sedation{
-  .style-one{
-    @media #{$mq-medium}{
-      padding-top:$base;
-    }
-  }
+  // .style-one{
+  //   @media #{$mq-medium}{
+  //     padding-top:$base;
+  //   }
+  // }
   .style-five.pad-all {
     @media #{$mq-medium}{
       padding-bottom:$base;
@@ -1601,7 +1593,7 @@ h2.pad-t{
   .logo img{
     max-width:600px;
     @media (min-width:600px){
-      max-width:150px;
+      max-width:8vw;
     }
   }
 
@@ -1848,14 +1840,27 @@ h2.pad-t{
 }
 
 
+.style-one{
+  padding-top:calc($base + $base);
+  @media (min-width:600px){
+    padding-top:calc($base + 16vw);
+  }
+  @media #{$mq-medium}{
+    padding-top:calc($base + 8vw);
+  }
+  @media #{$mq-figma}{
+    padding-top:calc($base + 3vw);
+  }
+}
+
+
 header{
   background-color: $accent-900;
   position: relative;
   z-index: 5;
-  position: fixed;
   width: 100%;
   .logo{
-    padding:10px 10vw;
+    padding:10px;
     display: flex;
     flex-direction: row;
     justify-content: space-between;
@@ -1864,6 +1869,12 @@ header{
     }
     .bttn{
       margin-top:0;
+    }
+  }
+  @media (min-width:600px){
+    position: fixed;
+    .logo{
+      padding:10px 10vw;
     }
   }
 }
@@ -1920,22 +1931,31 @@ nav{
           margin: 0;
           li{
             display: block;
-            &:hover{
-              background:$accent-150;
-            }
-            a img{
-              width:40px;
-              margin-right: 10px;
-            }
             a{
               display: flex;
               align-items: center;
               padding: 15px;
+              img{
+                @include transition;
+                width:40px;
+                margin-right: 10px;
+              }
+            }
+            &:hover{
+              a{
+                img{
+                  margin-right:20px;
+                  transform: scale(1.2);
+                  @include transition;
+                }
+              }
             }
           }
         }
       }
+      @include transition;
       &:hover {
+        @include transition;
         background:$accent-150;
       }
     }
@@ -1945,6 +1965,7 @@ nav{
       @include transition;
       a{
         text-wrap: wrap;
+        text-align: left;
         .date{
           color:$base-accent-color
         }
@@ -1952,13 +1973,13 @@ nav{
           display: flex;
           justify-content: flex-end;
           img{
-            max-width:100px;
+            max-width:150px;
           }
         }
 
         .title{
           font-family: $header-font;
-          font-size:$base-font-size*1.2;
+          font-size:$base-font-size*1.5;
           line-height: 1;
         }
 
@@ -2021,7 +2042,7 @@ nav{
         &:hover{
           .secondLevel{
             .viewWrapper {
-              display: flex;
+              display: block;
               width: 100%;
             }
           }
@@ -2050,21 +2071,32 @@ nav{
       }
     }
   }
+
+
   @media(min-width:1300px){
     .topLevel div{
       .secondLevel{
         ul{
           li{
             min-width:20%;
+            a img{
+                width:2.5vw;
+            }
           }
         }
         &#services{
           ul li{
-            width:25%;
+            width:33.33%;
+          }
+        }
+      }
+      &:hover{
+        .secondLevel{
+          .viewWrapper{
+            display:flex !important;
           }
         }
       }
     }
   }
-
 }

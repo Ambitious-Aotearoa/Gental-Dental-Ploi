@@ -74,7 +74,7 @@ ul {
   font-family: "Recoleta", sans-serif;
   border-radius: 6vw;
   transition-property: all;
-  transition-duration: 0.3s;
+  transition-duration: 0.2s;
   transition-timing-function: ease-in;
 }
 .bttn a p {
@@ -84,7 +84,7 @@ ul {
   margin-right: 0.8em;
   margin-bottom: 0;
   transition-property: all;
-  transition-duration: 0.3s;
+  transition-duration: 0.2s;
   transition-timing-function: ease-in;
 }
 .bttn a svg {
@@ -93,15 +93,15 @@ ul {
   width: 1.2em;
 }
 .bttn:hover a {
-  background-color: #4be1b8;
+  background-color: #58e3bd;
   transition-property: all;
-  transition-duration: 0.3s;
+  transition-duration: 0.2s;
   transition-timing-function: ease-in;
 }
 .bttn:hover a p {
   margin-right: 1.2em;
   transition-property: all;
-  transition-duration: 0.3s;
+  transition-duration: 0.2s;
   transition-timing-function: ease-in;
 }
 
@@ -975,19 +975,6 @@ h2.pad-t {
   }
 }
 
-@media (min-width: 64em) {
-  .dental-crowns .style-one,
-  .dental-implants .style-one,
-  .dental-bridges .style-one,
-  .dentures .style-one,
-  .veneers .style-one,
-  .fillings .style-one,
-  .braces .style-one,
-  .invisalign .style-one {
-    padding-top: 6vw;
-  }
-}
-
 @media (min-width: 85.375em) {
   .dental-bridges .style-five .max-img-one img,
   .exam .style-five .max-img-one img,
@@ -1147,11 +1134,6 @@ h2.pad-t {
   border-top: 1px solid #f3f4f6;
 }
 
-@media (min-width: 64em) {
-  .iv-sedation .style-one {
-    padding-top: 6vw;
-  }
-}
 @media (min-width: 64em) {
   .iv-sedation .style-five.pad-all {
     padding-bottom: 6vw;
@@ -1421,7 +1403,7 @@ h2.pad-t {
 .footer ul li a {
   color: #233876;
   transition-property: all;
-  transition-duration: 0.3s;
+  transition-duration: 0.2s;
   transition-timing-function: ease-in;
 }
 .footer ul li a:hover {
@@ -1472,7 +1454,7 @@ h2.pad-t {
 }
 @media (min-width: 600px) {
   .footer .logo img {
-    max-width: 150px;
+    max-width: 8vw;
   }
 }
 .footer ul li a svg {
@@ -1565,7 +1547,7 @@ h2.pad-t {
   padding: 20px;
   text-wrap: wrap;
   transition-property: all;
-  transition-duration: 0.3s;
+  transition-duration: 0.2s;
   transition-timing-function: ease-in;
 }
 .blogs .blog-entry-wrap .blog-entry p {
@@ -1575,7 +1557,7 @@ h2.pad-t {
 .blogs .blog-entry-wrap .blog-entry:hover {
   opacity: 0.5;
   transition-property: all;
-  transition-duration: 0.3s;
+  transition-duration: 0.2s;
   transition-timing-function: ease-in;
 }
 .blogs .blog-entry-wrap .blog-entry .img-wrapper {
@@ -1660,7 +1642,7 @@ h2.pad-t {
 }
 .blog-entry .third a:hover p {
   transition-property: all;
-  transition-duration: 0.3s;
+  transition-duration: 0.2s;
   transition-timing-function: ease-in;
   color: #2cdcac;
 }
@@ -1679,7 +1661,7 @@ h2.pad-t {
 }
 .blog-entry .third p {
   transition-property: all;
-  transition-duration: 0.3s;
+  transition-duration: 0.2s;
   transition-timing-function: ease-in;
 }
 @media (min-width: 64em) {
@@ -1699,15 +1681,33 @@ h2.pad-t {
   margin-bottom: 2em;
 }
 
+.style-one {
+  padding-top: 12vw;
+}
+@media (min-width: 600px) {
+  .style-one {
+    padding-top: 22vw;
+  }
+}
+@media (min-width: 64em) {
+  .style-one {
+    padding-top: 14vw;
+  }
+}
+@media (min-width: 94em) {
+  .style-one {
+    padding-top: 9vw;
+  }
+}
+
 header {
   background-color: #233876;
   position: relative;
   z-index: 5;
-  position: fixed;
   width: 100%;
 }
 header .logo {
-  padding: 10px 10vw;
+  padding: 10px;
   display: flex;
   flex-direction: row;
   justify-content: space-between;
@@ -1717,6 +1717,14 @@ header .logo img {
 }
 header .logo .bttn {
   margin-top: 0;
+}
+@media (min-width: 600px) {
+  header {
+    position: fixed;
+  }
+  header .logo {
+    padding: 10px 10vw;
+  }
 }
 
 nav {
@@ -1743,6 +1751,9 @@ nav .topLevel > div {
   background: white;
   padding: 15px;
   border-bottom: 1px solid #E1EFFE;
+  transition-property: all;
+  transition-duration: 0.2s;
+  transition-timing-function: ease-in;
 }
 nav .topLevel > div a {
   color: #292929 !important;
@@ -1770,29 +1781,40 @@ nav .topLevel > div .secondLevel ul {
 nav .topLevel > div .secondLevel ul li {
   display: block;
 }
-nav .topLevel > div .secondLevel ul li:hover {
-  background: #E1EFFE;
-}
-nav .topLevel > div .secondLevel ul li a img {
-  width: 40px;
-  margin-right: 10px;
-}
 nav .topLevel > div .secondLevel ul li a {
   display: flex;
   align-items: center;
   padding: 15px;
 }
+nav .topLevel > div .secondLevel ul li a img {
+  transition-property: all;
+  transition-duration: 0.2s;
+  transition-timing-function: ease-in;
+  width: 40px;
+  margin-right: 10px;
+}
+nav .topLevel > div .secondLevel ul li:hover a img {
+  margin-right: 20px;
+  transform: scale(1.2);
+  transition-property: all;
+  transition-duration: 0.2s;
+  transition-timing-function: ease-in;
+}
 nav .topLevel > div:hover {
+  transition-property: all;
+  transition-duration: 0.2s;
+  transition-timing-function: ease-in;
   background: #E1EFFE;
 }
 nav .topLevel .blogNav {
   padding: 15px;
   transition-property: all;
-  transition-duration: 0.3s;
+  transition-duration: 0.2s;
   transition-timing-function: ease-in;
 }
 nav .topLevel .blogNav a {
   text-wrap: wrap;
+  text-align: left;
 }
 nav .topLevel .blogNav a .date {
   color: #2cdcac;
@@ -1802,16 +1824,16 @@ nav .topLevel .blogNav a div {
   justify-content: flex-end;
 }
 nav .topLevel .blogNav a div img {
-  max-width: 100px;
+  max-width: 150px;
 }
 nav .topLevel .blogNav a .title {
   font-family: "Recoleta", sans-serif;
-  font-size: 1.2em;
+  font-size: 1.5em;
   line-height: 1;
 }
 nav .topLevel .blogNav:hover {
   transition-property: all;
-  transition-duration: 0.3s;
+  transition-duration: 0.2s;
   transition-timing-function: ease-in;
   background-color: #1a56db;
 }
@@ -1857,7 +1879,7 @@ nav .topLevel .viewWrapper, nav .topLevel:hover .secondLevel .viewWrapper {
     justify-content: flex-start;
   }
   nav .topLevel > div:hover .secondLevel .viewWrapper {
-    display: flex;
+    display: block;
     width: 100%;
   }
   nav .topLevel .blogNav {
@@ -1873,8 +1895,14 @@ nav .topLevel .viewWrapper, nav .topLevel:hover .secondLevel .viewWrapper {
   nav .topLevel div .secondLevel ul li {
     min-width: 20%;
   }
+  nav .topLevel div .secondLevel ul li a img {
+    width: 2.5vw;
+  }
   nav .topLevel div .secondLevel#services ul li {
-    width: 25%;
+    width: 33.33%;
+  }
+  nav .topLevel div:hover .secondLevel .viewWrapper {
+    display: flex !important;
   }
 }
 
