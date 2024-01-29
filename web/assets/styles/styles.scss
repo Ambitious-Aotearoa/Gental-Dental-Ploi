@@ -1852,6 +1852,9 @@ header{
   position: fixed;
   width: 100%;
 }
+
+
+
 nav{
   z-index: 10;
   max-height: 100vh;
@@ -1981,15 +1984,10 @@ nav{
         display: block;
         }
 
-        &:hover{
-          .viewWrapper {
-            display: flex !important;
-            width: 100%;
-          }
-        }
-
         .secondLevel {
-          display: flex;
+          position: absolute;
+          width: 100vw;
+          left:0px;
           ul{
             display: flex;
             flex-wrap: wrap;
@@ -2001,11 +1999,14 @@ nav{
             }
           }
         }
-  
-        .secondLevel {
-          position: absolute;
-          width: 100vw;
-          left:0px;
+
+        &:hover{
+          .secondLevel{
+            .viewWrapper {
+              display: flex;
+              width: 100%;
+            }
+          }
         }
       }
 
@@ -2014,6 +2015,12 @@ nav{
       }
     }
   }
+
+
+
+
+
+  
   @media(min-width:800px){
     .topLevel div{
       .secondLevel{
