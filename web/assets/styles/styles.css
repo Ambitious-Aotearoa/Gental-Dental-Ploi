@@ -1815,27 +1815,36 @@ nav .topLevel .viewWrapper, nav .topLevel:hover .secondLevel .viewWrapper {
     position: relative;
     width: 100%;
   }
-  nav .topLevel div {
+  nav .topLevel > div {
     width: 100%;
   }
-  nav .topLevel div a {
+  nav .topLevel > div a {
     display: block;
   }
-  nav .topLevel div:hover .secondLevel ul {
+  nav .topLevel > div:hover .viewWrapper {
+    display: flex !important;
+    width: 100%;
+  }
+  nav .topLevel > div .secondLevel {
+    display: flex;
+  }
+  nav .topLevel > div .secondLevel ul {
     display: flex;
     flex-wrap: wrap;
   }
-  nav .topLevel div .secondLevel ul {
-    display: none;
-  }
-  nav .topLevel div .secondLevel ul li {
+  nav .topLevel > div .secondLevel ul li {
     min-width: 50%;
   }
-  nav .topLevel div .secondLevel ul li a {
+  nav .topLevel > div .secondLevel ul li a {
     justify-content: flex-start;
   }
-  nav .topLevel div .secondLevel ul {
+  nav .topLevel > div .secondLevel {
     position: absolute;
+    width: 100vw;
+    left: 0px;
+  }
+  nav .topLevel .blogNav {
+    padding: 3vw;
   }
 }
 @media (min-width: 800px) {
@@ -1846,6 +1855,9 @@ nav .topLevel .viewWrapper, nav .topLevel:hover .secondLevel .viewWrapper {
 @media (min-width: 1300px) {
   nav .topLevel div .secondLevel ul li {
     min-width: 20%;
+  }
+  nav .topLevel div .secondLevel#services ul li {
+    width: 25%;
   }
 }
 

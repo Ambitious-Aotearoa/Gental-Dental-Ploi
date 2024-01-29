@@ -1921,6 +1921,7 @@ nav{
         background:$accent-150;
       }
     }
+
     .blogNav{
       padding: 15px;
       @include transition;
@@ -1974,21 +1975,24 @@ nav{
       display: flex;
       position: relative;
       width: 100%;
-      div {
+      > div {
         width:100%;
         a{
         display: block;
         }
+
         &:hover{
-          .secondLevel ul{
-            display: flex;
-            flex-wrap: wrap;
+          .viewWrapper {
+            display: flex !important;
+            width: 100%;
           }
         }
 
         .secondLevel {
+          display: flex;
           ul{
-            display:none;
+            display: flex;
+            flex-wrap: wrap;
             li{
               min-width:50%;
               a{
@@ -1998,9 +2002,15 @@ nav{
           }
         }
   
-        .secondLevel ul{
+        .secondLevel {
           position: absolute;
+          width: 100vw;
+          left:0px;
         }
+      }
+
+      .blogNav{
+        padding:$md;
       }
     }
   }
@@ -2021,6 +2031,11 @@ nav{
         ul{
           li{
             min-width:20%;
+          }
+        }
+        &#services{
+          ul li{
+            width:25%;
           }
         }
       }
