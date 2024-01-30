@@ -4,6 +4,11 @@
 {% set metaDesc = entry.metaDescription %}
 {% set page = craft.entries().section('gentleBraces').all() %}
 
+ {% block head %}
+ {{ parent() }}
+ <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css"/>
+{% endblock %}
+
 {% block content %}
   {% for entry in page %}
 
@@ -25,3 +30,8 @@
   {% endfor %}
 {% endblock %}
 
+ {% block scripts %}
+ {{ parent() }}
+    <script src="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js"></script>
+    <script  type="module" src="/assets/js/slider.js"></script>
+{% endblock %}

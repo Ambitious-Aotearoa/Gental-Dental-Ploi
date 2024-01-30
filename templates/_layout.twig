@@ -7,7 +7,6 @@
       <meta content="width=device-width, initial-scale=1.0" name="viewport">
       <meta name="description" content="{{ metaDesc|default('Gentle Dental meta') }}">
       <link rel="icon" href="/uploads/images/favicon.png" type="image/x-icon" />
-      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css"/>
       {% do craft.app.view.registerCssFile('@web/assets/styles/styles.css') %}
     {% endblock %}
 </head>
@@ -24,13 +23,10 @@
   
   {% block scripts %}
     <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js"></script>
     <script src="https://kit.fontawesome.com/b3510dc66a.js" crossorigin="anonymous"></script>
     <script  type="module" src="/assets/js/script.js"></script>
-    <script  type="module" src="/assets/js/slider.js"></script>
     <script  type="module" src="/assets/js/nav.js"></script>
   {% endblock %}
 </body>
 </html>
-
 
