@@ -1746,7 +1746,6 @@ nav .topLevel {
 nav .topLevel > div {
   display: block;
   background: white;
-  padding: 15px;
   border-bottom: 1px solid #E1EFFE;
   transition-property: all;
   transition-duration: 0.2s;
@@ -1755,26 +1754,27 @@ nav .topLevel > div {
 nav .topLevel > div a {
   color: #292929 !important;
   text-decoration: none !important;
-}
-nav .topLevel > div a span {
   padding: 15px;
-  margin: 0;
+}
+nav .topLevel > div:not(.dropdown) a {
+  display: block;
+  width: 100%;
 }
 nav .topLevel > div.dropdown {
   padding: 0;
-  padding-top: 15px;
 }
 nav .topLevel > div.dropdown > p {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  margin-bottom: 0;
 }
 nav .topLevel > div.dropdown > p i {
+  transition-property: all;
+  transition-duration: 0.2s;
+  transition-timing-function: ease-in;
   margin-right: 3vw;
   color: #2cdcac;
-}
-nav .topLevel > div .secondLevel {
-  margin-top: 15px;
 }
 nav .topLevel > div .secondLevel ul {
   position: static;
@@ -1842,7 +1842,6 @@ nav .topLevel .blogNav:hover {
   transition-timing-function: ease-in;
   background-color: #1a56db;
 }
-nav .topLevel .topLevel,
 nav .topLevel .viewWrapper, nav .topLevel:hover .secondLevel .viewWrapper {
   display: none;
 }
@@ -1869,12 +1868,19 @@ nav .topLevel .viewWrapper, nav .topLevel:hover .secondLevel .viewWrapper {
   nav .topLevel > div.dropdown > p {
     justify-content: center;
   }
+  nav .topLevel > div.dropdown > p i {
+    transition: all 0.3s ease-in;
+  }
   nav .topLevel > div .secondLevel {
+    z-index: 1;
     margin-top: 0;
     background-color: #fff;
     position: absolute;
     width: 100vw;
     left: 0px;
+    opacity: 0;
+    transform-origin: 0 0;
+    transform: scaleY(0);
   }
   nav .topLevel > div .secondLevel ul {
     background-color: #fff;
@@ -1887,12 +1893,21 @@ nav .topLevel .viewWrapper, nav .topLevel:hover .secondLevel .viewWrapper {
   nav .topLevel > div .secondLevel ul li a {
     justify-content: flex-start;
   }
+  nav .topLevel > div:hover .secondLevel {
+    opacity: 1;
+    transform: scaleY(1);
+    transition: all 0.3s linear;
+  }
   nav .topLevel > div:hover .secondLevel .viewWrapper {
     display: block;
     width: 100%;
   }
   nav .topLevel .blogNav {
     padding: 3vw;
+  }
+  nav .topLevel > div:hover i {
+    transition: all 0.3s ease-in;
+    transform: rotate(180deg);
   }
 }
 @media (min-width: 800px) {
@@ -1911,7 +1926,7 @@ nav .topLevel .viewWrapper, nav .topLevel:hover .secondLevel .viewWrapper {
     width: 33.33%;
   }
   nav .topLevel div:hover .secondLevel .viewWrapper {
-    display: flex !important;
+    display: flex;
   }
   nav .topLevel div:hover .secondLevel .viewWrapper .blogNav {
     max-width: 25%;

@@ -1903,35 +1903,37 @@ nav{
     > div{
       display: block;
       background: white;
-      padding:15px;
       border-bottom:1px solid $accent-150;
   
       a {
         color: #292929 !important;
         text-decoration: none !important;
-        span{
-          padding:15px;
-          margin: 0;
+        padding:15px;
+      }
+
+      &:not(.dropdown){
+        a{
+          display: block;
+          width:100%;
         }
       }
 
       &.dropdown{
         padding:0;
-        padding-top:15px;
         > p{
           display: flex;
           justify-content: space-between;
           align-items: center;
+          margin-bottom:0;
           i{
+            @include transition;
             margin-right:$md;
             color:$base-accent-color;
           }
         }
       }
 
-
       .secondLevel{
-        margin-top:15px;
         ul{
           position: static;
           min-width: 200px;
@@ -1963,6 +1965,7 @@ nav{
           }
         }
       }
+
       @include transition;
       &:hover {
         @include transition;
@@ -1984,15 +1987,12 @@ nav{
           img{
             max-width:150px;
           }
-          
         }
-
         .title{
           font-family: $header-font;
           font-size:$base-font-size*1.5;
           line-height: 1;
         }
-
       }
       &:hover{
         @include transition;
@@ -2001,9 +2001,7 @@ nav{
 
     }
 
-
     ////mobile jq
-    .topLevel,
     .viewWrapper,
     &:hover .secondLevel .viewWrapper{
       display: none;
@@ -2011,7 +2009,6 @@ nav{
   }
   
 
-  
   @media(min-width:600px){
     max-height: unset;
     overflow-y: unset;
@@ -2033,14 +2030,21 @@ nav{
         &.dropdown{
           > p{
             justify-content: center;
+            i{
+              transition: all .3s ease-in;
+            }
           }
         }
         .secondLevel {
+          z-index: 1;
           margin-top:0;
           background-color: $white;
           position: absolute;
           width: 100vw;
           left:0px;
+          opacity: 0;
+          transform-origin: 0 0;
+          transform: scaleY(0);
           ul{
             background-color: $white;
             display: flex;
@@ -2056,6 +2060,9 @@ nav{
 
         &:hover{
           .secondLevel{
+            opacity: 1;
+            transform: scaleY(1);
+            transition:all .3s linear;
             .viewWrapper {
               display: block;
               width: 100%;
@@ -2068,11 +2075,12 @@ nav{
         padding:$md;
       }
     }
+
+    .topLevel > div:hover i{
+      transition: all .3s ease-in;
+      transform: rotate(180deg);
+    }
   }
-
-
-
-
 
   
   @media(min-width:800px){
@@ -2108,7 +2116,7 @@ nav{
       &:hover{
         .secondLevel{
           .viewWrapper{
-            display:flex !important;
+            display:flex;
             .blogNav{
               max-width:25%;
             }

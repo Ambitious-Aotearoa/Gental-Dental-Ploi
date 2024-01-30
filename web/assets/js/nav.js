@@ -24,6 +24,13 @@ function navigation() {
   $('.topLevel div').click(function (e) {
     e.stopPropagation()
     $(this).find('.viewWrapper').toggle()
+    if (window.innerWidth <= 600) {
+      if ($(this).find('.viewWrapper').is(':visible')) {
+        $(this).find('i').css('transform', 'rotate(180deg)')
+      } else {
+        $(this).find('i').css('transform', 'rotate(0deg)')
+      }
+    }
   })
 
   /////Close hamburger menu and ul toggles when clicking outside on mobile devices
