@@ -1905,7 +1905,7 @@ nav{
       background: white;
       padding:15px;
       border-bottom:1px solid $accent-150;
-
+  
       a {
         color: #292929 !important;
         text-decoration: none !important;
@@ -1918,7 +1918,17 @@ nav{
       &.dropdown{
         padding:0;
         padding-top:15px;
+        > p{
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          i{
+            margin-right:$md;
+            color:$base-accent-color;
+          }
+        }
       }
+
 
       .secondLevel{
         margin-top:15px;
@@ -1964,7 +1974,6 @@ nav{
       padding: 15px;
       @include transition;
       a{
-        // text-wrap: wrap;
         text-align: left;
         .date{
           color:$base-accent-color
@@ -1975,6 +1984,7 @@ nav{
           img{
             max-width:150px;
           }
+          
         }
 
         .title{
@@ -2020,8 +2030,13 @@ nav{
         a{
         display: block;
         }
-
+        &.dropdown{
+          > p{
+            justify-content: center;
+          }
+        }
         .secondLevel {
+          margin-top:0;
           background-color: $white;
           position: absolute;
           width: 100vw;
@@ -2154,6 +2169,7 @@ nav{
     border-top-left-radius: 0px;
     border-top-right-radius: 0px;
     display: flex;
+    margin:0;
     a{
       width:100%;
       display: flex;
@@ -2191,7 +2207,6 @@ nav{
     background-color: $accent-300;
     overflow:hidden;
     div.tab-content{
-      background-color: $accent-900;
       padding: 0;
       .title{
         text-transform: uppercase;
@@ -2199,6 +2214,7 @@ nav{
         margin-top:$base-font-size;
       }
       .top-wrap{
+        background-color: $accent-900;
         padding:$base;
         .small{
           .bttn{
@@ -2289,7 +2305,6 @@ nav{
       background-color: $accent-100;
       div.tab-content{
         overflow:hidden;
-        border:1px solid $light-font-color;
         border-top-width:0;
         border-bottom-left-radius: 10px;
         border-bottom-right-radius: 10px;
@@ -2315,15 +2330,19 @@ nav{
               margin-top:0;
               margin-bottom: 30px;
             }
+            p:not(.title){
+              margin-bottom: 0;
+            }
             div:last-of-type{
               text-align: left;
             }
-  
           }
         }
+
         .btm-wrap{
           padding: 0;
           display: flex;
+          overflow:hidden;
           p:not(.title){
             color: $base-font-color;
           }
@@ -2341,7 +2360,6 @@ nav{
             .hours{
               column-count:1;
               column-gap:0;
-
             }
           }
           .large{
@@ -2354,10 +2372,7 @@ nav{
               margin-top:50px;
             }
           }
-
-
         }
-        
       }
     }
   }
@@ -2366,11 +2381,10 @@ nav{
     .tab-content-wrap{
       div.tab-content{
       .btm-wrap{
-      .small .hours{
+        .small .hours{
           column-count: 2;
           column-gap:20px;
           p{
-            // column-break-inside:avoid;
             span{
               text-wrap: nowrap;
             }

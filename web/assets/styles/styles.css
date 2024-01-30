@@ -1764,6 +1764,15 @@ nav .topLevel > div.dropdown {
   padding: 0;
   padding-top: 15px;
 }
+nav .topLevel > div.dropdown > p {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+nav .topLevel > div.dropdown > p i {
+  margin-right: 3vw;
+  color: #2cdcac;
+}
 nav .topLevel > div .secondLevel {
   margin-top: 15px;
 }
@@ -1857,7 +1866,11 @@ nav .topLevel .viewWrapper, nav .topLevel:hover .secondLevel .viewWrapper {
   nav .topLevel > div a {
     display: block;
   }
+  nav .topLevel > div.dropdown > p {
+    justify-content: center;
+  }
   nav .topLevel > div .secondLevel {
+    margin-top: 0;
     background-color: #fff;
     position: absolute;
     width: 100vw;
@@ -1951,6 +1964,7 @@ nav .topLevel .viewWrapper, nav .topLevel:hover .secondLevel .viewWrapper {
   border-top-left-radius: 0px;
   border-top-right-radius: 0px;
   display: flex;
+  margin: 0;
 }
 #tabs .listItem a {
   width: 100%;
@@ -1990,7 +2004,6 @@ nav .topLevel .viewWrapper, nav .topLevel:hover .secondLevel .viewWrapper {
   overflow: hidden;
 }
 #tabs .tab-content-wrap div.tab-content {
-  background-color: #233876;
   padding: 0;
 }
 #tabs .tab-content-wrap div.tab-content .title {
@@ -1999,6 +2012,7 @@ nav .topLevel .viewWrapper, nav .topLevel:hover .secondLevel .viewWrapper {
   margin-top: 1em;
 }
 #tabs .tab-content-wrap div.tab-content .top-wrap {
+  background-color: #233876;
   padding: 6vw;
 }
 #tabs .tab-content-wrap div.tab-content .top-wrap .small .bttn {
@@ -2067,7 +2081,6 @@ nav .topLevel .viewWrapper, nav .topLevel:hover .secondLevel .viewWrapper {
   }
   #tabs .tab-content-wrap div.tab-content {
     overflow: hidden;
-    border: 1px solid #D1D5DB;
     border-top-width: 0;
     border-bottom-left-radius: 10px;
     border-bottom-right-radius: 10px;
@@ -2096,12 +2109,16 @@ nav .topLevel .viewWrapper, nav .topLevel:hover .secondLevel .viewWrapper {
     margin-top: 0;
     margin-bottom: 30px;
   }
+  #tabs .tab-content-wrap div.tab-content .top-wrap .large p:not(.title) {
+    margin-bottom: 0;
+  }
   #tabs .tab-content-wrap div.tab-content .top-wrap .large div:last-of-type {
     text-align: left;
   }
   #tabs .tab-content-wrap div.tab-content .btm-wrap {
     padding: 0;
     display: flex;
+    overflow: hidden;
   }
   #tabs .tab-content-wrap div.tab-content .btm-wrap p:not(.title) {
     color: #374151;

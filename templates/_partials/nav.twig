@@ -18,7 +18,10 @@
         <div class="hamburger"><i class="fa fa-bars"></i></div>
         <div class="topLevel">
           <div class="dropdown">
-            <a href="/about-us"><span>About Us </span></a>
+            <p>
+              <a href="/about-us"><span>About Us </span></a>
+              <i class="fa-solid fa-chevron-down"></i>
+            </p>
             <div class="secondLevel">
               <div class="viewWrapper">
                 <ul>
@@ -33,7 +36,10 @@
           </div>
 
           <div class="dropdown">
-            <a href="/services"><span>Services</span></a>
+            <p>
+              <a href="/services"><span>Services </span></a>
+              <i class="fa-solid fa-chevron-down"></i>
+            </p>
             <div class="secondLevel" id="services">
               <div class="viewWrapper">
                   <ul>
@@ -57,7 +63,7 @@
                     {{ _self.navItem('Teeth Whitening', 'teeth-whitening', 'whitening.svg') }}
                     {{ _self.navItem('Veneers', 'veneers', 'veneers.svg') }}
                   </ul>
-                  <div class="blogNav bg-900 dark">
+                  <div class="blogNav bg-800 dark">
                     <a href="{{ mostRecentPostX.url}}">
                         {% set blogImg = logos.miniBlogImage.one() %}
                         <div>
