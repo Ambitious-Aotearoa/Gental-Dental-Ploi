@@ -260,11 +260,7 @@
             column-gap:0;
           }
         }
-        .form-wrapper{
-          display: flex;
-          flex-direction: column;
-          justify-content: center;
-        }
+
 
       }
 
@@ -292,53 +288,3 @@
 }
 
 
-.contact-form{
-  margin-top:$base-font-size*2;
-  input#honeypooh{ display: none; }
-  .sr-only{
-    position:absolute;
-    left:-10000px;
-    top:auto;
-    width:1px;
-    height:1px;
-    overflow:hidden;
-  }
-
-  .form-layout{
-    padding:0;
-    div, input, textarea{
-      width:100%;
-    }
-  
-    div{
-      margin-right:$base-font-size*1.5;
-    }
-    p{
-      padding-top:$base-font-size;
-      font-weight:500;
-    }
-    textarea,
-    input{
-      padding:0 10px;
-      font-size:$base-font-size;
-      font-family: $body-font;
-      border-radius:0;
-      border-width:0;
-      background-color:transparent;
-      line-height: $base-font-size*2;
-      border-bottom: 1px solid $light-font-color;
-      &:focus-visible{
-        border-radius: 0;
-        outline-color:$light-font-color;
-      }
-    }
-  
-  
-  }
-  
-  button.bttn{
-    border-width:0;
-    background-color: transparent;
-    font-size:$base-font-size;
-  }
-}
