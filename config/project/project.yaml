@@ -1,4 +1,4 @@
-dateModified: 1706663380
+dateModified: 1706740182
 email:
   fromEmail: jennifer@ambitious.co.nz
   fromName: gentledental
@@ -61,12 +61,15 @@ meta:
     7ca3f4e6-92ef-44d1-b6ef-74b955ada7eb: 'New Title' # New Title
     7cb4e7f3-3aa9-4a1e-8b36-6d4c7dc27084: 'Information Points' # Information Points
     7d58531e-2049-4843-ace7-fa736ce740dd: 'Root Canal Therapy' # Root Canal Therapy
+    7dc56653-5127-49e4-a67c-74eb3449c5d5: 'Terms & Conditions' # Terms & Conditions
     7ff10c66-c81e-4bcf-bc0b-c5a7c456fbf5: 'New Button Title' # New Button Title
+    8a130a2f-fa5a-4378-ac36-df3b617875ab: 'Terms & Conditions' # Terms & Conditions
     8af12146-1deb-434c-b8b8-3e58025e24fe: Payments # Payments
     8c54049f-51b2-4d3d-8203-b44147a1952d: 'Small text' # Small text
     8ce62eca-8fec-4a88-bef7-1f67bb892542: 'Button text' # Button text
     8d9a31ba-d65e-493b-9959-8e5325e6a347: 'Section Title' # Section Title
     8e29f58e-cc00-49b7-a6c6-4b56b719e48f: 'Image and Content Group - Max 2' # Image and Content Group - Max 2
+    9b573e02-6472-4a9d-a815-d0e626d781be: 'Privacy Policy' # Privacy Policy
     9c8f2362-5366-49fe-aa97-9bffefe2770a: 'What to Expect Title' # What to Expect Title
     9d715b00-d450-4320-91a3-366dee9abad2: 'Exam & X-ray' # Exam & X-ray
     9e13c565-0c39-4311-9482-c7fd2e9687c5: 'IV Sedation ' # IV Sedation 
@@ -112,6 +115,7 @@ meta:
     3362dad8-dbcf-4b25-9742-be0c95ac388c: Services # Services
     4503af49-dbfd-44e2-b013-c487224ab8b9: 'Exam & X-ray' # Exam & X-ray
     4892c3f6-d712-47dc-a88a-68c47ffeccb6: 'External Button Title' # External Button Title
+    6510c036-dd68-4b10-816d-fc69e48764d1: 'Privacy Policy' # Privacy Policy
     6559a804-b843-4bb6-bca5-e1ec814c419e: Simple # Simple
     7320ebc2-4493-487d-8677-c46e7e51aa5d: 'Error Page' # Error Page
     8094ee3a-05fe-44e6-b9d3-51a6561f5be0: 'Info Title' # Info Title
@@ -156,6 +160,7 @@ meta:
     bcad9542-f512-4326-9cbb-beb230689ffc: 'Button Link' # Button Link
     bd6ff484-a3e8-4c42-ac14-545320aaa5f4: 'New Bg Image' # New Bg Image
     c0c99712-082d-4260-bc9d-9068d7fe6846: Dentures # Dentures
+    c3a47f94-0330-4b12-8975-be713c871ac1: 'Cookie Policy' # Cookie Policy
     c3ff56a2-a801-4506-86de-1a7e8be34e2d: 'Internal Page Button' # Internal Page Button
     c5b9823f-d2a1-46cc-a82e-2dc668e61646: Information # Information
     c15e110c-881a-4999-a99d-7d090f4505d8: 'FAQ Section' # FAQ Section
@@ -182,6 +187,7 @@ meta:
     d702873b-a7c8-4bb1-bf9d-cf2b260d9dd0: 'Locations Tabs' # Locations Tabs
     dbd754d4-2b65-448b-9c75-ef57b823af07: Testimonials # Testimonials
     dcb1728e-5311-483d-a936-e5dd577ac435: 'Information Points' # Information Points
+    dd7eef95-dfb3-4178-a189-177a6cb859b4: 'Cookie Policy' # Cookie Policy
     e002b8b3-446b-45ca-8eb2-38ef159e9919: 'Style One BG Image' # Style One BG Image
     e1a24ec9-d230-4a95-bb50-3aad81ca10d0: Common # Common
     e4cf4cf0-9fac-4d90-a42f-2bdb6eb23e8f: 'Just Paragrpah' # Just Paragrpah

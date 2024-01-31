@@ -1405,8 +1405,9 @@ h2.pad-t {
 }
 .footer ul {
   display: flex;
-  justify-content: flex-start;
+  justify-content: space-between;
   flex-wrap: wrap;
+  align-items: center;
 }
 .footer ul li {
   padding-right: 1em;
@@ -1420,10 +1421,19 @@ h2.pad-t {
 .footer ul li a:hover {
   color: #2cdcac;
 }
-@media (min-width: 64em) {
-  .footer ul {
-    justify-content: space-between;
-  }
+.footer ul li a svg {
+  margin-right: 20px;
+}
+.footer ul li a, .footer ul li:last-of-type {
+  display: flex;
+  margin: 10px 0;
+  align-items: center;
+}
+.footer .flex-wrap.pad-top .half a,
+.footer .flex-wrap.pad-top .half {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }
 @media (min-width: 64em) {
   .footer .content {
@@ -1465,11 +1475,13 @@ h2.pad-t {
 }
 @media (min-width: 600px) {
   .footer .logo img {
-    max-width: 8vw;
+    max-width: 200px;
   }
 }
-.footer ul li a svg {
-  margin-left: 20px;
+@media (min-width: 85.375em) {
+  .footer .logo img {
+    max-width: 8vw;
+  }
 }
 
 .contact-us .GDTabs .best-responsive-tab,
@@ -2240,6 +2252,13 @@ nav .topLevel .viewWrapper, nav .topLevel:hover .secondLevel .viewWrapper {
   border-width: 0;
   background-color: transparent;
   font-size: 1em;
+}
+
+.cookie p strong,
+.terms p strong,
+.privacy p strong {
+  color: #000;
+  font-size: 1.1em;
 }
 
 /*# sourceMappingURL=styles.css.map */

@@ -1545,8 +1545,9 @@ h2.pad-t{
 
   ul{
     display: flex;
-    justify-content: flex-start;
+    justify-content:space-between;
     flex-wrap: wrap;
+    align-items: center;
     li{
       padding-right: $base-font-size;
       a{
@@ -1555,10 +1556,25 @@ h2.pad-t{
         &:hover{
           color: $base-accent-color;
         }
+        svg{
+          margin-right:20px;
+        }
+      }
+      a,
+      &:last-of-type{
+        display: flex;
+        margin: 10px 0;
+        align-items: center;
       }
     }
-    @media #{$mq-medium}{
-      justify-content: space-between;
+  }
+
+  .flex-wrap.pad-top{
+    .half a,
+    .half{
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
     }
   }
 
@@ -1606,16 +1622,13 @@ h2.pad-t{
   .logo img{
     max-width:600px;
     @media (min-width:600px){
+      max-width:200px;
+    }
+    @media #{$mq-large}{
       max-width:8vw;
     }
   }
 
-  ul li a{
-    svg{
-    margin-left:20px
-
-    }
-  }
 }
 
 
@@ -2474,5 +2487,15 @@ nav{
       background-color: transparent;
       font-size:$base-font-size;
     }
+  }
+}
+
+
+.cookie,
+.terms,
+.privacy{
+  p strong{
+    color:#000;
+    font-size:$base-font-size*1.1;
   }
 }

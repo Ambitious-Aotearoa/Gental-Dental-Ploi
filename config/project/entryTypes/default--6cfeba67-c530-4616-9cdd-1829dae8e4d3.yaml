@@ -113,13 +113,13 @@ fieldLayouts:
         uid: b9026e9d-c0c7-42d2-9123-35b9f91865fa
         userCondition: null
 handle: default
-hasTitleField: true
+hasTitleField: false
 name: 'Blog Entry'
 section: 71026f51-1096-43ff-90d8-2927379c7ae6 # Blog Entries
 showStatusField: true
 slugTranslationKeyFormat: null
 slugTranslationMethod: site
 sortOrder: 1
-titleFormat: null
+titleFormat: '{section.name|raw}'
 titleTranslationKeyFormat: null
 titleTranslationMethod: site

@@ -275,13 +275,13 @@ fieldLayouts:
         uid: ee374b41-6535-47fa-a8e3-91d07714908f
         userCondition: null
 handle: dentalImplants
-hasTitleField: true
+hasTitleField: false
 name: 'Dental Implants'
 section: 6dc51202-5dd8-4f99-8384-a017bb20cefe # Dental Implants
 showStatusField: true
 slugTranslationKeyFormat: null
 slugTranslationMethod: site
 sortOrder: 1
-titleFormat: null
+titleFormat: '{section.name|raw}'
 titleTranslationKeyFormat: null
 titleTranslationMethod: site

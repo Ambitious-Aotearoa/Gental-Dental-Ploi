@@ -1,0 +1,29 @@
+
+{% extends "_layout.twig" %} 
+{% set bodyAttributes ={ class: "cookie" } %} 
+{% set docTitle = entry.title %} 
+{% set metaDesc = entry.metaDescription %}
+{% set page = craft.entries().section('cookiePolicy').all() %}
+
+
+{% block content %} 
+  {% for entry in page %} 
+    <div class="bg-100">
+      <div class="pad-all style-one">
+
+
+        {% if entry.title %}
+          <h1>{{entry.title}}</h1>
+        {% endif %}
+
+        {% if entry.generalParagraph %}
+          {{entry.generalParagraph}}
+        {% endif %}
+
+
+
+      </div>
+    </div>
+
+  {% endfor %}
+{% endblock %}
