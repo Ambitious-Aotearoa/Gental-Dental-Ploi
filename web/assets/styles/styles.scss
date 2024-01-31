@@ -1499,6 +1499,7 @@ h2.pad-t{
 
 .thank-you,
 .four-o-four{
+
   .bttn{
     justify-content: center;
   }
@@ -1509,19 +1510,31 @@ h2.pad-t{
     }
   }
 
+  @media (min-width:600px){
+    .bg-800.dark{
+      padding-top:calc($base + $base);
+    }
+  }
+
+
   @media #{$mq-medium}{
+    .bg-800.dark{
+      padding-top:calc($base + $md);
+    }
     .text-center{
       img{
         max-width:50%;
       }
     }
   }
-}
-.thank-you{
-  h1{
-    margin-bottom: 0;
+
+  @media #{$mq-large}{
+    .bg-800.dark{
+      padding-top:$base;
+    }
   }
 }
+
 
 
 
@@ -1634,6 +1647,9 @@ h2.pad-t{
         margin-top:0;
       }
     }
+  }
+  .bg-150.tab-nav{
+    background-color:$accent-800;
   }
 
 }

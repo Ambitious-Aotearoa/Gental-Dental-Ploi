@@ -1,20 +1,15 @@
   <form method="post" action="" accept-charset="UTF-8" class="contact-form">
     {{ csrfInput() }}
     {{ actionInput('contact-form/send') }}
-    {{ redirectInput('contact-us/thank-you?from={fromEmail}') }}
+    {{ redirectInput('/thank-you?from={fromEmail}') }}
 
     <div class="form-layout flex-wrap">
-        {# add as hidden input #}
-        {# {% if block.locationName %}
-            <input type="hidden" name="locationName" value="{{ block.locationName }}">
-        {% endif %} #}
         {{ input('hidden', 'message[Location Query for]', block.locationName ?? '', {
             id: 'locationName',
         }) }}
 
-
         <div>
-            <p><label for="firstName">First Name</label></p>
+            <p><label for="firstName">First Name *</label></p>
             {{ input('text', 'message[First Name]', message.message[firstName] ?? '', {
                 id: 'firstName',
                 required: true,
@@ -24,16 +19,17 @@
 
 
         <div>
-            <p><label for="lastName">Last Name</label></p>
+            <p><label for="lastName">Last Name *</label></p>
             {{ input('text', 'message[Last Name]', message.message[lastName] ?? '', {
                 id: 'lastName',
+                required: true,
             }) }}
             {{ message ? _self.errorList(message.getErrors('message[lastName]')) }}
         </div>
     </div>
     <div class="form-layout flex-wrap">
         <div>
-            <p><label for="phone">Mobile Number</label></p>
+            <p><label for="phone">Mobile Number *</label></p>
             {{ input('text', 'message[Phone]', message.message[Phone] ?? '', {
                 id: 'phone',
                 autocomplete: 'phone',
@@ -42,7 +38,7 @@
             {{ message ? _self.errorList(message.getErrors('message[Phone]')) }}
         </div>
         <div>
-            <p><label for="from-email">Email Address</label></p>
+            <p><label for="from-email">Email Address *</label></p>
             {{ input('email', 'fromEmail', message.fromEmail ?? '', {
                 id: 'from-email',
                 autocomplete: 'email',
@@ -54,7 +50,7 @@
 
     <div class="form-layout">
         <div>
-            <p><label for="message">Message</label></p>
+            <p><label for="message">Message *</label></p>
             <textarea rows="5" cols="40" id="message" name="message[body]" required>{{ message.message.body ?? '' }}</textarea>
         </div>
     </div>

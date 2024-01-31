@@ -1377,15 +1377,27 @@ h2.pad-t {
   display: block;
   font-size: 0.5em;
 }
+@media (min-width: 600px) {
+  .thank-you .bg-800.dark,
+  .four-o-four .bg-800.dark {
+    padding-top: 12vw;
+  }
+}
 @media (min-width: 64em) {
+  .thank-you .bg-800.dark,
+  .four-o-four .bg-800.dark {
+    padding-top: 9vw;
+  }
   .thank-you .text-center img,
   .four-o-four .text-center img {
     max-width: 50%;
   }
 }
-
-.thank-you h1 {
-  margin-bottom: 0;
+@media (min-width: 85.375em) {
+  .thank-you .bg-800.dark,
+  .four-o-four .bg-800.dark {
+    padding-top: 6vw;
+  }
 }
 
 .footer h2 {
@@ -1490,6 +1502,9 @@ h2.pad-t {
 .contact-us .style-one .intro p {
   color: #a4cafe;
   margin-top: 0;
+}
+.contact-us .bg-150.tab-nav {
+  background-color: #1e429f;
 }
 
 .blogs .date {
