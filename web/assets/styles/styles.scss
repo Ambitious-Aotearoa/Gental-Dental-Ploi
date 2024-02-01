@@ -1636,7 +1636,7 @@ h2.pad-t{
 
 
 .contact-us{
-  .GDTabs .best-responsive-tab,
+
   .style-one{
     background-color: $accent-800;
     background-size: 100%;
@@ -2498,4 +2498,8 @@ nav{
     color:#000;
     font-size:$base-font-size*1.1;
   }
+}
+
+.grecaptcha-badge{
+  z-index: 10;
 }

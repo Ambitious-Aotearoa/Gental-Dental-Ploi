@@ -1,4 +1,4 @@
-dateModified: 1706740182
+dateModified: 1706746375
 email:
   fromEmail: jennifer@ambitious.co.nz
   fromName: gentledental
@@ -246,6 +246,17 @@ plugins:
     edition: standard
     enabled: true
     schemaVersion: 1.0.0
+  craft-recaptcha-3:
+    edition: standard
+    enabled: true
+    schemaVersion: 1.0.0
+    settings:
+      secretKey: 6LeywWIpAAAAAA5tq-ldC0-CbrJkuMBDnfO3YfVp
+      secretKey2: ''
+      secretKey3: ''
+      siteKey: 6LeywWIpAAAAACc-30RdWJ0YfM2GdovF_gqEQCnY
+      siteKey2: ''
+      siteKey3: ''
   fortrabbit-object-storage:
     edition: standard
     enabled: false

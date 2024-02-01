@@ -1,7 +1,19 @@
+ {% macro errorList(errors) %}
+    {% if errors %}
+        {{ ul(errors, {class: 'errors'}) }}
+    {% endif %}
+{% endmacro %}
+
+{% set message = message ?? null %}
+ 
   <form method="post" action="" accept-charset="UTF-8" class="contact-form">
     {{ csrfInput() }}
     {{ actionInput('contact-form/send') }}
     {{ redirectInput('/thank-you?from={fromEmail}') }}
+    {{ craftRecaptcha3Form({ 
+            success: 'recaptchaSuccess', 
+            failure: 'recaptchaFailure' 
+    }) | raw }}
 
     <div class="form-layout flex-wrap">
         {{ input('hidden', 'message[Location Query for]', block.locationName ?? '', {
@@ -13,6 +25,7 @@
             {{ input('text', 'message[First Name]', message.message[firstName] ?? '', {
                 id: 'firstName',
                 required: true,
+                 autocomplete: 'given-name',
             }) }}
             {{ message ? _self.errorList(message.getErrors('message[firstName]')) }}
         </div>
@@ -23,6 +36,7 @@
             {{ input('text', 'message[Last Name]', message.message[lastName] ?? '', {
                 id: 'lastName',
                 required: true,
+                 autocomplete: 'family-name',
             }) }}
             {{ message ? _self.errorList(message.getErrors('message[lastName]')) }}
         </div>
@@ -30,9 +44,9 @@
     <div class="form-layout flex-wrap">
         <div>
             <p><label for="phone">Mobile Number *</label></p>
-            {{ input('text', 'message[Phone]', message.message[Phone] ?? '', {
+            {{ input('tel', 'message[Phone]', message.message[Phone] ?? '', {
                 id: 'phone',
-                autocomplete: 'phone',
+                autocomplete: 'tel-local',
                 required: true,
             }) }}
             {{ message ? _self.errorList(message.getErrors('message[Phone]')) }}
@@ -65,4 +79,25 @@
           {% include '_partials/arrow.twig' %}
         </a>
     </button>
+    {% include ['_recaptcha/frontend'] %}
 </form>
+
+{% js %}
+
+let recaptchaSuccess = function (response, event) {
+    console.log('Successful registration', response);
+
+    // if this function was called as part of the form version
+    // the event will be passed on so you can handle it as you please
+    if(event){
+        // in the case of a <form> submit event, this will "continue" the submission
+        event.target.submit();
+    }
+};
+          
+let recaptchaFailure = function (response, event) {
+    // console.log(response);
+    console.error('We could not verify the user with Google reCaptcha 3: '+response['error-codes'].join(','))
+};
+
+{% endjs %}

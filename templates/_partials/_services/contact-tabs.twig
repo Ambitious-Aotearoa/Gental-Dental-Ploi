@@ -1,10 +1,4 @@
-{% macro errorList(errors) %}
-    {% if errors %}
-        {{ ul(errors, {class: 'errors'}) }}
-    {% endif %}
-{% endmacro %}
 
-{% set message = message ?? null %}
 <div class="bg-100 tabs-wrapper" id="test">
     <div id="tabs">
       <div class="bg-150 tab-nav">

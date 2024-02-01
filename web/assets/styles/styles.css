@@ -1484,33 +1484,27 @@ h2.pad-t {
   }
 }
 
-.contact-us .GDTabs .best-responsive-tab,
 .contact-us .style-one {
   background-color: #1e429f;
   background-size: 100%;
   background-position: 50% 80%;
 }
-.contact-us .GDTabs .best-responsive-tab .text-center,
 .contact-us .style-one .text-center {
   display: flex;
   flex-direction: column;
 }
-.contact-us .GDTabs .best-responsive-tab img,
 .contact-us .style-one img {
   margin-top: 2em;
 }
 @media (min-width: 64em) {
-  .contact-us .GDTabs .best-responsive-tab img,
   .contact-us .style-one img {
     margin-bottom: -1em;
   }
 }
-.contact-us .GDTabs .best-responsive-tab .intro,
 .contact-us .style-one .intro {
   margin-bottom: 2em;
   text-transform: uppercase;
 }
-.contact-us .GDTabs .best-responsive-tab .intro p,
 .contact-us .style-one .intro p {
   color: #a4cafe;
   margin-top: 0;
@@ -2259,6 +2253,10 @@ nav .topLevel .viewWrapper, nav .topLevel:hover .secondLevel .viewWrapper {
 .privacy p strong {
   color: #000;
   font-size: 1.1em;
+}
+
+.grecaptcha-badge {
+  z-index: 10;
 }
 
 /*# sourceMappingURL=styles.css.map */

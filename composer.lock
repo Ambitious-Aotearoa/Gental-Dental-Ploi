@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "bd2d63edb07935b2895ee760a3f198f0",
+    "content-hash": "aa38a717ab7095f4ad48e074daeae384",
     "packages": [
         {
             "name": "albertofem/rsync-lib",
@@ -93,6 +93,70 @@
                 "markdown-extra"
             ],
             "time": "2018-03-26T11:24:36+00:00"
+        },
+        {
+            "name": "clarknelson/craft-recaptcha-3",
+            "version": "4.0.1",
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/clarknelson/craft-recaptcha-3/zipball/a69d6b8999528fc40ffd65c7270e83911ef22ffc",
+                "reference": "a69d6b8999528fc40ffd65c7270e83911ef22ffc",
+                "shasum": ""
+            },
+            "require": {
+                "craftcms/cms": "^4.0",
+                "php": "^8.0"
+            },
+            "type": "craft-plugin",
+            "extra": {
+                "name": "Craft reCAPTCHA 3",
+                "handle": "craft-recaptcha-3",
+                "hasCpSettings": true,
+                "hasCpSection": false,
+                "changelogUrl": "https://raw.githubusercontent.com/clarknelson/craft-recaptcha-3/master/CHANGELOG.md",
+                "components": {
+                    "defaultService": "clarknelson\\craftrecaptcha3\\services\\DefaultService"
+                },
+                "class": "clarknelson\\craftrecaptcha3\\CraftRecaptcha3"
+            },
+            "autoload": {
+                "psr-4": {
+                    "clarknelson\\craftrecaptcha3\\": "src/"
+                }
+            },
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Clark Nelson",
+                    "homepage": "http://clarknelson.com"
+                }
+            ],
+            "description": "Verifies via Google the site and secret codes required to verify humanity through reCAPTCHA v3.",
+            "keywords": [
+                "anti-bot",
+                "anti-bots",
+                "anti-spam",
+                "captcha",
+                "cms",
+                "contact",
+                "craft",
+                "craft recaptcha 3",
+                "craft-plugin",
+                "craftcms",
+                "forms",
+                "google",
+                "recaptcha",
+                "security",
+                "spam",
+                "validation"
+            ],
+            "support": {
+                "docs": "https://github.com/clarknelson/craft-recaptcha-3/blob/master/README.md",
+                "issues": "https://github.com/clarknelson/craft-recaptcha-3/issues"
+            },
+            "time": "2022-05-25T23:01:20+00:00"
         },
         {
             "name": "commerceguys/addressing",
