@@ -4,7 +4,7 @@
 {% set metaDesc = entry.metaDescription %}
 
 {% set page = craft.entries().section('blogPage')%}
-{% set blog = craft.entries().section('blog').orderBy('postDate desc').all() %}
+{% set blog = craft.entries().section('blog').orderBy('postDate asc').all() %}
 
 {% set mostRecentPost = blog[0] %}
 
@@ -53,7 +53,7 @@
   </div>
 
   <div class="bg-100 blog-entry-wrap">
-    <div class="flex-wrap ">
+    <div class="blog-wrap ">
       {% for post in blog %}
         {% if post.id != mostRecentPost.id %}
           <a href="{{post.url}}" class="blog-entry">

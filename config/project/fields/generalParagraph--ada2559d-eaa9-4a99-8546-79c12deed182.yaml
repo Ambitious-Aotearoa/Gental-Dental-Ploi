@@ -8,7 +8,7 @@ searchable: false
 settings:
   availableTransforms: ''
   availableVolumes: '*'
-  ckeConfig: e4cf4cf0-9fac-4d90-a42f-2bdb6eb23e8f # Just Paragrpah
+  ckeConfig: 6559a804-b843-4bb6-bca5-e1ec814c419e # Simple
   columnType: text
   defaultTransform: null
   enableSourceEditingForNonAdmins: false

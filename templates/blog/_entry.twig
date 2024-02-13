@@ -47,10 +47,10 @@
               {% endif %} 
 
               {% if otherEntry.generalText %}
-                {% set blogIntro =  otherEntry.generalText|split(' ') %}
+                {% set blogIntro =  otherEntry.blogIntro|split(' ') %}
                 {% set introChop = blogIntro|slice(0, 20)|join(' ') %}
 
-                <p>{{introChop}} ...</p>
+                <div>{{introChop}} ...</div>
               {% endif %}
           </a> 
           </li>
@@ -60,24 +60,24 @@
 
 
   <div class="half">
-    {% if currentEntry.generalText %}
-        <p class="intro">
-          {{currentEntry.generalText}}
-        </p>
+    {% if currentEntry.blogIntro %}
+        <div class="intro">
+          {{currentEntry.blogIntro}}
+        </div>
     {% endif %}
 
       {% if currentEntry.generalParagraph %}
           {{currentEntry.generalParagraph}}
     {% endif %}
 
-    {% set blogImg = currentEntry.singleImage.one() %}
+    {# {% set blogImg = currentEntry.singleImage.one() %}
     {% if blogImg %}
         <img src="{{ blogImg.getUrl() }}" alt="{{ blogImg.alt}}">
     {% endif %} 
 
     {% if currentEntry.newParagraph %}
           {{currentEntry.newParagraph}}
-    {% endif %}
+    {% endif %} #}
   </div>
 </div>
 

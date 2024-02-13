@@ -1,0 +1,25 @@
+{% extends "_layout.twig" %}
+{% set bodyAttributes ={ class: "blog-entry"} %}
+{% set docTitle = entry.title %}
+{% set metaDesc = entry.metaDescription %}
+
+{% set currentEntry = entry %}
+
+
+
+{% block content %}
+
+<div class="dark bg-900 pad-all hero">
+
+  {% if currentEntry.generalText %}
+      
+          {{currentEntry.generalText}}
+
+  {% endif %}
+
+
+</div>
+
+
+
+{% endblock %}

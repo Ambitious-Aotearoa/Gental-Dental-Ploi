@@ -1,4 +1,4 @@
-dateModified: 1706746375
+dateModified: 1707788782
 email:
   fromEmail: jennifer@ambitious.co.nz
   fromName: gentledental
@@ -133,6 +133,7 @@ meta:
     486804e2-2852-455e-8538-94ed3c5220cb: Fillings # Fillings
     678567e8-7ba0-4a2c-8f98-5e1811aff168: 'Teeth Whitening' # Teeth Whitening
     876105a7-1b99-49f7-ba13-3621866076f1: 'New Bold Text' # New Bold Text
+    3629840e-01f1-4429-87c5-b29f459e8cba: 'Blog Intro' # Blog Intro
     06482982-f599-4a15-9416-c8c733e32172: 'Thank You' # Thank You
     6494302b-0e12-4f9d-9edb-4e0069a82e40: 'Contact Us' # Contact Us
     37057673-0304-4a8f-8fbb-d7bbb6427154: 'Button Link' # Button Link
@@ -257,6 +258,35 @@ plugins:
       siteKey: 6LeywWIpAAAAACc-30RdWJ0YfM2GdovF_gqEQCnY
       siteKey2: ''
       siteKey3: ''
+  feed-me:
+    edition: standard
+    enabled: true
+    schemaVersion: 5.1.0.0
+    settings:
+      assetDownloadCurl: false
+      backupLimit: 100
+      cache: 60
+      compareContent: true
+      csvColumnDelimiter: ','
+      dataDelimiter: '-|-'
+      enabledTabs: '*'
+      logging: true
+      parseTwig: false
+      pluginName: 'Feed Me'
+      queueMaxRetry: null
+      queueTtr: null
+      requestOptions:
+        __assoc__:
+          -
+            - headers
+            -
+              __assoc__:
+                -
+                  - User-Agent
+                  - 'Feed Me'
+      runGcBeforeFeed: false
+      skipUpdateFieldHandle: ''
+      sleepTime: 0
   fortrabbit-object-storage:
     edition: standard
     enabled: false

@@ -5,6 +5,18 @@ fieldLayouts:
         elementCondition: null
         elements:
           -
+            elementCondition: null
+            fieldUid: 90c9b16f-c7c3-4dd9-96ca-aa26cf907067 # Meta Description
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: b5556018-4245-493d-a2b9-479abbbae63a
+            userCondition: null
+            warning: null
+            width: 100
+          -
             autocapitalize: true
             autocomplete: false
             autocorrect: true
@@ -33,28 +45,10 @@ fieldLayouts:
             width: 100
           -
             elementCondition: null
-            fieldUid: 90c9b16f-c7c3-4dd9-96ca-aa26cf907067 # Meta Description
-            instructions: null
-            label: null
-            required: false
-            tip: null
-            type: craft\fieldlayoutelements\CustomField
-            uid: b5556018-4245-493d-a2b9-479abbbae63a
-            userCondition: null
-            warning: null
-            width: 100
-        name: Content
-        uid: 9e9d4515-8e10-4518-ae8f-a14ba863891b
-        userCondition: null
-      -
-        elementCondition: null
-        elements:
-          -
-            elementCondition: null
             fieldUid: cd64a181-dbf2-4618-be74-8fbafa6dbcff # New Main Image
             instructions: null
             label: 'Blog Main Image'
-            required: true
+            required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
             uid: dd9d7b20-e18d-4b2e-8435-a2f79459aa8c
@@ -63,13 +57,13 @@ fieldLayouts:
             width: 100
           -
             elementCondition: null
-            fieldUid: c69928ed-19bc-4644-aa8d-1e98785c6de0 # General Text
+            fieldUid: 3629840e-01f1-4429-87c5-b29f459e8cba # Blog Intro
             instructions: null
-            label: 'Blog Intro'
+            label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
-            uid: 0deb6009-74df-48aa-9829-d57a282374cb
+            uid: 0161b911-c601-4d33-9caf-af7fa23f74d3
             userCondition: null
             warning: null
             width: 100
@@ -113,7 +107,7 @@ fieldLayouts:
         uid: b9026e9d-c0c7-42d2-9123-35b9f91865fa
         userCondition: null
 handle: default
-hasTitleField: false
+hasTitleField: true
 name: 'Blog Entry'
 section: 71026f51-1096-43ff-90d8-2927379c7ae6 # Blog Entries
 showStatusField: true
