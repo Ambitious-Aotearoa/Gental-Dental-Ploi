@@ -18,7 +18,7 @@ return GeneralConfig::create()
     ->omitScriptNameInUrls()
     // Enable Dev Mode (see https://craftcms.com/guides/what-dev-mode-does)
     //->devMode(App::env('DEV_MODE') ?? false)
-    ->devMode(false)
+    ->devMode(true)
     // Preload Single entries as Twig variables
     ->preloadSingles()
     // Allow administrative changes

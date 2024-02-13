@@ -1,69 +1,88 @@
 {% extends "_layout.twig" %}
 {% set bodyAttributes ={ class: "blogs"} %}
-{% set docTitle = entry.title %}
-{% set metaDesc = entry.metaDescription %}
+{# {% set docTitle = entry.title %} #}
+{# {% set metaDesc = entry.metaDescription %} #}
 
 {% set page = craft.entries().section('blogPage')%}
-{% set blog = craft.entries().section('blog').orderBy('postDate asc').all() %}
 
-{% set mostRecentPost = blog[0] %}
+
+{% set mostRecentPost = craft.entries().section('blog').orderBy('postDate asc').one() %}
+{% paginate craft.entries().section('blog').limit(12).orderBy('postDate asc') as pageInfo, pageEntries %}
+
+{% block head %}
+  {{ parent() }}
+
+  {# SEO-friendly pagination links #}
+  {% if pageInfo.prevUrl %}<link rel="prev" href="{{ pageInfo.prevUrl }}">{% endif %}
+  {% if pageInfo.nextUrl %}<link rel="next" href="{{ pageInfo.nextUrl }}">{% endif %}
+{% endblock %}
+
+
+
 
 {% block content %}
   {% for entry in page %}
     {% include '_partials/_services/style-one.twig' %}
   {% endfor %}
-  <div class="flex-wrap bg-50 style-three">
-    <div class="half pad-sides just-cont-center content">
-      <div>
-        <p class="date">{{ mostRecentPost.postDate|date('d-m-Y')}}</p>
 
-        {% if mostRecentPost.title %}
-          <h2>{{mostRecentPost.title}}</h2>
-        {% endif %}
+  {% if pageInfo.currentPage == 1 %}
+    <div class="flex-wrap bg-50 style-three">
+        <div class="half pad-sides just-cont-center content">
+          <div>
+            <p class="date">{{ mostRecentPost.postDate|date('d-m-Y')}}</p>
 
-        <div class="intro">
-            {% if mostRecentPost.generalText %}
-              {% set blogIntro =  mostRecentPost.generalText|split(' ') %}
-              {% set introChop = blogIntro|slice(0, 20)|join(' ') %}
-              <p>{{introChop}} ...</p>
+            {% if mostRecentPost.title %}
+              <h2>{{mostRecentPost.title}}</h2>
+            {% endif %}
+
+            <div class="intro">
+                {% if mostRecentPost.generalText %}
+                  {% set blogIntro =  mostRecentPost.generalText|split(' ') %}
+                  {% set introChop = blogIntro|slice(0, 20)|join(' ') %}
+                  <p>{{introChop}} ...</p>
+                {% endif %}
+            </div>
+
+            <div class="bttn">
+              <a href= '{{ mostRecentPost.url}}' >
+                <p>Read More</p>
+                {% include '_partials/arrow.twig' %}
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="half grow-vis blogFeature pad-all">
+          {% set imageIntro = mostRecentPost.newMainImage.one() %}
+          {% if imageIntro %}
+              <img class="imgFrameTop" src="uploads/images/blog-art-intro-top.svg" alt="svg decorative image frame">
+              <div class="vis-wrap">
+                {% include '_partials/blogIcon.twig' %}
+
+                <img src="{{ imageIntro.getUrl() }}" alt="{{ imageIntro.alt}}">
+              </div>
+              <img class="imgFrameBtm" src="uploads/images/blog-art-intro-btm.svg" alt="svg decorative image frame">
             {% endif %}
         </div>
-
-        <div class="bttn">
-          <a href= '{{ mostRecentPost.url}}' >
-            <p>Read More</p>
-            {% include '_partials/arrow.twig' %}
-          </a>
-        </div>
-      </div>
     </div>
-    <div class="half grow-vis blogFeature pad-all">
-      {% set imageIntro = mostRecentPost.newMainImage.one() %}
-      {% if imageIntro %}
-          <img class="imgFrameTop" src="uploads/images/blog-art-intro-top.svg" alt="svg decorative image frame">
-          <div class="vis-wrap">
-            {% include '_partials/blogIcon.twig' %}
+  {% endif %}
 
-            <img src="{{ imageIntro.getUrl() }}" alt="{{ imageIntro.alt}}">
-          </div>
-          <img class="imgFrameBtm" src="uploads/images/blog-art-intro-btm.svg" alt="svg decorative image frame">
-        {% endif %}
-    </div>
 
-  </div>
+
 
   <div class="bg-100 blog-entry-wrap">
     <div class="blog-wrap ">
-      {% for post in blog %}
+      {% for post in pageEntries %}
         {% if post.id != mostRecentPost.id %}
           <a href="{{post.url}}" class="blog-entry">
 
             {% set mainImg = post.newMainImage.one() %}
-            <div class="img-wrapper" style="background-image: url('{{ mainImg.getUrl() }}')">
-              {% set logoBanner = logos.singleImage.one() %}
-              <img src="{{ logoBanner.getUrl()  }}" alt="{{logoBanner.alt}}" />
-            </div>
-
+            {% if mainImg %}
+              <div class="img-wrapper" style="background-image: url('{{ mainImg.getUrl() }}')">
+                {% set logoBanner = logos.singleImage.one() %}
+                <img src="{{ logoBanner.getUrl()  }}" alt="{{logoBanner.alt}}" />
+              </div>
+            {% endif %}
             <p class="date">{{ post.postDate|date('d-m-Y')}}</p>
             <h3>{{ post.title }}</h3>
             {% if post.generalText %}
@@ -76,5 +95,8 @@
       {% endfor %}
     </div>
   </div>
-
+  <nav>
+    {% if pageInfo.prevUrl %}<a href="{{ pageInfo.prevUrl }}">Previous Page</a>{% endif %}
+    {% if pageInfo.nextUrl %}<a href="{{ pageInfo.nextUrl }}">Next Page</a>{% endif %}
+  </nav>
 {% endblock %}

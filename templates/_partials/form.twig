@@ -1,4 +1,4 @@
- {% macro errorList(errors) %}
+ {# {% macro errorList(errors) %}
     {% if errors %}
         {{ ul(errors, {class: 'errors'}) }}
     {% endif %}
@@ -100,4 +100,4 @@ let recaptchaFailure = function (response, event) {
     console.error('We could not verify the user with Google reCaptcha 3: '+response['error-codes'].join(','))
 };
 
-{% endjs %}
+{% endjs %} #}

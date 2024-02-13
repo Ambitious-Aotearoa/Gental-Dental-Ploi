@@ -22,10 +22,13 @@
           {{currentEntry.title}}
       </h1>
   {% endif %}
+  
   {% set mainImg = currentEntry.newMainImage.one() %}
-  <div class="img-wrapper" style="background-image: url('{{ mainImg.getUrl() }}')">
-    {% include '_partials/blogIcon.twig' %}
-  </div>
+  {% if mainImg %}
+    <div class="img-wrapper" style="background-image: url('{{ mainImg.getUrl() }}')">
+      {% include '_partials/blogIcon.twig' %}
+    </div>
+  {% endif %}
 
   <div class="blog-accent">
     {% include '_partials/blogAccent.twig' %}

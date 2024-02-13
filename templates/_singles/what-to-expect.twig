@@ -6,7 +6,32 @@
 
 {% block content %}
   {% for entry in page %}
-    {% include '_partials/_services/style-one.twig' %}
+
+
+      <div class="dark flex-wrap bg-img-svg style-one ">
+        <div class="half pad-all just-cont-between">
+
+          {% if entry.styleOneTitle %}
+              <h1>{{entry.styleOneTitle}}</h1>
+          {% endif %}
+        
+          <div>
+            {% if entry.styleOneText %}
+              {{entry.styleOneText}}
+            {% endif %}
+
+            {% include '_partials/button' %}
+          </div>
+        </div>
+
+        <div class="half img-align-end">
+          {% set imageOne = entry.styleOneImage.one() %}
+          {% if imageOne %}
+            <img src="{{ imageOne.getUrl() }}" alt="{{ imageOne.alt}}">
+          {% endif %}
+        </div>
+      </div>
+
     
     <div class="bg-800 dark text-center pad-top pad-btm">
       {%  if entry.generalTitle %}
