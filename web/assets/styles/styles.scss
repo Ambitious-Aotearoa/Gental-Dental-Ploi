@@ -1662,8 +1662,14 @@ h2.pad-t{
       }
     }
   }
+
+  .tabs-wrapper:after,
   .bg-150.tab-nav{
     background-color:$accent-800;
+  }
+
+  #tabs{
+    background-color: $accent-800;
   }
 
 }
@@ -2350,6 +2356,7 @@ nav{
 
   
   @media #{$mq-medium}{
+
     width: 100%;
     .tab-content-wrap,
     .tab-nav{

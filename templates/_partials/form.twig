@@ -1,4 +1,4 @@
- {# {% macro errorList(errors) %}
+ {% macro errorList(errors) %}
     {% if errors %}
         {{ ul(errors, {class: 'errors'}) }}
     {% endif %}
@@ -10,10 +10,7 @@
     {{ csrfInput() }}
     {{ actionInput('contact-form/send') }}
     {{ redirectInput('/thank-you?from={fromEmail}') }}
-    {{ craftRecaptcha3Form({ 
-            success: 'recaptchaSuccess', 
-            failure: 'recaptchaFailure' 
-    }) | raw }}
+
 
     <div class="form-layout flex-wrap">
         {{ input('hidden', 'message[Location Query for]', block.locationName ?? '', {
@@ -22,35 +19,24 @@
 
         <div>
             <p><label for="firstName">First Name *</label></p>
-            {{ input('text', 'message[First Name]', message.message[firstName] ?? '', {
-                id: 'firstName',
-                required: true,
-                 autocomplete: 'given-name',
-            }) }}
+            <input id="firstName" type="text" name="message[First Name]" value="" required autocomplete="given-name">
             {{ message ? _self.errorList(message.getErrors('message[firstName]')) }}
         </div>
 
-
         <div>
             <p><label for="lastName">Last Name *</label></p>
-            {{ input('text', 'message[Last Name]', message.message[lastName] ?? '', {
-                id: 'lastName',
-                required: true,
-                 autocomplete: 'family-name',
-            }) }}
-            {{ message ? _self.errorList(message.getErrors('message[lastName]')) }}
+            <input id="lastName" type="text" name="message[Last Name]" value="" required autocomplete="family-name">
+            {{ message ? _self.errorList(message.getErrors('message[lasttName]')) }}
         </div>
     </div>
     <div class="form-layout flex-wrap">
+
         <div>
-            <p><label for="phone">Mobile Number *</label></p>
-            {{ input('tel', 'message[Phone]', message.message[Phone] ?? '', {
-                id: 'phone',
-                autocomplete: 'tel-local',
-                required: true,
-            }) }}
+            <p><label for="phone">Phone *</label></p>
+            <input id="phone" type="tel" name="message[Phone]" value="" required autocomplete="tel-local">
             {{ message ? _self.errorList(message.getErrors('message[Phone]')) }}
         </div>
+
         <div>
             <p><label for="from-email">Email Address *</label></p>
             {{ input('email', 'fromEmail', message.fromEmail ?? '', {
@@ -79,25 +65,5 @@
           {% include '_partials/arrow.twig' %}
         </a>
     </button>
-    {% include ['_recaptcha/frontend'] %}
 </form>
 
-{% js %}
-
-let recaptchaSuccess = function (response, event) {
-    console.log('Successful registration', response);
-
-    // if this function was called as part of the form version
-    // the event will be passed on so you can handle it as you please
-    if(event){
-        // in the case of a <form> submit event, this will "continue" the submission
-        event.target.submit();
-    }
-};
-          
-let recaptchaFailure = function (response, event) {
-    // console.log(response);
-    console.error('We could not verify the user with Google reCaptcha 3: '+response['error-codes'].join(','))
-};
-
-{% endjs %} #}

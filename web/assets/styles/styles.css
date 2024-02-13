@@ -1509,7 +1509,11 @@ h2.pad-t {
   color: #a4cafe;
   margin-top: 0;
 }
+.contact-us .tabs-wrapper:after,
 .contact-us .bg-150.tab-nav {
+  background-color: #1e429f;
+}
+.contact-us #tabs {
   background-color: #1e429f;
 }
 
