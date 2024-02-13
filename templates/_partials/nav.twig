@@ -12,7 +12,10 @@
         {% set navLogo = logos.newMainImage.one() %}
         <a href="/"><img src="{{navLogo.getUrl()  }}" alt="{{navLogo.alt}}" /></a>
       </div>
-      {% include '_partials/button' %}
+
+      {% embed '_partials/button' %}
+      {% block title %}Book Now {% endblock %}
+      {% endembed %}
     </div>
       <nav>
         <div class="hamburger"><i class="fa fa-bars"></i></div>
@@ -85,7 +88,7 @@
           </div>
 
           <div><a href="/blog">Blogs</a></div>
-          <div><a href="contact-us">Book Now</a></div>
+          <div><a href="contact-us">Contact Us</a></div>
         </div>
       </nav>
     </header>
