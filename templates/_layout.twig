@@ -8,16 +8,20 @@
       <meta name="description" content="{{ metaDesc|default('Gentle Dental Website') }}">
       <link rel="icon" href="/uploads/images/favicon.png" type="image/x-icon" />
 
-  <script src="https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js"></script>
-  <script>
-    // Load fonts asynchronously
-    WebFont.load({
-      custom: {
-        families: ['Recoleta', 'Sweet Sans Pro'],
-        urls: ['/assets/styles/styles.css']
+      <style>
+      @font-face {
+        font-family: 'Recoleta', serif;
+        src: url('../fonts/recoleta-regular-webfont.woff2') format('woff2'),
+            url('../fonts/recoleta-regular-webfont.woff') format('woff');
+        font-weight: normal;
+        font-style: normal;
+        font-display: swap;
       }
-    });
-  </script>
+      h1{
+        font-family:"Recoleta"
+      }
+
+      </style>
 
 
       {% do craft.app.view.registerCssFile('@web/assets/styles/styles.css') %}
