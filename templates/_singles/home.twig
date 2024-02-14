@@ -27,8 +27,8 @@
                   {% set imageBanner = entry.singleImage.one() %} 
                   {% if imageBanner %}
                       <img src="{{ imageBanner.getUrl() }}" alt="{{ imageBanner.alt }}" 
-                      width="100"
-                      sizes="(min-width: 1024px) 6vw"
+                      width="0"
+                      sizes="(min-width: 1024px) 0vw"
                       />
                   {% endif %}
             </div>
@@ -69,8 +69,8 @@
           <div class="third img-style-one other">
             {% if image|length >= 2 %}
             <img src="{{ image[0].getUrl() }}" alt="{{ image[0].alt }}" 
-              width="300"
-              sizes="(min-width: 1024px) 10vw"
+              width="0"
+              sizes="(min-width: 1024px) 0vw"
             />
             {% endif %}
           </div>
@@ -99,16 +99,16 @@
             <div>
               {% if image|length >= 2 %}
               <img src="{{ image[1].getUrl() }}" alt="{{ image[1].alt }}" 
-                            width="300"
-              sizes="(min-width: 1024px) 10vw"
+                            width="0"
+              sizes="(min-width: 1024px) 0vw"
               />
               {% endif %}
             </div>
             <div>
               {% if image|length >= 2 %}
               <img src="{{ image[2].getUrl() }}" alt="{{ image[2].alt }}" 
-                            width="300"
-              sizes="(min-width: 1024px) 10vw"
+                            width="0"
+              sizes="(min-width: 1024px) 0vw"
               />
               {% endif %}
             </div>
@@ -118,8 +118,8 @@
 
       {% set image2 = entry.styleThreeImage.one() %} {% if image2 %}
       <img class="image-color" src="{{ image2.getUrl() }}" alt="{{ image2.alt }}" 
-                    width="300"
-              sizes="(min-width: 1024px) 10vw"
+                    width="0"
+              sizes="(min-width: 1024px) 0vw"
               />
       {% endif %}
     </div>
@@ -133,8 +133,8 @@
         <div class="pad-top flex-wrap">
           {% set image = entry.sliderOneImage.one() %} {% if image %}
           <img src="{{ image.getUrl() }}" alt="{{ image.alt }}" 
-              width="300"
-              sizes="(min-width: 1024px) 10vw"/>
+              width="0"
+              sizes="(min-width: 1024px) 0vw"/>
           {% endif %}
         </div>
       </div>
