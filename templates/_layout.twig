@@ -7,11 +7,7 @@
       <meta content="width=device-width, initial-scale=1.0" name="viewport">
       <meta name="description" content="{{ metaDesc|default('Gentle Dental Website') }}">
       <link rel="icon" href="/uploads/images/favicon.png" type="image/x-icon" />
-
-      <link rel="preload" href="/assets/styles/styles.css" as="style">
-      <link rel="stylesheet" href="/assets/styles/styles.css" type="text/css" media="print" onload="this.media='all'"/>
-
-      {# {% do craft.app.view.registerCssFile('@web/assets/styles/styles.css') %} #}
+      {% do craft.app.view.registerCssFile('@web/assets/styles/styles.css') %}
     {% endblock %}
 </head>
 
