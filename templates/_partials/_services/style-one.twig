@@ -19,7 +19,7 @@
 
     <div class="half img-align-end">
    
-      {# {% set imageOne = entry.styleOneImage.one() %}
+      {% set imageOne = entry.styleOneImage.one() %}
       {% if imageOne %}
        <link rel="preload" as="image" href="{{imageOne.getUrl() }}" type="image/webp">
         <img 
@@ -29,7 +29,7 @@
           sizes="(min-width: 1024px) 0vw"
           />
 
-      {% endif %} #}
+      {% endif %}
     </div>
   </div>
 {% endif %}

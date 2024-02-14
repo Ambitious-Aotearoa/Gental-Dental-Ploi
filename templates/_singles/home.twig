@@ -14,7 +14,7 @@
 {% block content %} 
   {% for entry in page %} 
 
-    {% include '_partials/_services/style-one.twig' %}
+    {# {% include '_partials/_services/style-one.twig' %} #}
 
     <section class="marquee bg-100">
       <div class="marquee__inner"  ref="inner">
@@ -26,10 +26,7 @@
                   {% endif %}
                   {% set imageBanner = entry.singleImage.one() %} 
                   {% if imageBanner %}
-                      <img src="{{ imageBanner.getUrl() }}" alt="{{ imageBanner.alt }}" 
-                      width="0"
-                      sizes="(min-width: 1024px) 0vw"
-                      />
+                      <img src="{{ imageBanner.getUrl() }}" alt="{{ imageBanner.alt }}" />
                   {% endif %}
             </div>
           {% endfor %}
@@ -68,10 +65,7 @@
 
           <div class="third img-style-one other">
             {% if image|length >= 2 %}
-            <img src="{{ image[0].getUrl() }}" alt="{{ image[0].alt }}" 
-              width="0"
-              sizes="(min-width: 1024px) 0vw"
-            />
+            <img src="{{ image[0].getUrl() }}" alt="{{ image[0].alt }}"  />
             {% endif %}
           </div>
 
@@ -98,18 +92,12 @@
           <div class="third img-style-two other just-cont-between">
             <div>
               {% if image|length >= 2 %}
-              <img src="{{ image[1].getUrl() }}" alt="{{ image[1].alt }}" 
-                            width="0"
-              sizes="(min-width: 1024px) 0vw"
-              />
+              <img src="{{ image[1].getUrl() }}" alt="{{ image[1].alt }}" />
               {% endif %}
             </div>
             <div>
               {% if image|length >= 2 %}
-              <img src="{{ image[2].getUrl() }}" alt="{{ image[2].alt }}" 
-                            width="0"
-              sizes="(min-width: 1024px) 0vw"
-              />
+              <img src="{{ image[2].getUrl() }}" alt="{{ image[2].alt }}"/>
               {% endif %}
             </div>
           </div>
@@ -117,10 +105,7 @@
       </div>
 
       {% set image2 = entry.styleThreeImage.one() %} {% if image2 %}
-      <img class="image-color" src="{{ image2.getUrl() }}" alt="{{ image2.alt }}" 
-                    width="0"
-              sizes="(min-width: 1024px) 0vw"
-              />
+      <img class="image-color" src="{{ image2.getUrl() }}" alt="{{ image2.alt }}"  />
       {% endif %}
     </div>
 
@@ -132,9 +117,7 @@
         {% endif %}
         <div class="pad-top flex-wrap">
           {% set image = entry.sliderOneImage.one() %} {% if image %}
-          <img src="{{ image.getUrl() }}" alt="{{ image.alt }}" 
-              width="0"
-              sizes="(min-width: 1024px) 0vw"/>
+          <img src="{{ image.getUrl() }}" alt="{{ image.alt }}"/>
           {% endif %}
         </div>
       </div>
@@ -194,7 +177,7 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.6.1/gsap.min.js"></script>
     <script  src="/assets/js/gsap.js"></script>
 
-    <script  async src="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js"></script>
+    <script  src="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js"></script>
     <script  type="module" src="/assets/js/slider.js"></script>
 
     <script  src="https://code.jquery.com/ui/1.13.2/jquery-ui.js"></script>
