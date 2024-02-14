@@ -7,7 +7,10 @@
       <div class="half">
           <div>
             {% set footerImg = logos.newBgImage.one() %}
-            <img src="{{ footerImg.getUrl()  }}" alt="{{footerImg.alt}}" />
+            <img src="{{ footerImg.getUrl()  }}" alt="{{footerImg.alt}}" 
+                      width="600"
+          sizes="(min-width: 1024px) 50vw"
+        />
           </div>
       </div>
       <div class="half content just-cont-between">
@@ -50,7 +53,10 @@
     <div class="half">
       <a href="/" class="logo">
         {% set logo = logos.commonImageOne.one() %}
-        <img src="{{ logo.getUrl()  }}" alt="{{logo.alt}}" />
+        <img src="{{ logo.getUrl()  }}" alt="{{logo.alt}}" 
+          width="600"
+          sizes="(min-width: 1024px) 8vw"
+        />
       </a>
     </div>
     <div class="half content">
@@ -65,13 +71,13 @@
               <a href="/terms-conditions">Terms & Conditions</a>
           </li> 
           <li>
-            <a href="https://www.facebook.com/gentledentalnz/" target="_blank">
+            <a href="https://www.facebook.com/gentledentalnz/" target="_blank" aria-label="learn more about us on Facebook">
             {% include '_partials/facebook.svg' %}
             </a>
-            <a href="https://www.instagram.com/gentledentalnz/">
+            <a href="https://www.instagram.com/gentledentalnz/" target="_blank" aria-label="learn more about us on Instagram">
             {% include '_partials/instagram.svg' %}
             </a>
-            <a href="https://www.linkedin.com/company/6589734/admin">
+            <a href="https://www.linkedin.com/company/6589734/admin" target="_blank" aria-label="learn more about us on Linkedin">
             {% include '_partials/linkedin.svg' %}
             </a>
           </li> 
