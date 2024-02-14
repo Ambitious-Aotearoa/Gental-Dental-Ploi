@@ -1,4 +1,5 @@
 ////faqs
+
 $(document).ready(function () {
   // Initially hide all answers
   $('.accordion-item .answer').hide()
