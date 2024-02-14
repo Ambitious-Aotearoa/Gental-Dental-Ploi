@@ -7,23 +7,6 @@
       <meta content="width=device-width, initial-scale=1.0" name="viewport">
       <meta name="description" content="{{ metaDesc|default('Gentle Dental Website') }}">
       <link rel="icon" href="/uploads/images/favicon.png" type="image/x-icon" />
-
-      <style>
-      @font-face {
-        font-family: 'Recoleta', serif;
-        src: url('../fonts/recoleta-regular-webfont.woff2') format('woff2'),
-            url('../fonts/recoleta-regular-webfont.woff') format('woff');
-        font-weight: normal;
-        font-style: normal;
-        font-display: swap;
-      }
-      h1{
-        font-family:"Recoleta"
-      }
-
-      </style>
-
-
       {% do craft.app.view.registerCssFile('@web/assets/styles/styles.css') %}
     {% endblock %}
 </head>
