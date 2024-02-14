@@ -22,7 +22,13 @@
       {% set imageOne = entry.styleOneImage.one() %}
       {% if imageOne %}
        <link rel="preload" as="image" href="{{imageOne.getUrl() }}" type="image/webp">
-        <img src="{{ imageOne.getUrl() }}" alt="{{ imageOne.alt}}">
+        <img 
+          alt="{{ imageOne.alt}}" fetchpriority="high" 
+          srcset="{{ imageOne.getUrl() }}" 
+          width="800"
+          sizes="(min-width: 1024px) 50vw">
+          >
+
       {% endif %}
     </div>
   </div>
