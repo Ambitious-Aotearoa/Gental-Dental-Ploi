@@ -1,7 +1,7 @@
 {% set bgImg = entry.styleOneBgImage.one() %}
 {% if bgImg %}
   <link rel="preload" as="image" href="{{ bgImg.getUrl() }}" type="image/webp">
-  <div class="dark flex-wrap bg-img-svg style-one " style="background-image: url('{{ bgImg.getUrl() }}');">
+  <div class="dark flex-wrap bg-img-svg style-one " style="background-image: url('{{ bgImg.getUrl() }}'); width="1400" ">
     <div class="half pad-all just-cont-between">
 
       {% if entry.styleOneTitle %}
@@ -26,7 +26,7 @@
           alt="{{ imageOne.alt}}" fetchpriority="high" 
           src="{{ imageOne.getUrl() }}" 
           width="300"
-          sizes="(min-width: 1024px) 0vw"
+          sizes="(min-width: 1024px) 50vw"
           />
 
       {% endif %}
