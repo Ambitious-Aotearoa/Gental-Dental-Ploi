@@ -1616,6 +1616,32 @@ h2.pad-t {
     max-width: 33.333%;
   }
 }
+.blogs .blog-nav {
+  display: flex;
+  justify-content: space-around;
+  width: 100%;
+  margin-top: 40px;
+  padding-top: 40px;
+  border-top: 1px solid #D1D5DB;
+}
+.blogs .blog-nav a {
+  display: flex;
+  justify-content: center;
+}
+.blogs .blog-nav a.prev {
+  flex-direction: row-reverse;
+}
+.blogs .blog-nav a.prev svg {
+  margin-right: 10px;
+  margin-left: 0;
+  transform: rotate(225deg);
+}
+.blogs .blog-nav svg {
+  fill: #2cdcac;
+  width: 1em;
+  transform: rotate(45deg);
+  margin-left: 10px;
+}
 
 .blog-entry .hero {
   position: relative;

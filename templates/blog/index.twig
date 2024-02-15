@@ -94,9 +94,11 @@
         {% endif %}
       {% endfor %}
     </div>
+      <div class="blog-nav">
+    {% if pageInfo.prevUrl %}<a class="prev" href="{{ pageInfo.prevUrl }}">Previous Page{% include '_partials/arrow.twig' %} </a>{% endif %}
+    {% if pageInfo.nextUrl %}<a href="{{ pageInfo.nextUrl }}">Next Page {% include '_partials/arrow.twig' %}</a>{% endif %}
+      </div>
   </div>
-  <nav>
-    {% if pageInfo.prevUrl %}<a href="{{ pageInfo.prevUrl }}">Previous Page</a>{% endif %}
-    {% if pageInfo.nextUrl %}<a href="{{ pageInfo.nextUrl }}">Next Page</a>{% endif %}
-  </nav>
+
+
 {% endblock %}
