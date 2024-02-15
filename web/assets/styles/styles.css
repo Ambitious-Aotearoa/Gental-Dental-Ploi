@@ -1450,6 +1450,9 @@ h2.pad-t {
   padding-bottom: 40px;
   border-bottom: 1px solid #D1D5DB;
 }
+.footer .content .mailing-list input {
+  padding: 20px;
+}
 .footer .content .form-content {
   display: flex;
   flex-direction: row;
