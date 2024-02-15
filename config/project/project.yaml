@@ -1,4 +1,4 @@
-dateModified: 1707866698
+dateModified: 1707964351
 email:
   fromEmail: jennifer@ambitious.co.nz
   fromName: gentledental
@@ -16,6 +16,10 @@ fs:
       path: '@webroot/uploads/images'
     type: craft\fs\Local
     url: '@web/uploads/images'
+graphql:
+  publicToken:
+    enabled: false
+    expiryDate: null
 meta:
   __names__:
     0bd8f6b4-bd52-4ffb-b619-562c7c1a5898: Veneers # Veneers
@@ -284,6 +288,10 @@ plugins:
     edition: standard
     enabled: true
     schemaVersion: 2.0.1
+  shield:
+    edition: standard
+    enabled: true
+    schemaVersion: 1.0.0
 system:
   edition: solo
   live: true
