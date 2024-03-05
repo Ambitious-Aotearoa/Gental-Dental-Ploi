@@ -6,8 +6,8 @@
 {% set page = craft.entries().section('blogPage')%}
 
 
-{% set mostRecentPost = craft.entries().section('blog').orderBy('postDate asc').one() %}
-{% paginate craft.entries().section('blog').limit(12).orderBy('postDate asc') as pageInfo, pageEntries %}
+{% set mostRecentPost = craft.entries().section('blog').orderBy('postDate desc').one() %}
+{% paginate craft.entries().section('blog').limit(12).orderBy('postDate desc') as pageInfo, pageEntries %}
 
 {% block head %}
   {{ parent() }}
