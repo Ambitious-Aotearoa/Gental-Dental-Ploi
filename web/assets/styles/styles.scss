@@ -1472,12 +1472,7 @@ h2.pad-t{
   }
 
   @media #{$mq-small}{
-    p{
-      max-width:60%
-    }
-    p, .intro{
-      margin: 0 auto;
-    }
+
     .intro{
       margin-bottom:$base-font-size;
     }
@@ -1492,6 +1487,12 @@ h2.pad-t{
       .flex-it{
         display: flex;
       }
+    }
+  }
+
+  .text-style-one.just-cont-center{
+    p:not(a p){
+        max-width:60%;
     }
   }
 }
