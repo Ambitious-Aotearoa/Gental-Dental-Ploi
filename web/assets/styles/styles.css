@@ -516,6 +516,13 @@ h2.pad-t {
   color: #2cdcac;
 }
 
+@media (min-width: 64em) {
+  .hero-slider-wrap .half.img-align-end img {
+    max-height: 40vw;
+    margin: 0 auto;
+    width: auto;
+  }
+}
 .slider-testimonial .intro p, .slider-testimonial h2, .slider-testimonial .author {
   color: #76A9FA;
 }

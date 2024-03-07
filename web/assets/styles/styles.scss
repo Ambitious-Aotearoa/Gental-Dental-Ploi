@@ -492,6 +492,22 @@ h2.pad-t{
 
 
 //homepage
+
+
+@media #{$mq-medium}{
+    .hero-slider-wrap{
+        .half.img-align-end{
+            img{
+                max-height:40vw;
+                margin:0 auto;
+                width: auto;;
+            }
+        }
+    } 
+}
+
+
+
 .slider-testimonial{
   .intro p, h2, .author{
     color:$accent-400;
@@ -531,8 +547,6 @@ h2.pad-t{
       }
     }
   }
-
-
 }
 
 //team - about us page
