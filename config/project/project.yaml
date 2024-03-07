@@ -1,4 +1,4 @@
-dateModified: 1708037208
+dateModified: 1709851786
 email:
   fromEmail: jennifer@ambitious.co.nz
   fromName: gentledental
@@ -31,6 +31,7 @@ meta:
     1a0a6a48-7c98-4f57-ba9d-18b6fe59f276: 'Oral Health Tips ' # Oral Health Tips 
     1b4f98b2-b531-4e97-856c-a7818fdb427d: 'FAQ Question' # FAQ Question
     1b7bccb5-7a7e-4c21-b44c-1c2f097e9742: 'Hygiene Treatment ' # Hygiene Treatment 
+    1df76dba-de78-4e24-9e66-291c1c42bc3a: 'Main Image' # Main Image
     1eacf891-68e8-4246-8687-f5d713abef0d: 'Information Points' # Information Points
     1ef84d2e-a8c0-4ac2-9cff-deea99844e85: 'Information Points' # Information Points
     1efd98b6-0a32-41cf-8c3e-0b6cf7e61985: 'Style Six Text Bold' # Style Six Text Bold
@@ -73,6 +74,7 @@ meta:
     8ce62eca-8fec-4a88-bef7-1f67bb892542: 'Button text' # Button text
     8d9a31ba-d65e-493b-9959-8e5325e6a347: 'Section Title' # Section Title
     8e29f58e-cc00-49b7-a6c6-4b56b719e48f: 'Image and Content Group - Max 2' # Image and Content Group - Max 2
+    8f5e9acf-59c9-435b-bb34-81cfa94c5e7a: 'Information Points' # Information Points
     9b573e02-6472-4a9d-a815-d0e626d781be: 'Privacy Policy' # Privacy Policy
     9c8f2362-5366-49fe-aa97-9bffefe2770a: 'What to Expect Title' # What to Expect Title
     9d715b00-d450-4320-91a3-366dee9abad2: 'Exam & X-ray' # Exam & X-ray
@@ -81,6 +83,7 @@ meta:
     9f6531ad-88af-4137-99a6-15a7b7a9dd51: 'Style One Image' # Style One Image
     10f1127e-6d6e-4adb-9202-e604f2c29ec7: 'New Paragraph' # New Paragraph
     19b76073-df98-4d44-907f-433ea8dcc491: 'Extractions & Wisdom Teeth' # Extractions & Wisdom Teeth
+    19be04c2-a4d8-4844-ae4e-e0d1a0b78be4: 'Pre heading' # Pre heading
     30b3c509-d7dd-4236-89ac-0c5eb8d3e1e8: Veneers # Veneers
     32c7d1f0-b971-4de2-b8d0-d501f8c8ff25: 'Common Image One' # Common Image One
     33b24ddd-2b0e-4f41-8c1c-d5660e70d157: 'Digital Dentistry' # Digital Dentistry
@@ -143,11 +146,14 @@ meta:
     37057673-0304-4a8f-8fbb-d7bbb6427154: 'Button Link' # Button Link
     57989829-02c2-4417-b994-0a51afbfd3e5: 'Contact Us' # Contact Us
     61856465-fe44-4360-9757-4284f11ca307: 'Article matrix' # Article matrix
+    94729809-f2bb-4541-9adc-98cdf13f1e48: 'Home Slider' # Home Slider
+    96911325-8dde-4361-88e9-77bf49af538c: 'Background Image' # Background Image
     a1fba123-040e-4eae-8808-589c81511e3a: 'External Button Matrix' # External Button Matrix
     a4e6d74d-d154-4eeb-9700-cb668d206f43: 'Style Four title' # Style Four title
     a432f367-b157-4ac3-82dc-a42e53d1c129: Information # Information
     a6935e00-3863-47c8-b7c9-9406f726a4d5: Testimonials # Testimonials
     aa707e0d-65db-4196-aa9d-ccf995eb6b5c: 'Thank You' # Thank You
+    aac3d669-b78b-4f72-9d15-0fb45d644341: 'Intro Text' # Intro Text
     abb58424-a7ba-44ae-8f21-160d31e05234: Information # Information
     ac2de254-74f3-4e52-bc87-071b5dd1ada7: 'Slider One Title' # Slider One Title
     ada2559d-eaa9-4a99-8546-79c12deed182: 'General Paragraph' # General Paragraph
@@ -161,6 +167,7 @@ meta:
     b188fbe2-2596-481b-85e3-0e96a5a35161: Payments # Payments
     b454ab12-0bbe-435c-89a3-478f946d7408: 'Dental Crowns' # Dental Crowns
     b727dcae-b429-41a0-8818-d330b9af7c12: 'Information Points' # Information Points
+    b4209fc7-4985-4186-9b92-462c763d5022: 'Button Link' # Button Link
     bc03364c-612d-4dc6-9d13-b661baf48e2f: 'Mini Blog Image' # Mini Blog Image
     bcad9542-f512-4326-9cbb-beb230689ffc: 'Button Link' # Button Link
     bd6ff484-a3e8-4c42-ac14-545320aaa5f4: 'New Bg Image' # New Bg Image
@@ -199,6 +206,7 @@ meta:
     e5e38de3-800c-4d63-8202-e11a579c2ffb: Fillings # Fillings
     e9fddc4a-fb16-4c1c-afc2-3807def662a8: FAQs # FAQs
     e17d1087-9a94-4873-a162-18d74f187ea1: Images # Images
+    e19db9b3-39d8-4b73-a9e0-96694fa24cd7: 'Main Title' # Main Title
     e70e3f4c-23b4-4dfd-9ba0-c0d7a0ec3886: 'Section Text' # Section Text
     e82dbb37-5c20-480c-9edb-c8cb30603cb8: 'Style One Title' # Style One Title
     e98c7b30-832d-4bf4-ac02-02cad1c48797: 'Location Phone' # Location Phone
@@ -213,6 +221,7 @@ meta:
     ef57d1b3-6c83-4a76-aeca-460bf8d591ea: 'Style Six Title' # Style Six Title
     ef4492f8-f0eb-421f-a236-9f24da727822: 'Dental Bridges' # Dental Bridges
     eff72286-26a1-4eb5-aa88-a052a2ae3765: 'Location City Address' # Location City Address
+    f0044759-9baf-4c87-8ded-4a78d85c08dc: 'Button Text' # Button Text
     f4d2deca-1b76-43d7-bf4f-d651482944af: 'Button Wording' # Button Wording
     f72d8b67-4a9d-4dff-aa8b-bc044f57ae30: Information # Information
     f89c1aa7-8c8e-44f6-a609-1c87f95d517a: 'Style Three Title' # Style Three Title

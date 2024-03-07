@@ -51,49 +51,13 @@ fieldLayouts:
         elements:
           -
             elementCondition: null
-            fieldUid: e82dbb37-5c20-480c-9edb-c8cb30603cb8 # Style One Title
+            fieldUid: 94729809-f2bb-4541-9adc-98cdf13f1e48 # Home Slider
             instructions: null
-            label: 'Main Title'
+            label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
-            uid: ac36c670-2132-4b8d-8187-bcc4377437b5
-            userCondition: null
-            warning: null
-            width: 100
-          -
-            elementCondition: null
-            fieldUid: 3f0fc869-abab-4809-83cb-4804013ac713 # Style One Text
-            instructions: null
-            label: 'Section Paragraph'
-            required: false
-            tip: null
-            type: craft\fieldlayoutelements\CustomField
-            uid: 58e8ee1c-9679-4075-98f7-0c820a2b825b
-            userCondition: null
-            warning: null
-            width: 100
-          -
-            elementCondition: null
-            fieldUid: 9f6531ad-88af-4137-99a6-15a7b7a9dd51 # Style One Image
-            instructions: null
-            label: 'Main Image'
-            required: false
-            tip: null
-            type: craft\fieldlayoutelements\CustomField
-            uid: 0156f273-537f-4c64-bd66-3c0b3c80dea0
-            userCondition: null
-            warning: null
-            width: 100
-          -
-            elementCondition: null
-            fieldUid: e002b8b3-446b-45ca-8eb2-38ef159e9919 # Style One BG Image
-            instructions: null
-            label: 'Background Image'
-            required: false
-            tip: null
-            type: craft\fieldlayoutelements\CustomField
-            uid: 91dc1195-600b-4a40-b6fd-430d500b12b1
+            uid: 434bce7f-0240-4a65-b051-7ff1080943f9
             userCondition: null
             warning: null
             width: 100
