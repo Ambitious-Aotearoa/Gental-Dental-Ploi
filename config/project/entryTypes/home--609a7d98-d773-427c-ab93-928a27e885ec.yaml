@@ -61,6 +61,18 @@ fieldLayouts:
             userCondition: null
             warning: null
             width: 100
+          -
+            elementCondition: null
+            fieldUid: 2c5804a3-422d-4a7c-8adc-bae448adb76d # USPs
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 0e12cfc8-d6b4-49bf-a8d6-b1ec517f5639
+            userCondition: null
+            warning: null
+            width: 100
         name: 'Section One'
         uid: 9313976c-0cb3-4b1a-882e-3fa61dd4c498
         userCondition: null
