@@ -2,10 +2,10 @@ var swiper = new Swiper('.slider-hero', {
   slidesPerView: 1,
   spaceBetween: 0,
   loop: true,
-  //   autoplay: {
-  //     delay: 8000,
-  //     disableOnInteraction: false,
-  //   },
+  autoplay: {
+    delay: 8000,
+    disableOnInteraction: false,
+  },
   scrollbar: {
     el: '.swiper-scrollbar',
   },
