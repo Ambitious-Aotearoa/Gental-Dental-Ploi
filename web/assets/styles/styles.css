@@ -1025,7 +1025,7 @@ h2.pad-t {
 }
 @media (min-width: 64em) {
   .home .num-point {
-    padding-top: 3vw 6vw;
+    padding: 3vw 6vw;
     padding-left: calc(6vw - 2.4em);
     padding-right: calc(6vw - 2.4em);
   }

@@ -1094,7 +1094,7 @@ h2.pad-t{
      padding:$base ;
      padding-top:calc($base - 2.4em);
     @media #{$mq-medium}{
-        padding-top:$md $base;
+        padding:$md $base;
         padding-left:calc($base - 2.4em);
         padding-right:calc($base - 2.4em);
     }
