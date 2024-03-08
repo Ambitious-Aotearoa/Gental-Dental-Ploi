@@ -1090,6 +1090,12 @@ h2.pad-t{
 }
 
 .home{
+    .num-point{
+          padding-top:$lg;
+    @media #{$mq-medium}{
+        padding-top:$base;
+    }
+    }
   .style-five{
     .underlined-heading{
       padding-bottom: 0;
