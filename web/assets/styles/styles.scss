@@ -1091,12 +1091,12 @@ h2.pad-t{
 
 .home{
     .num-point{
-     padding:$md;
-     padding-top:calc($md - 2.4em);
+     padding:$base ;
+     padding-top:calc($base - 2.4em);
     @media #{$mq-medium}{
-        padding-top:$md;
-        padding-left:calc($md - 2.4em);
-        padding-right:calc($md - 2.4em);
+        padding-top:$md $base;
+        padding-left:calc($base - 2.4em);
+        padding-right:calc($base - 2.4em);
     }
     }
   .style-five{
