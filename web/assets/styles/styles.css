@@ -1020,11 +1020,14 @@ h2.pad-t {
 }
 
 .home .num-point {
-  padding-top: 8vw;
+  padding: 3vw;
+  padding-top: calc(3vw - 2.4em);
 }
 @media (min-width: 64em) {
   .home .num-point {
-    padding-top: 6vw;
+    padding-top: 3vw;
+    padding-left: calc(3vw - 2.4em);
+    padding-right: calc(3vw - 2.4em);
   }
 }
 .home .style-five .underlined-heading {
