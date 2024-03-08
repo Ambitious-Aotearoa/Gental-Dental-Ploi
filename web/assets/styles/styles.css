@@ -1019,17 +1019,6 @@ h2.pad-t {
   }
 }
 
-.home .num-point {
-  padding: 6vw;
-  padding-top: calc(6vw - 2.4em);
-}
-@media (min-width: 64em) {
-  .home .num-point {
-    padding: 3vw 6vw;
-    padding-left: calc(6vw - 2.4em);
-    padding-right: calc(6vw - 2.4em);
-  }
-}
 .home .style-five .underlined-heading {
   padding-bottom: 0;
 }
@@ -1304,6 +1293,86 @@ h2.pad-t {
 }
 .about-us .slider-wrap {
   padding-left: 3vw;
+}
+
+.home .num-point,
+.about-us .num-point {
+  padding-top: 8vw;
+  padding-bottom: 8vw;
+}
+@media (min-width: 64em) {
+  .home .num-point,
+  .about-us .num-point {
+    padding-bottom: 3vw;
+    padding-top: 3vw;
+  }
+}
+.home .num-point p:not(.num-heading),
+.about-us .num-point p:not(.num-heading) {
+  margin-bottom: 0;
+}
+.home .w-25 div,
+.about-us .w-25 div {
+  text-align: center;
+  padding-left: 2.4em;
+  padding-right: 2.4em;
+}
+.home .w-25 div:first-of-type,
+.about-us .w-25 div:first-of-type {
+  padding-top: 0;
+}
+@media (min-width: 48em) {
+  .home .w-25 div,
+  .about-us .w-25 div {
+    text-align: left;
+  }
+  .home .w-25 div:first-of-type,
+  .about-us .w-25 div:first-of-type {
+    padding-left: 0;
+    padding-top: 0;
+    border-right: 1px solid #3f83f8;
+    margin-bottom: 3em;
+  }
+  .home .w-25 div:nth-of-type(2),
+  .about-us .w-25 div:nth-of-type(2) {
+    padding-top: 0;
+  }
+  .home .w-25 div:nth-of-type(3),
+  .about-us .w-25 div:nth-of-type(3) {
+    padding-left: 0;
+    padding-top: 0;
+  }
+  .home .w-25 div:last-of-type,
+  .about-us .w-25 div:last-of-type {
+    padding-top: 0;
+    border-left: 1px solid #3f83f8;
+  }
+}
+@media (min-width: 64em) {
+  .home .w-25 div,
+  .about-us .w-25 div {
+    width: 27%;
+    margin-bottom: 0;
+  }
+  .home .w-25 div:first-of-type,
+  .about-us .w-25 div:first-of-type {
+    padding-left: 0;
+    width: 23%;
+    margin-bottom: 0;
+  }
+  .home .w-25 div:nth-of-type(2),
+  .about-us .w-25 div:nth-of-type(2) {
+    border-right: 1px solid #3f83f8;
+  }
+  .home .w-25 div:nth-of-type(3),
+  .about-us .w-25 div:nth-of-type(3) {
+    padding-left: 2.4em;
+  }
+  .home .w-25 div:last-of-type,
+  .about-us .w-25 div:last-of-type {
+    padding-right: 0;
+    width: 23%;
+  }
 }
 
 .oral-health .articles {
