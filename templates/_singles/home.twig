@@ -100,8 +100,8 @@
       </div>
     </section>
 
-    <div class="dark pad-all style-five bg-800">
-      <div class="underlined-heading">
+    <div class="pad-all style-five bg-150">
+      <div class="heading">
         {% if entry.styleSevenTitle %}
         <h2>{{ entry.styleSevenTitle }}</h2>
         {% endif %} {% if entry.wteOtherText %}
@@ -176,20 +176,128 @@
     </div>
 
 
-    <div class="flex-wrap dark">
-      <div class="half pad-sides pad-top just-cont-between">
-        {% if entry.sliderOneTitle %}
-        <h2>{{ entry.sliderOneTitle }}</h2>
-        {% endif %}
-        <div class="pad-top flex-wrap">
-          {% set image = entry.sliderOneImage.one() %} {% if image %}
-          <img src="{{ image.getUrl() }}" alt="{{ image.alt }}"/>
-          {% endif %}
+<section>
+    <div class="container">
+        <div class="flex-wrap dark panel">
+            <div class="half pad-sides pad-top just-cont-between">
+                    {% if entry.sliderOneTitle %}
+                    <h2>{{ entry.sliderOneTitle }}</h2>
+                    {% endif %}
+                    <div class="flex-wrap">
+                    {% set image = entry.sliderOneImage.one() %} {% if image %}
+                    <img src="{{ image.getUrl() }}" alt="{{ image.alt }}"/>
+                    {% endif %}
+                    </div>
+            </div>
+
+            
+            {% set firstEntry = entry.sliderTwoMatrix|filter(block => block.type == 'informationPoints')|first %}
+            {% if firstEntry %} 
+            <div class="half grow-vis bg-800 dark">           
+                <div class="pad-top pad-btm">
+                    <div class="info-points just-cont-between pad-sides">
+                    <div class="text-list">
+                        {% if firstEntry.infoTitle %}
+                        <h3>{{ firstEntry.infoTitle }}</h3>
+                        {% endif %} {% if firstEntry.information %}
+                        {{ firstEntry.information }}
+                        {% endif %} {% if firstEntry.pageLink|length %}
+                        <ul>
+                        {% for linkEntry in firstEntry.pageLink %}
+                        <li>
+                            {% if linkEntry.title %}
+                            <a href="{{ linkEntry.url }}">{{ linkEntry.title }}</a>
+                            {% endif %}
+                        </li>
+                        {% endfor %}
+                        </ul>
+                        {% endif %}
+                    </div>
+                    </div>
+                </div>
+                </div>
+            {% endif %} 
         </div>
-      </div>
-      
-      {% include '_partials/_sliders/style-two.twig' %}
+
+        {% set informationPointsBlocks = entry.sliderTwoMatrix|filter(block => block.type == 'informationPoints') %}
+        {% set middleBlocks = informationPointsBlocks|length > 0 ? informationPointsBlocks|slice(1) : [] %}
+        {% if middleBlocks %}
+            <div class="flex-wrap dark panel">
+                {% for block in middleBlocks %}
+                    <div class="third grow-vis bg-800 dark">           
+                        <div class="pad-top pad-btm">
+                            <div class="info-points just-cont-between pad-sides">
+                                <div class="text-list">
+                                    {% if block.infoTitle %}
+                                        <h3>{{ block.infoTitle }}</h3>
+                                    {% endif %}
+                                    {% if block.information %}
+                                        {{ block.information }}
+                                    {% endif %}
+                                    {% if block.pageLink|length %}
+                                        <ul>
+                                            {% for linkEntry in block.pageLink %}
+                                                <li>
+                                                    {% if linkEntry.title %}
+                                                        <a href="{{ linkEntry.url }}">{{ linkEntry.title }}</a>
+                                                    {% endif %}
+                                                </li>
+                                            {% endfor %}
+                                        </ul>
+                                    {% endif %}
+  
+                                    {% if loop.last %}
+                                            {% embed '_partials/button' %}
+                                                {% block title %}See All Services{% endblock %}
+                                                {% block url %}/services {% endblock %}
+                                            {% endembed %}
+                                    {% endif %}
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                {% endfor %}
+            </div>
+        {% endif %}
+
+        <div class="flex-wrap dark panel">
+
+            
+            {% set firstEntry = entry.sliderTwoMatrix|filter(block => block.type == 'informationPoints')|first %}
+            {% if firstEntry %} 
+            <div class="half grow-vis bg-800 dark">           
+                <div class="pad-top pad-btm">
+                    <div class="info-points just-cont-between pad-sides">
+                    <div class="text-list">
+                        {% if firstEntry.infoTitle %}
+                        <h3>{{ firstEntry.infoTitle }}</h3>
+                        {% endif %} {% if firstEntry.information %}
+                        {{ firstEntry.information }}
+                        {% endif %} {% if firstEntry.pageLink|length %}
+                        <ul>
+                        {% for linkEntry in firstEntry.pageLink %}
+                        <li>
+                            {% if linkEntry.title %}
+                            <a href="{{ linkEntry.url }}">{{ linkEntry.title }}</a>
+                            {% endif %}
+                        </li>
+                        {% endfor %}
+                        </ul>
+                        {% endif %}
+                    </div>
+                    </div>
+                </div>
+                </div>
+            {% endif %} 
+        </div>
     </div>
+    
+</section>
+
+
+
+
+
 
     {# testimonial slider #}
     <div class="swiper slider-testimonial bg-100 pad-top pad-btm">
@@ -240,7 +348,9 @@
 
 {% block scripts %}
   {{ parent() }}
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.6.1/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
     <script    src="/assets/js/gsap.js"></script>
 
     <script src="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js"></script>

@@ -492,8 +492,6 @@ h2.pad-t{
 
 
 //homepage
-
-
 @media #{$mq-medium}{
     .hero-slider-wrap{
         .half.img-align-end{
@@ -1091,9 +1089,16 @@ h2.pad-t{
 
 .home{
   .style-five{
-    .underlined-heading{
-      padding-bottom: 0;
+    .flex-wrap{
+        padding-top:0;
     }
+    .heading{
+        margin-bottom: $md;
+    }
+    .num-point.side-border div{
+        border-color:$accent-300;
+    }
+
     h2{
       margin-bottom:$base-font-size*0.5;
     }
@@ -2652,3 +2657,55 @@ nav{
 .grecaptcha-badge{
   z-index: 10;
 }
+
+
+
+// gsap page
+section{
+    overflow: hidden;
+}
+.container {
+	width: 250%;
+	height: 100vh;
+	display: flex;
+	flex-wrap: nowrap;
+}
+
+.panel{
+    width: 100%;
+    min-height:calc(100vh - 110px);
+    h3{
+        margin-bottom: $base-font-size;
+    }
+    .info-points{
+        height:100%;
+        @media #{$mq-medium}{
+            border-right:1px solid $accent-900;
+        }
+    }
+    .text-list{
+        ul{
+            margin-top:$md;
+            padding-top:$base-font-size;
+            border-top:1px solid $accent-700;
+            padding-left:20%;
+            li{
+                padding-bottom: $base-font-size;
+                margin-bottom:$base-font-size;
+                border-bottom:1px solid $accent-700;
+                a{
+                    color:$white;
+                    &:hover{
+                        color: $base-accent-color;
+                    }
+                }
+            }
+        }
+    }
+    &:first-of-type{
+        width: 100%;
+    }
+}
+
+
+

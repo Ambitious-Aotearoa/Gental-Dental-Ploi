@@ -1019,8 +1019,14 @@ h2.pad-t {
   }
 }
 
-.home .style-five .underlined-heading {
-  padding-bottom: 0;
+.home .style-five .flex-wrap {
+  padding-top: 0;
+}
+.home .style-five .heading {
+  margin-bottom: 3vw;
+}
+.home .style-five .num-point.side-border div {
+  border-color: #a4cafe;
 }
 .home .style-five h2 {
   margin-bottom: 0.5em;
@@ -2400,6 +2406,53 @@ nav .topLevel .viewWrapper, nav .topLevel:hover .secondLevel .viewWrapper {
 
 .grecaptcha-badge {
   z-index: 10;
+}
+
+section {
+  overflow: hidden;
+}
+
+.container {
+  width: 250%;
+  height: 100vh;
+  display: flex;
+  flex-wrap: nowrap;
+}
+
+.panel {
+  width: 100%;
+  min-height: calc(100vh - 110px);
+}
+.panel h3 {
+  margin-bottom: 1em;
+}
+.panel .info-points {
+  height: 100%;
+}
+@media (min-width: 64em) {
+  .panel .info-points {
+    border-right: 1px solid #233876;
+  }
+}
+.panel .text-list ul {
+  margin-top: 3vw;
+  padding-top: 1em;
+  border-top: 1px solid #1a56db;
+  padding-left: 20%;
+}
+.panel .text-list ul li {
+  padding-bottom: 1em;
+  margin-bottom: 1em;
+  border-bottom: 1px solid #1a56db;
+}
+.panel .text-list ul li a {
+  color: #fff;
+}
+.panel .text-list ul li a:hover {
+  color: #2cdcac;
+}
+.panel:first-of-type {
+  width: 100%;
 }
 
 /*# sourceMappingURL=styles.css.map */
