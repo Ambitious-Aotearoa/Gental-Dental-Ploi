@@ -11,27 +11,6 @@ var swiper = new Swiper('.slider-hero', {
   },
 })
 
-var swiper = new Swiper('.slider-testimonial', {
-  slidesPerView: 1,
-  spaceBetween: 10,
-  centeredSlides: true,
-  loop: true,
-  // autoplay: {
-  //   delay: 8000,
-  //   disableOnInteraction: false,
-  // },
-
-  breakpoints: {
-    1024: {
-      slidesPerView: 2,
-    },
-  },
-  navigation: {
-    nextEl: '.swiper-button-next',
-    prevEl: '.swiper-button-prev',
-  },
-})
-
 var swiper = new Swiper('.slider-one', {
   slidesPerView: 1,
   spaceBetween: 0,
@@ -65,6 +44,11 @@ var swiper = new Swiper('.slider-testimonial', {
   breakpoints: {
     1024: {
       slidesPerView: 2,
+      centeredSlides: false,
+    },
+    1360: {
+      slidesPerView: 2,
+      centeredSlides: true,
     },
   },
   navigation: {
