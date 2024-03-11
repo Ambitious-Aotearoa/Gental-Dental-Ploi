@@ -177,13 +177,13 @@ h1,h2,h3,h4,h5,h6 {
 
 .dark{
   h1,h2,h3,h4,h5,h6{
-    color:$white
+    color:$light-font-color;
   }
-  p{
+  p, input, textarea, select{
     color:$light-font-color;
   }
   p a{
-    color:white;
+    color:$light-font-color;
     &:hover{
         color: $base-accent-color;
     }
@@ -2515,7 +2515,7 @@ nav{
                 div{
                     padding-right:30px;
                 }
-                .dark{
+                .location{
                     display: flex;
                     flex-direction: column;
                     justify-content: space-between; 
@@ -2600,12 +2600,6 @@ nav{
             }
         }
     }
-
-
-
-
-
-
 }
 
 
@@ -2613,181 +2607,7 @@ nav{
 
 
 
-// #tabs{
-//     .tab-content-wrap{
-//         border-top-left-radius: 10px;
-//         border-top-right-radius: 10px;
-//         background-color: $accent-300;
-//         overflow:hidden;
-//         div.tab-content{
-//           padding: 0;
-//           .title{
-//             text-transform: uppercase;
-//             color:$accent-500;
-//             margin-top:$base-font-size;
-//           }
-//           .top-wrap{
-//             background-color: $accent-900;
-//             padding:$base;
-//             .small{
-//               .bttn{
-//                 margin-top:$base-font-size;
-//                 margin-bottom: $base;
-//               }
-//             }
-//             .large{
-//               a{
-//                 color:$light-font-color;
-//                 &:hover{
-//                   text-decoration: underline;
-//                 }
-//               }
-//             }
-//           }
-//           .btm-wrap{
-//             padding:$base;
-//             background-color: $white;
-//             .small{
-//               margin-bottom: $md;
-//               .hours{
-//                 line-height: 2;
-//               }
-//             }
-//           }
-//         }
-//       }
 
-//     @media #{$mq-small}{
-//         .tab-content-wrap{
-//           div.tab-content{
-//             .top-wrap{
-//               .small{
-//                 display: flex;
-//                 justify-content: space-between;
-//                 align-items: center;
-//                 .bttn{
-//                   margin-top:0;
-//                   margin-bottom: 0;
-//                 }
-//               }
-//               .large{
-//                 display: flex;
-//                 justify-content: space-between;
-//                 .title{
-//                   margin-bottom: $base-font-size;
-//                 }
-//                 div:last-of-type{
-//                   text-align: right;
-//                 }
-//               }
-//             }
-//             .btm-wrap{
-//              .small .hours{
-//                 column-count: 2;
-//                 column-gap:20px;
-//               }
-    
-//             }
-//           }
-//         }
-//       }
-//     @media #{$mq-medium}{
-//         .tab-content-wrap{
-//             border-top-left-radius: 0px;
-//             border-top-right-radius: 0px;
-//             background-color: $accent-100;
-//             div.tab-content{
-//               overflow:hidden;
-//               border-top-width:0;
-//               border-bottom-left-radius: 10px;
-//               border-bottom-right-radius: 10px;
-//               .top-wrap{
-//                 display: flex;
-//                 padding:$md;
-//                 .small{
-//                   width:35%;
-//                   flex-direction: column;
-//                   align-items: flex-start;
-//                   .bttn{
-//                     margin-top:20px;
-//                   }
-//                 }
-//                 .large{
-//                   width:65%;
-//                   justify-content: flex-start;
-//                   div{
-//                     padding:0 $md;
-//                     width:50%;
-//                   }
-//                   .title{
-//                     margin-top:0;
-//                     margin-bottom: 30px;
-//                   }
-//                   p:not(.title){
-//                     margin-bottom: 0;
-//                   }
-//                   div:last-of-type{
-//                     text-align: left;
-//                   }
-//                 }
-//               }
-      
-//               .btm-wrap{
-//                 padding: 0;
-//                 display: flex;
-//                 overflow:hidden;
-//                 p:not(.title){
-//                   color: $base-font-color;
-//                 }
-//                 .small{
-//                   width:35%;
-//                   background-color: $light-grey;
-//                   margin-bottom: 0;
-//                   .title{
-//                     margin-top:0;
-//                     margin-bottom:$base-font-size;
-//                   }
-//                   > div{
-//                     padding:$sm;
-//                   }
-//                   .hours{
-//                     column-count:1;
-//                     column-gap:0;
-//                   }
-//                 }
-//                 .large{
-//                   width:65%;
-//                   padding:$md;
-//                   display: flex;
-//                   flex-direction: column;
-//                   justify-content: center;
-//                   .bttn{
-//                     margin-top:50px;
-//                   }
-//                 }
-//               }
-//             }
-//           }
-    
-//       }
-//     @media #{$mq-large}{
-//         .tab-content-wrap{
-//           div.tab-content{
-//           .btm-wrap{
-//             .small .hours{
-//               column-count: 2;
-//               column-gap:20px;
-//               p{
-//                 span{
-//                   text-wrap: nowrap;
-//                 }
-//               }
-//             }
-//           }
-//           }
-//         }
-//       }
-// }
 
 
 .cookie,

@@ -170,13 +170,13 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .dark h1, .dark h2, .dark h3, .dark h4, .dark h5, .dark h6 {
-  color: #fff;
+  color: #D1D5DB;
 }
-.dark p {
+.dark p, .dark input, .dark textarea, .dark select {
   color: #D1D5DB;
 }
 .dark p a {
-  color: white;
+  color: #D1D5DB;
 }
 .dark p a:hover {
   color: #2cdcac;
@@ -2291,18 +2291,18 @@ nav .topLevel .viewWrapper, nav .topLevel:hover .secondLevel .viewWrapper {
 #tabs .tab-content-wrap .tab-content > .flex-wrap .flex-wrap div {
   padding-right: 30px;
 }
-#tabs .tab-content-wrap .tab-content > .flex-wrap .flex-wrap .dark {
+#tabs .tab-content-wrap .tab-content > .flex-wrap .flex-wrap .location {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
 }
-#tabs .tab-content-wrap .tab-content > .flex-wrap .flex-wrap .dark .bttn a {
+#tabs .tab-content-wrap .tab-content > .flex-wrap .flex-wrap .location .bttn a {
   background-color: #1e429f;
 }
-#tabs .tab-content-wrap .tab-content > .flex-wrap .flex-wrap .dark .bttn a p {
+#tabs .tab-content-wrap .tab-content > .flex-wrap .flex-wrap .location .bttn a p {
   color: #D1D5DB;
 }
-#tabs .tab-content-wrap .tab-content > .flex-wrap .flex-wrap .dark .bttn a svg {
+#tabs .tab-content-wrap .tab-content > .flex-wrap .flex-wrap .location .bttn a svg {
   fill: #D1D5DB;
 }
 #tabs .tab-content-wrap .tab-content h2 {
