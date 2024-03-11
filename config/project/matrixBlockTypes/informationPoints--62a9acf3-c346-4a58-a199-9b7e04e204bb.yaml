@@ -115,6 +115,18 @@ fieldLayouts:
             width: 100
           -
             elementCondition: null
+            fieldUid: cd088c47-d9e7-433c-b39d-d4531bb17a92 # Map Location
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: c5ad1a65-cc0b-4aa8-9f0b-b9bf3e592ed3
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
             fieldUid: 316f80e3-198e-4c5c-9d2a-db404d564625 # Location Image
             instructions: null
             label: null
@@ -377,6 +389,26 @@ fields:
     handle: locationName
     instructions: null
     name: 'Location Name'
+    searchable: false
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: false
+      columnType: null
+      initialRows: 4
+      multiline: false
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
+  cd088c47-d9e7-433c-b39d-d4531bb17a92: # Map Location
+    columnSuffix: yrmxtwbo
+    contentColumnType: text
+    fieldGroup: null
+    handle: mapLocation
+    instructions: null
+    name: 'Map Location'
     searchable: false
     settings:
       byteLimit: null
