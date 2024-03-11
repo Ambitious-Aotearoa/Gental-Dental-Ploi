@@ -3,9 +3,6 @@ document.addEventListener('DOMContentLoaded', function () {
 
   marquee()
   function marquee() {
-    let currentScroll = 0
-    let isScrollingDown = true
-
     const tween = gsap
       .to('.marquee__part', {
         xPercent: -100,
@@ -15,24 +12,32 @@ document.addEventListener('DOMContentLoaded', function () {
       })
       .totalProgress(0.5)
   }
+})
+
+window.onload = function () {
+  gsap.registerPlugin(ScrollTrigger)
 
   let sections = gsap.utils.toArray('.panel')
-  // Function to update the ScrollTrigger animation based on media query
+
+  let anim // Define animation variable outside to manage it in updateAnimation
+
   function updateAnimation(matchMedia) {
-    gsap.to(sections, {
+    // Kill the existing animation and ScrollTrigger instances if they exist
+    if (anim) {
+      anim.kill()
+    }
+    ScrollTrigger.getAll().forEach((st) => st.kill())
+
+    anim = gsap.to(sections, {
       xPercent: matchMedia.matches ? -100 * (sections.length - 1) : -100 * (sections.length - 0.5),
       ease: 'none',
       scrollTrigger: {
         trigger: '.container',
-        start: matchMedia.matches ? 'top top+=100' : 'top top+=0', // Example adjustment based on media query
+        start: matchMedia.matches ? 'top top+=100' : 'top top+=0',
         pin: true,
         scrub: 1,
         snap: false,
-
         end: () => '+=' + document.querySelector('.container').offsetWidth,
-        // markers: {
-        //   startColor: 'green',
-        // },
       },
     })
   }
@@ -44,5 +49,7 @@ document.addEventListener('DOMContentLoaded', function () {
   updateAnimation(mql)
 
   // Add listener for changes
-  mql.addEventListener('change', updateAnimation)
-})
+  mql.addEventListener('change', (e) => updateAnimation(e))
+
+  ScrollTrigger.refresh()
+}
