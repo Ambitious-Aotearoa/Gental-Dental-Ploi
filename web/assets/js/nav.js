@@ -1,6 +1,6 @@
 function navigation() {
   // Toggle hamburger menu
-  $('nav .hamburger').click(function (event) {
+  $('.hamburger').click(function (event) {
     event.stopPropagation()
     var topLevel = $('.topLevel')
     topLevel.toggle()

@@ -492,7 +492,32 @@ h2.pad-t{
 
 
 //homepage
+.slider-hero{
+    .swiper-slide.flex-wrap{
+        padding-top:0;
+        justify-content: space-between;
+        .bttn{
+            margin-top:20px;
+        }
+    }
+}
+
+
+@media (min-width:600px) and (max-width:1023px){
+    .slider-hero{
+        .swiper-slide.flex-wrap{
+            padding-top:120px;
+        }
+    }  
+}
+
+
 @media #{$mq-medium}{
+    .slider-hero{
+        .swiper-slide.flex-wrap{
+            padding-top:calc($base + $md);
+        }
+    }
     .hero-slider-wrap{
         .half.img-align-end{
             img{
@@ -2046,6 +2071,7 @@ header{
     display: flex;
     flex-direction: row;
     justify-content: space-between;
+    align-items: center;
     img{
       width:100px;
     }
@@ -2054,28 +2080,34 @@ header{
     }
   }
   @media (min-width:600px){
+    margin-bottom: 0;
     position: fixed;
     .logo{
-      padding:10px 10vw;
+      padding:10px 9vw;
     }
   }
 }
 
 
 
+.hamburger{
+    color: #292929;
+    font-size: 24px;
+    padding: 0 0.6em;
+    cursor: pointer;
+    display: block;
+    color:$white;
+    @media (min-width:600px){
+        display: none;
+    }
+}
+
 nav{
   z-index: 10;
   max-height: 100vh;
   overflow-y: scroll;
 
-  .hamburger{
-    background: $white;
-    color: #292929;
-    font-size: 24px;
-    padding: 0.6em;
-    cursor: pointer;
-    display: block;
-  }
+
   
   .topLevel{
     position: static;

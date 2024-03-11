@@ -24,15 +24,15 @@ document.addEventListener('DOMContentLoaded', function () {
       ease: 'none',
       scrollTrigger: {
         trigger: '.container',
-        start: matchMedia.matches ? 'top top' : 'top top+=0', // Example adjustment based on media query
+        start: matchMedia.matches ? 'top top+=100' : 'top top+=0', // Example adjustment based on media query
         pin: true,
         scrub: 1,
         snap: false,
 
         end: () => '+=' + document.querySelector('.container').offsetWidth,
-        markers: {
-          startColor: 'green',
-        },
+        // markers: {
+        //   startColor: 'green',
+        // },
       },
     })
   }
