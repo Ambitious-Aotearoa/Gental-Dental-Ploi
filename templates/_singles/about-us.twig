@@ -14,20 +14,7 @@
 
     {% include '_partials/_services/style-one.twig' %}
     
-    <div class="dark bg-800">
-      <div class="flex-wrap wrap num-point w-25 pad-sides">
-        {% for block in entry.usps %}
-          {% if block.type == 'informationPoints' %}
-            <div class="">
-              <p class="num-heading"><span>{{block.infoTitle}}</span></p>
-              {% if block.information %}
-               <p> {{block.information}}</p>
-              {% endif %}
-            </div>
-          {% endif %}
-        {% endfor %}
-      </div>
-    </div>
+     {% include '_partials/_services/usp-banner.twig' %}
 
 
     <div class="bg-100 ">

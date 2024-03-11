@@ -1,0 +1,13 @@
+<div class="pad-sides pad-btm">
+    <div class="half flex-wrap wrap num-point w-33 side-border">
+        {% for block in entry.styleSevenMatrix %} {% if block.type ==
+        'informationPoints' %}
+        <div>
+        <p class="num-heading">{{block.informationTitle}}</p>
+        {% if block.information %}
+        {{ block.information }}
+        {% endif %}
+        </div>
+        {% endif %} {% endfor %}
+    </div>
+</div>

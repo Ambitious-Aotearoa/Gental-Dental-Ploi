@@ -1,0 +1,40 @@
+    {# testimonial slider #}
+    <div class="swiper slider-testimonial bg-100 pad-top pad-btm">
+      <div class="text-center intro">
+        <p>Testimonials</p>
+        {% if entry.styleFourTitle %}
+        <h2>{{ entry.styleFourTitle }}</h2>
+        {% endif %}
+      </div>
+
+      <div class="swiper-wrapper">
+        {% for block in entry.testimonials %} {% if block.type ==
+        'informationPoints' %}
+        <div class="swiper-slide bg-light-grey">
+          <div class="pad-sides pad-top pad-btm sliderx">
+            <img src="../uploads/images/quote-marks.svg" alt="quote marks" />
+            <div>
+              <div>
+                {% if block.testimonialTitle %}
+                <h3>{{ block.testimonialTitle }}</h3>
+                {% endif %} {% if block.testimonialContent %}
+                <p>{{ block.testimonialContent }}</p>
+                {% endif %}
+              </div>
+
+              <div class="author">
+                {% if block.testimonialAuthor %}
+                {{ block.testimonialAuthor }}
+                {% endif %}
+              </div>
+            </div>
+          </div>
+        </div>
+        {% endif %} {% endfor %}
+      </div>
+      <div class="slider-btn-wrapper">
+        <!-- If we need navigation buttons -->
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+      </div>
+    </div>

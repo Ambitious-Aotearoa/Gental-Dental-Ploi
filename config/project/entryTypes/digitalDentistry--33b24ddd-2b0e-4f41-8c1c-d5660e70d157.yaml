@@ -177,13 +177,13 @@ fieldLayouts:
             width: 100
           -
             elementCondition: null
-            fieldUid: 47434d50-7052-4bd6-ba93-3fcf9e79eb9a # Style Six Text
+            fieldUid: 6e187611-43d9-424c-95df-6b4f3cbf718b # Intro text
             instructions: null
-            label: 'Section Paragraph'
+            label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
-            uid: cf991238-aab8-42df-a8be-8580779f638b
+            uid: f36832af-df16-4830-a59b-7410bbcba01b
             userCondition: null
             warning: null
             width: 100

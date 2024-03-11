@@ -1,0 +1,51 @@
+    {# hero slider #}
+    <div class="swiper slider-hero">
+      <div class="swiper-wrapper">
+            {% for block in entry.homeSlider %}
+                {% if block.type == 'informationPoints' %}
+                    {% set bgImg = block.backgroundImage.one() %}
+                    {% set imageOne = block.mainImage.one() %}
+                    {% if bgImg %}
+                        <div class=" swiper-slide dark flex-wrap bg-img-svg style-one hero-slider-wrap" style="background-image: url('{{ bgImg.getUrl() }}'); ">
+                            <div class="half pad-all just-cont-between">
+                                <div>
+                                    {% if block.preHeading %}
+                                        <p> {{block.preHeading}}</p>
+                                    {% endif %}
+                                    {% if block.mainTitle %}
+                                        {{block.mainTitle}}
+                                    {% endif %}
+                                </div>
+                                <div>
+                                    {% if block.introText %}
+                                        <p class="intro-text"> {{block.introText}}</p>
+                                    {% endif %}
+
+                                    {% set buttonText = block.buttonText ?? 'Learn more' %}
+                                    {% set buttonLink = block.buttonLink[0].url ?? '/contact-us' %}
+                                    {% embed '_partials/button' %}
+                                        {% block title %}{{buttonText}} {% endblock %}
+                                        {% block url %}{{buttonLink}} {% endblock %}
+                                    {% endembed %}
+                                </div>
+                            </div>
+
+                            <div class="half img-align-end">
+                                {% if imageOne %}
+                                <link rel="preload" as="image" href="{{imageOne.getUrl() }}" type="image/webp">
+                                    <img 
+                                    alt="{{ imageOne.alt}}" fetchpriority="high" 
+                                    src="{{ imageOne.getUrl() }}" 
+                                    width="300"
+                                    sizes="(min-width: 1024px) 50vw" />
+                                {% endif %}
+                            </div>
+                        </div>
+                    {% endif %}
+                {% endif %} 
+            {% endfor %}     
+        </div>
+        <div class="">
+            <div class="swiper-scrollbar"></div>
+        </div>
+    </div>

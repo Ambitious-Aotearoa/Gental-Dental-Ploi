@@ -1041,6 +1041,9 @@ h2.pad-t {
   }
 }
 
+.home .num-point .num-heading {
+  color: #233876;
+}
 .home .style-five .flex-wrap {
   padding-top: 0;
 }
@@ -1323,20 +1326,20 @@ h2.pad-t {
   padding-left: 3vw;
 }
 
-.home .num-point,
-.about-us .num-point {
+.home .dark .num-point,
+.about-us .dark .num-point {
   padding-top: 8vw;
-  padding-bottom: 8vw;
+  padding-bottom: 0;
 }
 @media (min-width: 64em) {
-  .home .num-point,
-  .about-us .num-point {
+  .home .dark .num-point,
+  .about-us .dark .num-point {
     padding-bottom: 3vw;
     padding-top: 3vw;
   }
 }
-.home .num-point p:not(.num-heading),
-.about-us .num-point p:not(.num-heading) {
+.home .dark .num-point p:not(.num-heading),
+.about-us .dark .num-point p:not(.num-heading) {
   margin-bottom: 0;
 }
 .home .w-25 div,

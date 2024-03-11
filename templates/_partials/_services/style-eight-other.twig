@@ -1,0 +1,14 @@
+    <div class="style-five bg-150">
+        <div class="pad-sides pad-top">
+            <div class="heading">
+                {% if entry.styleSevenTitle %}
+                <h2>{{ entry.styleSevenTitle }}</h2>
+                {% endif %} 
+                
+                {% if entry.introText %}
+                  <div class="max-60">{{entry.introText}}</div>
+                {% endif %}
+            </div>
+        </div>
+        {% include '_partials/_services/style7-matrix' %}
+    </div>

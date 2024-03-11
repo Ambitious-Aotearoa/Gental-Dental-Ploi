@@ -123,6 +123,18 @@ fieldLayouts:
             width: 100
           -
             elementCondition: null
+            fieldUid: 6e187611-43d9-424c-95df-6b4f3cbf718b # Intro text
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 2cfe69ee-3efc-4b67-80be-34bfd4f0310a
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
             fieldUid: 9440fb59-9a0c-4447-99cc-7650bc984f49 # WTE Other Text
             instructions: null
             label: 'Section Paragraph'

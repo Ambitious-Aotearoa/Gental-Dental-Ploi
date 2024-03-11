@@ -1,0 +1,48 @@
+    <section>
+        <div class="container">
+            <div class="flex-wrap dark panel first">
+                <div class="half pad-sides pad-top just-cont-between">
+                    {% if entry.sliderOneTitle %}
+                        <h2>{{ entry.sliderOneTitle }}</h2>
+                    {% endif %}
+                    <div class="flex-wrap">
+                        {% set image = entry.sliderOneImage.one() %} {% if image %}
+                        <img src="{{ image.getUrl() }}" alt="{{ image.alt }}"/>
+                        {% endif %}
+                    </div>
+                </div>
+                {% set firstEntry = entry.sliderTwoMatrix|filter(block => block.type == 'informationPoints')|first %}
+                {% if firstEntry %}  
+                    {% include '_partials/_sliders/horizontal-slides' with { 'block': firstEntry } %}
+                {% endif %} 
+            </div>
+
+            <div class="flex-wrap dark panel">
+                {% set informationPointsBlocks = entry.sliderTwoMatrix|filter(block => block.type == 'informationPoints') %}
+                {% set blocksCount = informationPointsBlocks|length %}
+                {% set middleBlocks = blocksCount > 2 ? informationPointsBlocks|slice(1, blocksCount - 2) : [] %}
+                {% if middleBlocks %}
+                    {% for block in middleBlocks %}
+                        {% include '_partials/_sliders/horizontal-slides' %}
+                    {% endfor %}
+                {% endif %}
+            </div>
+
+            <div class="flex-wrap dark panel last"> 
+                {% set lastEntry = entry.sliderTwoMatrix|filter(block => block.type == 'informationPoints')|last %}
+                {% if lastEntry %} 
+                    {% include '_partials/_sliders/horizontal-slides' with { 'block': lastEntry } %}
+                {% endif %} 
+
+                <div class="half pad-sides pad-top just-cont-between">
+                    {% if entry.sliderOneTitle %}
+                    <h2>{{ entry.sliderOneTitle }}</h2>
+                    {% endif %}
+                    <div class="flex-wrap">
+                    {% set image = entry.sliderOneImage.one() %} {% if image %}
+                    <img src="{{ image.getUrl() }}" alt="{{ image.alt }}"/>
+                    {% endif %}
+                </div>
+            </div>
+        </div> 
+    </section>
