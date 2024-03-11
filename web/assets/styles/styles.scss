@@ -2514,11 +2514,20 @@ nav{
         > .flex-wrap{
             padding:$md;
             .flex-wrap{
-                justify-content: space-between;
+                // justify-content: space-between;
                 div{
                     padding-right:30px;
                 }
+                .hours, .location{
+                    p{
+                        margin-bottom:.5em
+                    }
+                    .bttn p{
+                        margin-bottom:0
+                    }
+                }
                 .location{
+                    margin-top: 30px;
                     display: flex;
                     flex-direction: column;
                     justify-content: space-between; 
@@ -2562,28 +2571,45 @@ nav{
             > .flex-wrap{
                 .flex-wrap{
                     flex-direction:row;
+                    .hours{
+                        flex-basis:65%;
+                    }
+                    .location{
+                        margin-top:0;
+                    }
                 }
             }
+
         }
 
         @media #{$mq-medium}{
             > .flex-wrap{
                 flex-direction:column;
+                .flex-wrap{
+                    .hours{
+                        flex-basis:content;
+                        margin-right:40px;
+                    }
+                }
             }
         }
 
-        @media (min-width:1200px){
+        @media (min-width:1300px){
             .google-maps{
                 margin-top:0;
             }
             > .flex-wrap{
                 flex-direction:row;
+                .flex-wrap{
+                    .hours{
+                        flex-basis:65% ;
+                        margin-right: 0;
+                    }
+                }
             }
             .half:first-of-type{
                 flex-basis:65%;
-            }
-            p:not(:last-of-type) span{
-                display: flex;
+
             }
         }
 

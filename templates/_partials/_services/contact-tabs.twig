@@ -29,7 +29,7 @@
                                 {% endif %}
 
                                 <div class="flex-wrap">
-                                    <div class=" ">
+                                    <div class="hours ">
                                         <p class="title">Our Hours</p>
                                         <div class="hours">
                                             {% for row in block.locationHours %}
@@ -55,7 +55,7 @@
                                     <div class="dark location">
                                         <div>
                                             <p class="title">Our Location</p>
-                                            <p>{% if block.locationAddress %}{{block.locationAddress}}{% endif %}
+                                            <p>{% if block.locationAddress %}{{block.locationAddress}}{% endif %}, 
                                             {% if block.locationCityAddress %}{{block.locationCityAddress}}{% endif %}</p>
                                             {% if block.locationPhone %}
                                                 <p><a href="tel:{% if block.phoneClickToCall %}{{block.phoneClickToCall}} {% endif %}">{{block.locationPhone}}</a></p>
