@@ -36,7 +36,7 @@
             </div>
         </div>
 
-        <div class="bg-100 tabs-wrapper" id="test">
+        <div class="bg-100 tabs-wrapper" id="contact">
             <div id="tabs">
                 <div class="bg-150 tab-nav">
                     <ul>
@@ -55,12 +55,11 @@
                     </ul>
                 </div>
                 <div class="tab-content-wrap">
-
                     {% for block in entry.locationsMatrix %}
                     {% if block.type == 'informationPoints' %}
-                        <div id="tabs-{{ loop.index }}" class="tab-content bg-900 ">
+                        <div id="tabs-{{ loop.index }}" class="tab-content ">
 
-                            <div class="flex-wrap">
+                            <div class="flex-wrap bg-900">
                                 <div class="half dark">
                                     {% if block.locationName %}
                                     <h3>{{block.locationName}}</h3>
@@ -107,7 +106,7 @@
 
 
 
-                            <div class="flex-wrap">
+                            <div class="flex-wrap bg-100">
                                 <div class="half">
                                     <div class="google-maps">
                                         {% set mapLink = block.mapLocation ?? 'https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d11990.914368323172!2d174.7743993!3d-41.293011!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6d38afd7c8b11f65%3A0xc06c815d7fb80b58!2sGentle%20Dental%20Centre!5e0!3m2!1sen!2snz!4v1710123341270!5m2!1sen!2snz' %}
@@ -115,7 +114,7 @@
                                     </div>
                                 </div>
 
-                                <div class="half dark">
+                                <div class="half">
                                 {% include '_partials/form' %}
                                 </div>
                             </div>

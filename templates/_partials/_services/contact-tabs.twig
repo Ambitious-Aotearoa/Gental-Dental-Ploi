@@ -22,7 +22,7 @@
                 {% for block in entry.locationsMatrix %}
                 {% if block.type == 'informationPoints' %}
                     <div id="tabs-{{ loop.index }}" class="tab-content bg-900 ">
-                        <div class="flex-wrap">
+                        <div class="flex-wrap bg-900">
                             <div class="half dark">
                                 {% if block.locationName %}
                                 <h2>{{block.locationName}}</h2>

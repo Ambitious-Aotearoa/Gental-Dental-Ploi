@@ -1629,13 +1629,6 @@ h2.pad-t {
   color: #a4cafe;
   margin-top: 0;
 }
-.contact-us .tabs-wrapper:after,
-.contact-us .bg-150.tab-nav {
-  background-color: #1e429f;
-}
-.contact-us #tabs {
-  background-color: #1e429f;
-}
 
 .blogs .date {
   color: #1a56db;
@@ -2156,7 +2149,9 @@ nav .topLevel .viewWrapper, nav .topLevel:hover .secondLevel .viewWrapper {
   position: relative;
   z-index: 1;
   padding: 0;
-  background-color: #E1EFFE;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+  overflow: hidden;
 }
 .tabs-wrapper #tabs * {
   border-width: 0;
@@ -2164,6 +2159,9 @@ nav .topLevel .viewWrapper, nav .topLevel:hover .secondLevel .viewWrapper {
 .tabs-wrapper #tabs.ui-widget {
   font-family: "Sweet Sans Pro", sans-serif;
   font-size: 1em;
+}
+.tabs-wrapper #tabs .tab-content-wrap .tab-content {
+  padding: 0;
 }
 .tabs-wrapper #tabs ul {
   padding: 0;
@@ -2203,8 +2201,6 @@ nav .topLevel .viewWrapper, nav .topLevel:hover .secondLevel .viewWrapper {
   transition-duration: 0.2s;
   transition-timing-function: ease-in;
   background: #233876;
-  border-top-left-radius: 10px;
-  border-top-right-radius: 10px;
 }
 .tabs-wrapper #tabs .listItem:hover a, .tabs-wrapper #tabs .listItem.ui-state-active a {
   color: #fff;
@@ -2217,6 +2213,9 @@ nav .topLevel .viewWrapper, nav .topLevel:hover .secondLevel .viewWrapper {
 }
 @media (min-width: 64em) {
   .tabs-wrapper #tabs {
+    background-color: #fff;
+    border-top-left-radius: 0px;
+    border-top-right-radius: 0px;
     width: 100%;
   }
   .tabs-wrapper #tabs .tab-content-wrap,
@@ -2228,6 +2227,10 @@ nav .topLevel .viewWrapper, nav .topLevel:hover .secondLevel .viewWrapper {
   }
   .tabs-wrapper #tabs .tab-nav ul .listItem {
     width: 100%;
+  }
+  .tabs-wrapper #tabs .tab-nav ul .listItem:hover, .tabs-wrapper #tabs .tab-nav ul .listItem.ui-state-active {
+    border-top-left-radius: 10px !important;
+    border-top-right-radius: 10px;
   }
 }
 .tabs-wrapper #tabs .contact-form {
@@ -2282,9 +2285,42 @@ nav .topLevel .viewWrapper, nav .topLevel:hover .secondLevel .viewWrapper {
   font-size: 1em;
 }
 
-#tabs .tab-content-wrap .tab-content {
-  background-color: #233876;
+.home #tabs {
+  background-color: #E1EFFE;
 }
+@media (min-width: 64em) {
+  .home #tabs {
+    background-color: #fff;
+  }
+  .home #tabs .flex-wrap.bg-900 {
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+  }
+}
+
+.contact-us #tabs {
+  background-color: #1e429f;
+}
+.contact-us #tabs .flex-wrap.bg-100 {
+  border: 1px solid #D1D5DB;
+}
+@media (min-width: 64em) {
+  .contact-us #tabs {
+    background-color: #F9FAFB;
+  }
+  .contact-us #tabs .flex-wrap.bg-100 {
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+  }
+}
+.contact-us .tabs-wrapper:after,
+.contact-us .bg-150.tab-nav {
+  background-color: #1e429f;
+}
+.contact-us .tab-content-wrap {
+  padding-bottom: 6vw;
+}
+
 #tabs .tab-content-wrap .tab-content > .flex-wrap {
   padding: 3vw;
 }
