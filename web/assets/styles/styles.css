@@ -1333,7 +1333,6 @@ h2.pad-t {
 .home .dark .num-point,
 .about-us .dark .num-point {
   padding-top: 8vw;
-  padding-bottom: 0;
 }
 @media (min-width: 64em) {
   .home .dark .num-point,

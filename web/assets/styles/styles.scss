@@ -1453,7 +1453,7 @@ h2.pad-t{
 .about-us{
    .dark .num-point{
       padding-top:8vw;
-      padding-bottom:0;
+    //   padding-bottom:0;
       @media #{$mq-medium}{
         padding-bottom:$md;
         padding-top:$md;
