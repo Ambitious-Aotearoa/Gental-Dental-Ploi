@@ -43,7 +43,7 @@ var swiper = new Swiper('.slider-testimonial', {
 
   breakpoints: {
     1024: {
-      slidesPerView: 2,
+      slidesPerView: 1.5,
       centeredSlides: false,
     },
     1360: {

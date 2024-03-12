@@ -12,32 +12,24 @@ document.addEventListener('DOMContentLoaded', function () {
       })
       .totalProgress(0.5)
   }
-})
-
-window.onload = function () {
-  gsap.registerPlugin(ScrollTrigger)
 
   let sections = gsap.utils.toArray('.panel')
 
-  let anim // Define animation variable outside to manage it in updateAnimation
-
   function updateAnimation(matchMedia) {
-    // Kill the existing animation and ScrollTrigger instances if they exist
-    if (anim) {
-      anim.kill()
-    }
-    ScrollTrigger.getAll().forEach((st) => st.kill())
-
-    anim = gsap.to(sections, {
+    gsap.to(sections, {
       xPercent: matchMedia.matches ? -100 * (sections.length - 1) : -100 * (sections.length - 0.5),
       ease: 'none',
       scrollTrigger: {
         trigger: '.container',
-        start: matchMedia.matches ? 'top top+=100' : 'top top+=0',
+        start: matchMedia.matches ? 'top top+=100' : 'top top+=0', // Example adjustment based on media query
         pin: true,
         scrub: 1,
         snap: false,
+
         end: () => '+=' + document.querySelector('.container').offsetWidth,
+        // markers: {
+        //   startColor: 'green',
+        // },
       },
     })
   }
@@ -51,5 +43,8 @@ window.onload = function () {
   // Add listener for changes
   mql.addEventListener('change', (e) => updateAnimation(e))
 
-  ScrollTrigger.refresh()
-}
+  window.addEventListener('resize', function () {
+    updateAnimation(mql)
+    ScrollTrigger.refresh()
+  })
+})
