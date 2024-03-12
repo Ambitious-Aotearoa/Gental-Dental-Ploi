@@ -36,6 +36,9 @@
             </div>
         </div>
 
+
+
+
         <div class="bg-100 tabs-wrapper" id="contact">
             <div id="tabs">
                 <div class="bg-150 tab-nav">
@@ -60,7 +63,7 @@
                         <div id="tabs-{{ loop.index }}" class="tab-content ">
 
                             <div class="flex-wrap bg-900">
-                                <div class="half dark">
+                                <div class="dark">
                                     {% if block.locationName %}
                                     <h3>{{block.locationName}}</h3>
                                     {% endif %}
@@ -74,7 +77,7 @@
                                         {% endblock %}
                                     {% endembed %} 
                                 </div>
-                                <div class="third dark ">
+                                <div class="dark hours">
                                     <p class="title">Our Hours</p>
                                     <div class="hours">
                                         {% for row in block.locationHours %}
@@ -89,7 +92,7 @@
                                     </div>
                                 </div>
 
-                                <div class="third dark">
+                                <div class="dark">
                                     <div>
                                         <p class="title">Our Location</p>
                                         <p>{% if block.locationAddress %}{{block.locationAddress}}{% endif %}
@@ -106,15 +109,16 @@
 
 
 
-                            <div class="flex-wrap bg-100">
-                                <div class="half">
+                            <div class="bottom-tab">
+                                <div class="map">
                                     <div class="google-maps">
                                         {% set mapLink = block.mapLocation ?? 'https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d11990.914368323172!2d174.7743993!3d-41.293011!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6d38afd7c8b11f65%3A0xc06c815d7fb80b58!2sGentle%20Dental%20Centre!5e0!3m2!1sen!2snz!4v1710123341270!5m2!1sen!2snz' %}
                                         <iframe src="{{mapLink}}" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
                                     </div>
                                 </div>
 
-                                <div class="half">
+                                <div class="form">
+                                <h3>Send us a message</h3>
                                 {% include '_partials/form' %}
                                 </div>
                             </div>
