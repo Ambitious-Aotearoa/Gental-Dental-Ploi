@@ -1,4 +1,4 @@
-dateModified: 1710192337
+dateModified: 1710213933
 email:
   fromEmail: jennifer@ambitious.co.nz
   fromName: gentledental
@@ -226,6 +226,8 @@ meta:
     eff72286-26a1-4eb5-aa88-a052a2ae3765: 'Location City Address' # Location City Address
     f0044759-9baf-4c87-8ded-4a78d85c08dc: 'Button Text' # Button Text
     f4d2deca-1b76-43d7-bf4f-d651482944af: 'Button Wording' # Button Wording
+    f7c9040c-9e6c-4120-8a89-fba64c4c8703: 'Staff Category' # Staff Category
+    f8efb37f-2b19-4527-8c69-90ac671ff584: 'Staff Filter' # Staff Filter
     f72d8b67-4a9d-4dff-aa8b-bc044f57ae30: Information # Information
     f89c1aa7-8c8e-44f6-a609-1c87f95d517a: 'Style Three Title' # Style Three Title
     f65144ba-3668-443a-9f65-e0ae94ea878f: 'Information Points' # Information Points

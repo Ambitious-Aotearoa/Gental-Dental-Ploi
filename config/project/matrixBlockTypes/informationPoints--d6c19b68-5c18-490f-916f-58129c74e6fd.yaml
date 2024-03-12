@@ -41,6 +41,18 @@ fieldLayouts:
             userCondition: null
             warning: null
             width: 100
+          -
+            elementCondition: null
+            fieldUid: f7c9040c-9e6c-4120-8a89-fba64c4c8703 # Staff Category
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 4e56b5d4-ee39-448a-9125-c99c8c813399
+            userCondition: null
+            warning: null
+            width: 100
         name: Content
         uid: c27888bb-495c-490c-b8b2-051c37f31694
         userCondition: null
@@ -123,6 +135,118 @@ fields:
     translationKeyFormat: null
     translationMethod: site
     type: craft\fields\Assets
+  f7c9040c-9e6c-4120-8a89-fba64c4c8703: # Staff Category
+    columnSuffix: ptlfcqem
+    contentColumnType: string
+    fieldGroup: null
+    handle: staffCategory
+    instructions: null
+    name: 'Staff Category'
+    searchable: false
+    settings:
+      options:
+        -
+          __assoc__:
+            -
+              - label
+              - Owner
+            -
+              - value
+              - owner
+            -
+              - default
+              - ''
+        -
+          __assoc__:
+            -
+              - label
+              - Dentist
+            -
+              - value
+              - dentist
+            -
+              - default
+              - ''
+        -
+          __assoc__:
+            -
+              - label
+              - 'Ghuznee Street'
+            -
+              - value
+              - ghuzneeStreet
+            -
+              - default
+              - ''
+        -
+          __assoc__:
+            -
+              - label
+              - 'Lambton Quay'
+            -
+              - value
+              - lambtonQuay
+            -
+              - default
+              - ''
+        -
+          __assoc__:
+            -
+              - label
+              - 'Lower Hutt'
+            -
+              - value
+              - lowerHutt
+            -
+              - default
+              - ''
+        -
+          __assoc__:
+            -
+              - label
+              - 'Upper Hutt'
+            -
+              - value
+              - upperHutt
+            -
+              - default
+              - ''
+        -
+          __assoc__:
+            -
+              - label
+              - Hygienists
+            -
+              - value
+              - hygienists
+            -
+              - default
+              - ''
+        -
+          __assoc__:
+            -
+              - label
+              - Management
+            -
+              - value
+              - management
+            -
+              - default
+              - ''
+        -
+          __assoc__:
+            -
+              - label
+              - Specialists
+            -
+              - value
+              - specialists
+            -
+              - default
+              - ''
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\Checkboxes
 handle: informationPoints
 name: 'Information Points'
 sortOrder: 1

@@ -1,0 +1,112 @@
+columnSuffix: umppmyma
+contentColumnType: string(13)
+fieldGroup: e1a24ec9-d230-4a95-bb50-3aad81ca10d0 # Common
+handle: staffFilter
+instructions: null
+name: 'Staff Filter'
+searchable: false
+settings:
+  columnType: null
+  options:
+    -
+      __assoc__:
+        -
+          - label
+          - Owners
+        -
+          - value
+          - owners
+        -
+          - default
+          - ''
+    -
+      __assoc__:
+        -
+          - label
+          - Dentists
+        -
+          - value
+          - dentists
+        -
+          - default
+          - ''
+    -
+      __assoc__:
+        -
+          - label
+          - 'Ghuznee Street'
+        -
+          - value
+          - ghuzneeStreet
+        -
+          - default
+          - ''
+    -
+      __assoc__:
+        -
+          - label
+          - 'Lambton Quay'
+        -
+          - value
+          - lambtonQuay
+        -
+          - default
+          - ''
+    -
+      __assoc__:
+        -
+          - label
+          - 'Lower Hutt'
+        -
+          - value
+          - lowerHutt
+        -
+          - default
+          - ''
+    -
+      __assoc__:
+        -
+          - label
+          - 'Upper Hutt'
+        -
+          - value
+          - upperHutt
+        -
+          - default
+          - ''
+    -
+      __assoc__:
+        -
+          - label
+          - Hygienists
+        -
+          - value
+          - hygienists
+        -
+          - default
+          - ''
+    -
+      __assoc__:
+        -
+          - label
+          - Management
+        -
+          - value
+          - management
+        -
+          - default
+          - ''
+    -
+      __assoc__:
+        -
+          - label
+          - Specialists
+        -
+          - value
+          - specialists
+        -
+          - default
+          - ''
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\RadioButtons
