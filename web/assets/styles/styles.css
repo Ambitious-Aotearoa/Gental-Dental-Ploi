@@ -261,6 +261,10 @@ h3 {
   background-color: #f3f4f6;
 }
 
+.bg-white {
+  background-color: #fff;
+}
+
 /**
  * image related
  */
@@ -1882,6 +1886,48 @@ h2.pad-t {
   .blog-entry .hero,
   .style-one {
     padding-top: 9vw;
+  }
+}
+
+.what-to-expect .style-one {
+  padding-top: 0;
+}
+@media (min-width: 600px) {
+  .what-to-expect .style-one {
+    padding-top: 22vw;
+  }
+}
+@media (min-width: 64em) {
+  .what-to-expect .style-one {
+    padding-top: 6vw;
+  }
+  .what-to-expect .style-one .half.just-cont-between {
+    padding-top: 15vw;
+  }
+  .what-to-expect .style-one .half.img-align-end {
+    padding-top: 15vw;
+  }
+}
+@media (min-width: 85.375em) {
+  .what-to-expect .style-one {
+    padding-top: 6vw;
+  }
+  .what-to-expect .style-one .half.just-cont-between {
+    padding-top: 10vw;
+  }
+  .what-to-expect .style-one .half.img-align-end {
+    padding-top: 10vw;
+  }
+}
+@media (min-width: 85.375em) {
+  .what-to-expect .style-one {
+    padding-top: 6vw;
+  }
+  .what-to-expect .style-one .half.just-cont-between {
+    padding-top: 6vw;
+  }
+  .what-to-expect .style-one .half.img-align-end {
+    padding-top: 6vw;
   }
 }
 

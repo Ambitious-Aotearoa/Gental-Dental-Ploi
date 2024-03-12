@@ -221,7 +221,7 @@ h3{font-size: calc($base-font-size*1.8); line-height:1.12em}
 .bg-100{background-color: $accent-100;}
 .bg-50{background-color: $accent-50;}
 .bg-light-grey{background-color: $light-grey;}
-
+.bg-white{background-color: #fff;}
 
 /**
  * image related
@@ -2061,6 +2061,48 @@ h2.pad-t{
     padding-top:calc($base + 3vw);
   }
 }
+.what-to-expect{
+    
+    .style-one{
+        padding-top:0;
+        @media (min-width:600px){
+            padding-top:calc($base + 16vw);
+          }
+        @media #{$mq-medium}{
+          padding-top:$base;
+          .half.just-cont-between{
+            padding-top:calc($base + 9vw);
+          }
+          .half.img-align-end{
+            padding-top:calc($base + 9vw);
+          }
+        }
+
+        @media #{$mq-large}{
+            padding-top:$base;
+            .half.just-cont-between{
+              padding-top:calc($base + 4vw);
+            }
+            .half.img-align-end{
+              padding-top:calc($base + 4vw);
+            }
+          }
+
+        @media #{$mq-large}{
+            padding-top:$base;
+            .half.just-cont-between{
+              padding-top:$base;
+            }
+            .half.img-align-end{
+              padding-top:$base;
+
+            }
+          }
+      }
+
+}
+
+
 
 
 header{
