@@ -54,5 +54,11 @@
             $(this).addClass('is-checked')
         })
       })
+
+jQuery(window).on("load", function () {
+    $('.grid').isotope({
+    itemSelector: '.grid-item',
+    });
+});
     </script>
 {% endblock %}
