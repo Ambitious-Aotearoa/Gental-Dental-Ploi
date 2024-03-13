@@ -53,10 +53,46 @@ fieldLayouts:
             userCondition: null
             warning: null
             width: 100
+          -
+            elementCondition: null
+            fieldUid: 5e24ec00-ca99-4bc2-888e-8111827fae44 # Bio
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 50188b43-d6a7-414a-8194-1fed9919bc05
+            userCondition: null
+            warning: null
+            width: 100
         name: Content
         uid: c27888bb-495c-490c-b8b2-051c37f31694
         userCondition: null
 fields:
+  5e24ec00-ca99-4bc2-888e-8111827fae44: # Bio
+    columnSuffix: mmuvrnvg
+    contentColumnType: text
+    fieldGroup: null
+    handle: bio
+    instructions: null
+    name: Bio
+    searchable: false
+    settings:
+      availableTransforms: ''
+      availableVolumes: '*'
+      ckeConfig: e4cf4cf0-9fac-4d90-a42f-2bdb6eb23e8f # Just Paragrpah
+      columnType: text
+      defaultTransform: null
+      enableSourceEditingForNonAdmins: false
+      purifierConfig: null
+      purifyHtml: true
+      showUnpermittedFiles: false
+      showUnpermittedVolumes: false
+      showWordCount: false
+      wordLimit: null
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\ckeditor\Field
   52be9314-c27e-4f0e-8ebe-4c4393ca4210: # Information
     columnSuffix: qdbyzfci
     contentColumnType: text

@@ -1449,70 +1449,151 @@ h2.pad-t{
 
 }
 
-
-.ui-widget.ui-widget-content{
-    background: transparent;
-}
-.mymemb{
-    width: 50%;
-    margin-left: auto;
-    background-color: white;
-}
-
-.team-grid{
-    .btn-filter{
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: flex-start;
-        .button{
-            background-color: transparent;
-            border-width: 0;
-            font-family: $body-font;
-            font-size: $base-font-size;
-            margin: 10px 20px 10px 0;
-           flex-basis:fit-content;
-           white-space: nowrap;
-           padding: $base-font-size*.5 $base-font-size;
-           @include transition;
-           &.is-checked{
-            background-color: $accent-200;
-            border-radius: $base-font-size*2;
-           }
-        }
-        margin-bottom: $base-font-size;
-        @media #{$mq-small}{
-            justify-content: center;
-        }
+.about-us{
+    //pop up ui settings
+    #ui-id-1{
+      display:none;
     }
-
-
-
-    .grid-sizer,
-    .grid-item { width: calc(100% - 20px)} 
-
-    .intro p{
+    .ui-dialog .ui-dialog-titlebar-close{
+        right:0%;
+        z-index: 10;
         margin-top:$base-font-size;
-        font-family: $header-font;
-        color: $accent-900;
-        margin-bottom: 0;
+        margin-right:$base-font-size;
+        padding: $base-font-size;
+        border-radius: $base-font-size;
+        @media #{$mq-medium}{
+            right:50%;
+        }
     }
-    img{
-        margin-top:20px;
+    .ui-widget-header {
+        border-width: 0;
+        background: $white;
     }
-    @media #{$mq-small}{
+    .ui-dialog .ui-dialog-titlebar{
+        width: 100%;
+        margin: 0;
+        padding:0;
+    }
+    .ui-widget.ui-widget-content{
+        background: transparent;
+        padding:0;
+    }
+    .ui-dialog .ui-dialog-content{
+        padding:0;
+    }
+    // pop up profile
+    .member-profile{
+        width: 100%;
+        margin-left: auto;
+        background-color: white;
+        padding:$base-font-size;
+        height:100vh;
+        font-family: $body-font;
+        padding-top:$base;
+        overflow-y: scroll;
+        img{
+            margin-bottom: 20px;
+        }
+        .flex-wrap{
+            margin-top: $md;
+            flex-direction: column-reverse;
+        }
+
+        .intro p{
+            margin-bottom:$base-font-size*.5;
+            font-family: $header-font;
+            color: $accent-900;
+            margin-top: 0;
+        }
+        .tags{
+            display: flex;
+            flex-wrap: wrap;
+            p{
+                margin-right: $base-font-size;
+                border: 1px solid grey;
+                padding: 0 $base-font-size;
+                border-radius: $base-font-size;
+                white-space: nowrap;
+            }
+        }
+        .bio{
+            margin-top: $md;
+        }
+
+        @media #{$mq-medium}{
+            width: 50%;
+            img{
+                margin-bottom: 0;
+            }
+            .flex-wrap{
+                flex-direction: column-reverse;
+            }
+            .half:last-of-type{
+                padding-left:$base-font-size;
+            }
+        }
+        @media #{$mq-medium}{
+            .flex-wrap{
+                flex-direction: row;
+            }
+        }
+    }
+
+
+
+    .team-grid{
+        position: relative;
+        .btn-filter{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: flex-start;
+            .button{
+                background-color: transparent;
+                border-width: 0;
+                font-family: $body-font;
+                font-size: $base-font-size;
+                margin: 10px 20px 10px 0;
+            flex-basis:fit-content;
+            white-space: nowrap;
+            padding: $base-font-size*.5 $base-font-size;
+            @include transition;
+            &.is-checked{
+                background-color: $accent-200;
+                border-radius: $base-font-size*2;
+            }
+            }
+            margin-bottom: $base-font-size;
+            @media #{$mq-small}{
+                justify-content: center;
+            }
+        }
+
         .grid-sizer,
-        .grid-item { width: calc(50% - 20px)} 
-    }
-    @media #{$mq-medium}{
-        .grid-sizer,
-        .grid-item { width: calc(33.333% - 20px)} 
-    }
-    @media #{$mq-large}{
-        .grid-sizer,
-        .grid-item { width: calc(25% - 20px)} 
+        .grid-item { width: calc(100% - 20px)} 
+
+        .intro p{
+            margin-top:$base-font-size;
+            font-family: $header-font;
+            color: $accent-900;
+            margin-bottom: 0;
+        }
+        img{
+            margin-top:20px;
+        }
+        @media #{$mq-small}{
+            .grid-sizer,
+            .grid-item { width: calc(50% - 20px)} 
+        }
+        @media #{$mq-medium}{
+            .grid-sizer,
+            .grid-item { width: calc(33.333% - 20px)} 
+        }
+        @media #{$mq-large}{
+            .grid-sizer,
+            .grid-item { width: calc(25% - 20px)} 
+        }
     }
 }
-
 
 
 .home,
