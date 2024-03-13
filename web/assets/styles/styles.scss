@@ -1449,17 +1449,27 @@ h2.pad-t{
 
 }
 
+
+.ui-widget.ui-widget-content{
+    background: transparent;
+}
+.mymemb{
+    width: 50%;
+    margin-left: auto;
+    background-color: white;
+}
+
 .team-grid{
     .btn-filter{
         display: flex;
         flex-wrap: wrap;
-        justify-content: center;
+        justify-content: flex-start;
         .button{
             background-color: transparent;
             border-width: 0;
             font-family: $body-font;
             font-size: $base-font-size;
-            margin: 10px 20px;
+            margin: 10px 20px 10px 0;
            flex-basis:fit-content;
            white-space: nowrap;
            padding: $base-font-size*.5 $base-font-size;
@@ -1470,6 +1480,9 @@ h2.pad-t{
            }
         }
         margin-bottom: $base-font-size;
+        @media #{$mq-small}{
+            justify-content: center;
+        }
     }
 
 

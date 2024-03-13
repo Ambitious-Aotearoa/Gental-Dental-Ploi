@@ -1330,10 +1330,20 @@ h2.pad-t {
   padding-left: 3vw;
 }
 
+.ui-widget.ui-widget-content {
+  background: transparent;
+}
+
+.mymemb {
+  width: 50%;
+  margin-left: auto;
+  background-color: white;
+}
+
 .team-grid .btn-filter {
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
+  justify-content: flex-start;
   margin-bottom: 1em;
 }
 .team-grid .btn-filter .button {
@@ -1341,7 +1351,7 @@ h2.pad-t {
   border-width: 0;
   font-family: "Sweet Sans Pro", sans-serif;
   font-size: 1em;
-  margin: 10px 20px;
+  margin: 10px 20px 10px 0;
   flex-basis: fit-content;
   white-space: nowrap;
   padding: 0.5em 1em;
@@ -1352,6 +1362,11 @@ h2.pad-t {
 .team-grid .btn-filter .button.is-checked {
   background-color: #C3DDFD;
   border-radius: 2em;
+}
+@media (min-width: 48em) {
+  .team-grid .btn-filter {
+    justify-content: center;
+  }
 }
 .team-grid .grid-sizer,
 .team-grid .grid-item {

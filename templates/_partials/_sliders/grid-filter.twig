@@ -15,6 +15,8 @@
         </div>
     </div>
 
+
+
     <div class="team-grid pad-sides pad-btm bg-white">
         <div class="button-group filters-button-group btn-filter">
             <button class="button is-checked" data-filter="*">Show members</button>
@@ -53,10 +55,18 @@
                     {% if block.information %}
                         <p>{{ block.information }}</p>
                     {% endif %}
-                    {% if block.staffCategory %}
-                    {% endif %}
+
+                <div class="member" id="member{{ loop.index }}" title="Basic dialog">
+                    <div class="mymemb">
+                        <p>This is an animated dialog which is useful for displaying information. The dialog window can be moved, resized and closed with the 'x' icon.</p>                    
+                    </div>
+                </div>
+
+                <button class="opener" data-target="member{{ loop.index }}">Open Dialog</button>
+           
                 </div>
             {% endif %}
         {% endfor %}
         </div>
     </div>
+
