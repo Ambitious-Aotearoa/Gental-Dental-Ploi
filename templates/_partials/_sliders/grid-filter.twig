@@ -37,6 +37,7 @@
             <div class="grid-sizer"></div>
             {% for block in entry.groupMatrix %}
             {% if block.type == 'informationPoints' %}
+            <a class="opener" data-target="member{{ loop.index }}">
                 <div class="grid-item {% for option in block.staffCategory %} {{ option }} {% endfor %}" data-category="">
                     <div class="visual">
                         {% set imageTeam = block.infoImage.one() %}
@@ -97,10 +98,8 @@
                     </div>
                     </div>
                 </div>
-
-                <button class="opener" data-target="member{{ loop.index }}">Open Dialog</button>
-           
             </div>
+            </a>
             {% endif %}
             {% endfor %}
         </div>

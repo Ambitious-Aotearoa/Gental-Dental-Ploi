@@ -1333,6 +1333,11 @@ h2.pad-t {
 .about-us #ui-id-1 {
   display: none;
 }
+.about-us .ui-dialog .ui-dialog-title {
+  width: 100%;
+  margin: 0;
+  height: 0;
+}
 .about-us .ui-dialog .ui-dialog-titlebar-close {
   right: 0%;
   z-index: 10;
@@ -1340,6 +1345,13 @@ h2.pad-t {
   margin-right: 1em;
   padding: 1em;
   border-radius: 1em;
+}
+.about-us .ui-dialog .ui-dialog-titlebar-close:focus-visible {
+  outline-width: 0;
+}
+.about-us .ui-dialog .ui-dialog-titlebar-close:hover, .about-us .ui-dialog .ui-dialog-titlebar-close:active {
+  border-width: 0;
+  background-color: #C3DDFD;
 }
 @media (min-width: 64em) {
   .about-us .ui-dialog .ui-dialog-titlebar-close {
@@ -1371,6 +1383,18 @@ h2.pad-t {
 }
 .about-us .ui-dialog .ui-dialog-content {
   padding: 0;
+}
+.about-us .opener {
+  transition-property: all;
+  transition-duration: 0.2s;
+  transition-timing-function: ease-in;
+  cursor: pointer;
+}
+.about-us .opener:hover {
+  opacity: 0.5;
+}
+.about-us .opener p {
+  color: #374151;
 }
 .about-us .member-profile {
   width: 100%;
