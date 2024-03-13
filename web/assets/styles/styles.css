@@ -1330,6 +1330,48 @@ h2.pad-t {
   padding-left: 3vw;
 }
 
+.team-grid .btn-filter {
+  display: flex;
+  justify-content: space-between;
+}
+.team-grid .btn-filter .button {
+  background-color: transparent;
+  border-width: 0;
+  font-family: "Sweet Sans Pro", sans-serif;
+  font-size: 1em;
+}
+.team-grid .grid-sizer,
+.team-grid .grid-item {
+  width: calc(100% - 20px);
+}
+.team-grid .intro p {
+  margin-top: 1em;
+  font-family: "Recoleta", serif;
+  color: #233876;
+  margin-bottom: 0;
+}
+.team-grid img {
+  margin-top: 20px;
+}
+@media (min-width: 48em) {
+  .team-grid .grid-sizer,
+  .team-grid .grid-item {
+    width: calc(50% - 20px);
+  }
+}
+@media (min-width: 64em) {
+  .team-grid .grid-sizer,
+  .team-grid .grid-item {
+    width: calc(33.333% - 20px);
+  }
+}
+@media (min-width: 85.375em) {
+  .team-grid .grid-sizer,
+  .team-grid .grid-item {
+    width: calc(25% - 20px);
+  }
+}
+
 .home .dark .num-point,
 .about-us .dark .num-point {
   padding-top: 8vw;

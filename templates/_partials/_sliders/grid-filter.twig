@@ -1,0 +1,62 @@
+
+    <div class="bg-white">
+        <div class="text-center pad-all ">
+            {% if entry.generalTitle %}
+            <h2>{{entry.generalTitle}}</h2>
+            {% endif %}
+            <div class="intro">
+            {% if entry.styleSixTextBold %}
+                {{entry.styleSixTextBold}}
+            {% endif %}
+            </div>
+            {% if entry.generalParagraph %}
+                {{entry.generalParagraph}}
+            {% endif %}
+        </div>
+    </div>
+
+    <div class="team-grid pad-sides pad-btm bg-white">
+        <div class="button-group filters-button-group btn-filter">
+            <button class="button is-checked" data-filter="*">Show members</button>
+            {% set selectedCategories = [] %}
+            {% for block in entry.groupMatrix %}
+                {% if block.type == 'informationPoints' %}
+                    {% for option in block.staffCategory %}
+                        {% if option.value not in selectedCategories %}
+                            {% set selectedCategories = selectedCategories|merge([option.value]) %}
+                            <button class="button" data-filter=".{{ option.value }}">{{ option.label }}</button>
+                        {% endif %}
+                    {% endfor %}
+                {% endif %}
+            {% endfor %}
+        </div>
+
+        <div class="grid">
+        <div class="grid-sizer"></div>
+            {% for block in entry.groupMatrix %}
+            {% if block.type == 'informationPoints' %}
+                <div class="grid-item {% for option in block.staffCategory %} {{ option }} {% endfor %}" data-category="">
+                    <div class="visual">
+                        {% set imageTeam = block.infoImage.one() %}
+                        {% if imageTeam %}
+                            <img src="{{ imageTeam.getUrl() }}" alt="{{ imageTeam.alt }}" />
+                        {% else %}
+                            <img src="/uploads/images/placeholder.jpg" alt="placeholder" />
+                        {% endif %}
+                    </div> 
+                    <div class="intro">
+                        {% if block.infoTitle %}
+                            <p>{{ block.infoTitle }}</p>
+                        {% endif %}
+                    </div>
+
+                    {% if block.information %}
+                        <p>{{ block.information }}</p>
+                    {% endif %}
+                    {% if block.staffCategory %}
+                    {% endif %}
+                </div>
+            {% endif %}
+        {% endfor %}
+        </div>
+    </div>

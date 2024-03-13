@@ -1449,6 +1449,49 @@ h2.pad-t{
 
 }
 
+.team-grid{
+
+    .btn-filter{
+        display: flex;
+        justify-content: space-between;
+        .button{
+            background-color: transparent;
+            border-width: 0;
+            font-family: $body-font;
+            font-size: $base-font-size;
+        }
+    }
+
+
+
+    .grid-sizer,
+    .grid-item { width: calc(100% - 20px)} 
+
+    .intro p{
+        margin-top:$base-font-size;
+        font-family: $header-font;
+        color: $accent-900;
+        margin-bottom: 0;
+    }
+    img{
+        margin-top:20px;
+    }
+    @media #{$mq-small}{
+        .grid-sizer,
+        .grid-item { width: calc(50% - 20px)} 
+    }
+    @media #{$mq-medium}{
+        .grid-sizer,
+        .grid-item { width: calc(33.333% - 20px)} 
+    }
+    @media #{$mq-large}{
+        .grid-sizer,
+        .grid-item { width: calc(25% - 20px)} 
+    }
+}
+
+
+
 .home,
 .about-us{
    .dark .num-point{
