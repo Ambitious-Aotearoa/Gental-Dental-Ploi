@@ -1464,6 +1464,12 @@ h2.pad-t{
         @media #{$mq-medium}{
             right:50%;
         }
+        @media #{$mq-large}{
+            right:75%;
+        }
+        @media #{$mq-figma}{
+            right:50%;
+        }
     }
     .ui-widget-header {
         border-width: 0;
@@ -1517,7 +1523,7 @@ h2.pad-t{
             }
         }
         .bio{
-            margin-top: $md;
+            margin-top: $base-font-size;
         }
 
         @media #{$mq-medium}{
@@ -1532,10 +1538,14 @@ h2.pad-t{
                 padding-left:$base-font-size;
             }
         }
-        @media #{$mq-medium}{
+        @media #{$mq-large}{
+            width: 75%;
             .flex-wrap{
                 flex-direction: row;
             }
+        }
+        @media #{$mq-figma}{
+            width: 50%;
         }
     }
 

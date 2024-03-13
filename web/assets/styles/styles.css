@@ -1346,6 +1346,16 @@ h2.pad-t {
     right: 50%;
   }
 }
+@media (min-width: 85.375em) {
+  .about-us .ui-dialog .ui-dialog-titlebar-close {
+    right: 75%;
+  }
+}
+@media (min-width: 94em) {
+  .about-us .ui-dialog .ui-dialog-titlebar-close {
+    right: 50%;
+  }
+}
 .about-us .ui-widget-header {
   border-width: 0;
   background: #fff;
@@ -1397,7 +1407,7 @@ h2.pad-t {
   white-space: nowrap;
 }
 .about-us .member-profile .bio {
-  margin-top: 3vw;
+  margin-top: 1em;
 }
 @media (min-width: 64em) {
   .about-us .member-profile {
@@ -1413,9 +1423,17 @@ h2.pad-t {
     padding-left: 1em;
   }
 }
-@media (min-width: 64em) {
+@media (min-width: 85.375em) {
+  .about-us .member-profile {
+    width: 75%;
+  }
   .about-us .member-profile .flex-wrap {
     flex-direction: row;
+  }
+}
+@media (min-width: 94em) {
+  .about-us .member-profile {
+    width: 50%;
   }
 }
 .about-us .team-grid {
