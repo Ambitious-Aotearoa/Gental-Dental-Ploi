@@ -1332,13 +1332,26 @@ h2.pad-t {
 
 .team-grid .btn-filter {
   display: flex;
-  justify-content: space-between;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 1em;
 }
 .team-grid .btn-filter .button {
   background-color: transparent;
   border-width: 0;
   font-family: "Sweet Sans Pro", sans-serif;
   font-size: 1em;
+  margin: 10px 20px;
+  flex-basis: fit-content;
+  white-space: nowrap;
+  padding: 0.5em 1em;
+  transition-property: all;
+  transition-duration: 0.2s;
+  transition-timing-function: ease-in;
+}
+.team-grid .btn-filter .button.is-checked {
+  background-color: #C3DDFD;
+  border-radius: 2em;
 }
 .team-grid .grid-sizer,
 .team-grid .grid-item {

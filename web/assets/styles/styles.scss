@@ -1450,16 +1450,26 @@ h2.pad-t{
 }
 
 .team-grid{
-
     .btn-filter{
         display: flex;
-        justify-content: space-between;
+        flex-wrap: wrap;
+        justify-content: center;
         .button{
             background-color: transparent;
             border-width: 0;
             font-family: $body-font;
             font-size: $base-font-size;
+            margin: 10px 20px;
+           flex-basis:fit-content;
+           white-space: nowrap;
+           padding: $base-font-size*.5 $base-font-size;
+           @include transition;
+           &.is-checked{
+            background-color: $accent-200;
+            border-radius: $base-font-size*2;
+           }
         }
+        margin-bottom: $base-font-size;
     }
 
 
