@@ -2274,7 +2274,6 @@ header{
         z-index: 100;
     }
 
-
     .popup-content{
         position: relative;
         .close-button {
@@ -2315,13 +2314,10 @@ header{
             padding:$base-font-size;
             height:100vh;
             font-family: $body-font;
-            padding-top:$base;
             overflow-y: scroll;
 
             .flex-wrap{
-                margin-top: $md;
                 flex-direction: column-reverse;
-
                 img{
                     margin-bottom: 20px;
                 }
@@ -2466,9 +2462,6 @@ header{
   }
 }
 
-
-
-
 .contact-form{
     margin-top:$base-font-size*2;
     input#honeypooh{ display: none; }
@@ -2542,6 +2535,10 @@ header{
         left:0;
     }
 
+    .ui-state-default, .ui-widget-content .ui-state-default, .ui-widget-header .ui-state-default, .ui-button, html .ui-button.ui-state-disabled:hover, html .ui-button.ui-state-disabled:active{
+        border-width: 0;
+    }
+
     #tabs{
         width:90%;
         margin: 0 auto;
@@ -2553,10 +2550,7 @@ header{
         border-top-left-radius:10px;
         border-top-right-radius:10px;
         overflow:hidden;
-        *{
-        border-width:0;
-        // margin:0;
-        }
+
         &.ui-widget {
         font-family: $body-font;
         font-size: $base-font-size;
@@ -2564,9 +2558,16 @@ header{
         .tab-content-wrap .tab-content{
             padding:0;
         }
+        .tab-nav{
+            border:0;
+            *{
+                border:0;
+            }
+        }
     
         ul{
         padding:0;
+        border-width: 0;
         background:$accent-300;
         border-radius:0;
         border-top-left-radius: 10px;
@@ -2576,7 +2577,9 @@ header{
     
         //listItem are the tab headers
         .listItem{
-            // padding-left:$md;
+            *{
+                border:0;
+            }
             @include transition;
             background: $accent-300;
             font-family: $header-font;
@@ -2620,6 +2623,9 @@ header{
             }
             h2{
                 margin-bottom: $base-font-size;
+            }
+            p:not(.title, .bttn p){
+                margin-bottom: $base-font-size*.5;
             }
         }
     
@@ -2675,11 +2681,12 @@ header{
 
 
 
-//sepcific home styles
+//sepcific tabs home and services styles
+.services,
 .home{
     #tabs{
         background-color: $accent-150;
-        .tab-content .flex-wrap{
+        .flex-wrap{
             padding:20px;
             .bttn{
                 margin:20px 0;
@@ -2699,6 +2706,7 @@ header{
 
         @media #{$mq-small}{
             .flex-wrap{
+                padding:$md;
                 .contact-wrapper-home{
                     display: flex;
                     flex-direction:row;
@@ -2737,130 +2745,118 @@ header{
                 }
             }
         }
+        @media #{$mq-figma}{
+            .flex-wrap{
+                .contact-wrapper-home{
+                    .hours{
+                        flex-basis:content;
+                        margin-right:$md;
+                    }
+                }
+            }
+        }
     }
 }
 
 
-
-
-
-
-
+//sepcific tabs contact styles
 .contact-us{
-    .tabs-wrapper{
-        #tabs{
-            background-color: $accent-800;
-            .flex-wrap.bg-100{
-                border: 1px solid $light-font-color;
-            }
 
-            .bttn{
-                margin: 20px 0;
-            }
-
-            .tab-content-wrap .tab-content .google-maps{
-                margin-top:0;
-            }
-
-            .bottom-tab{
-                background-color: $accent-100;
-                border:1px solid #d1d5d8;
-                .form{
-                    padding:$base;
-                }
-                @media (min-width:768px){
-                    display: flex;
-                    width: 100%;
-                    .map, .form{
-                        width: 100%;
-                    }
-                }
-                @media (min-width:1024px){
-                    border-bottom-right-radius: 10px;
-                    border-bottom-left-radius: 10px;
-                    overflow: hidden;
-                }
-                @media (min-width:1600px){
-                    .map{
-                        flex-basis: 40%;
-                    }
-                    .form{
-                        flex-basis: 60%;
-                        padding:$md;
-                    }
-                }
-
-            }
-
-
-            @media #{$mq-medium}{
-                background-color: $accent-100;
-                .flex-wrap.bg-100{
-                border-bottom-left-radius: 10px;
-                border-bottom-right-radius: 10px;
-                }
-            }
-
-            @media (min-width:400px){
-                .flex-wrap{
-                    flex-direction:row;
-                    flex-wrap: wrap;
-                    .dark:first-of-type{
-                        width: 100%;
-                        margin-bottom: 20px;
-                        display: flex;
-                        justify-content: space-between;
-                        align-items: center;
-                        .bttn{
-                            margin:0;
-                        }
-                    }
-                    .dark.hours{
-                        padding-right: 40px;
-                    }
-                }
-            }
-            @media (min-width:768px){
-                .flex-wrap{
-                    .dark.hours{
-                        width: 50%;
-                    }
-                }
-            }
-
-            @media (min-width:1024px){
-                .flex-wrap{
-                    .dark:first-of-type{
-                        flex-direction: column;
-                        justify-content: flex-start;
-                        align-items: flex-start;
-                        .bttn{
-                            margin-top:30px;
-                        }
-                    }
-                    .dark{
-                       flex-basis:33.333%
-                    }
-                }
-            }
-            @media (min-width:1600px){
-                .flex-wrap{
-                    flex-wrap: nowrap;
-                    .dark:first-of-type{
-                    flex-basis: 40%; 
-                    padding-left: 0;   
-                    }
-                    .dark{
-                       flex-basis:content;
-                       padding:0 $md;
-                    }
-                }
-            }
-
+    //top section
+    .flex-wrap.bg-900{
+        padding: 20px;
+        .bttn{
+            margin-top:20px;
         }
-    }   
+        .title{
+            margin-top:40px;
+        }
+    }
 
+    .bottom-tab.flex-wrap{
+        flex-direction: column-reverse;
+        .form{
+            padding: 20px;
+        }
+    } 
 
+    @media #{$mq-small}{
+        .flex-wrap.bg-900{
+            flex-direction: row;
+            flex-wrap: wrap;
+            .dark:first-of-type{
+                flex-basis:100%;
+            }
+            .dark:not(:first-of-type){
+                flex-basis:50%;
+            }
+        }
+        .bottom-tab.flex-wrap .form-layout.flex-wrap{
+            flex-direction: row;
+        }
+    }
+
+    @media #{$mq-medium}{
+        .flex-wrap.bg-900{
+            padding: $md;
+            .title{
+                margin-top:0px;
+            }
+            .dark:first-of-type{
+                flex-basis:33.333%;
+            }
+            .dark:not(:first-of-type){
+                flex-basis:33.333%;
+            }
+        }
+
+        .bottom-tab.flex-wrap{
+            flex-direction: row;
+            margin-bottom: $base;
+            border: 1px solid $light-grey;
+            border-top-width: 0;
+            border-bottom-right-radius: 20px;
+            border-bottom-left-radius: 20px;
+            overflow: hidden;
+            .form{
+                padding: $md;
+
+            }
+            .form-layout.flex-wrap{
+                flex-direction: column;
+            }
+        } 
+    }
+
+    @media #{$mq-large}{
+        .flex-wrap.bg-900{
+            padding: $md;
+            flex-wrap: nowrap;
+            .title{
+                margin-top:0px;
+            }
+            .dark:first-of-type{
+                flex-basis:45%;
+            }
+            .dark:not(:first-of-type){
+                flex-basis:content;
+                padding-left:$md;
+            }
+        }
+
+        .bottom-tab.flex-wrap {
+            .form-layout.flex-wrap{
+                flex-direction: row;
+
+            }
+            .maps{
+                flex-basis:40%;
+            }
+            .form{
+                flex-basis:60%;
+            }
+        }
+    }
 
 
 
