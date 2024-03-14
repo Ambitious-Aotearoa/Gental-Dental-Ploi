@@ -12,13 +12,10 @@ $(function () {
   })
 
   // Close Popup When Click Outside
-  $('.popup')
-    .on('click', function () {
-      var popup_name = $(this).find('[popup-close]').attr('popup-close')
-      $('[popup-name="' + popup_name + '"]').fadeOut(300)
-    })
-    .children()
-    .click(function () {
-      return false
-    })
+  $(document).on('click', '.popup', function (e) {
+    if ($(e.target).closest('.popup-content').length === 0) {
+      // Check if the click is outside '.popup-content'
+      $(this).fadeOut(300)
+    }
+  })
 })

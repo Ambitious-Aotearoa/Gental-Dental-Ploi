@@ -88,8 +88,8 @@ fields:
       purifyHtml: true
       showUnpermittedFiles: false
       showUnpermittedVolumes: false
-      showWordCount: true
-      wordLimit: 100
+      showWordCount: false
+      wordLimit: null
     translationKeyFormat: null
     translationMethod: none
     type: craft\ckeditor\Field

@@ -1330,73 +1330,18 @@ h2.pad-t {
   padding-left: 3vw;
 }
 
-.about-us #ui-id-1 {
-  display: none;
+.about-us {
+  /* Popup Open button */
 }
-.about-us .ui-dialog .ui-dialog-title {
-  width: 100%;
-  margin: 0;
-  height: 0;
+.about-us .open-button {
+  color: #FFF;
+  background: #0066CC;
+  padding: 10px;
+  text-decoration: none;
+  border: 1px solid #0157ad;
+  border-radius: 3px;
 }
-.about-us .ui-dialog .ui-dialog-titlebar-close {
-  right: 0%;
-  z-index: 10;
-  margin-top: 1em;
-  margin-right: 1em;
-  padding: 1em;
-  border-radius: 1em;
-}
-.about-us .ui-dialog .ui-dialog-titlebar-close:focus-visible {
-  outline-width: 0;
-}
-.about-us .ui-dialog .ui-dialog-titlebar-close:hover, .about-us .ui-dialog .ui-dialog-titlebar-close:active {
-  border-width: 0;
-  background-color: #C3DDFD;
-}
-@media (min-width: 64em) {
-  .about-us .ui-dialog .ui-dialog-titlebar-close {
-    right: 50%;
-  }
-}
-@media (min-width: 85.375em) {
-  .about-us .ui-dialog .ui-dialog-titlebar-close {
-    right: 75%;
-  }
-}
-@media (min-width: 94em) {
-  .about-us .ui-dialog .ui-dialog-titlebar-close {
-    right: 50%;
-  }
-}
-.about-us .ui-widget-header {
-  border-width: 0;
-  background: #fff;
-}
-.about-us .ui-dialog .ui-dialog-titlebar {
-  width: 100%;
-  margin: 0;
-  padding: 0;
-}
-.about-us .ui-widget.ui-widget-content {
-  background: transparent;
-  padding: 0;
-}
-.about-us .ui-dialog .ui-dialog-content {
-  padding: 0;
-}
-.about-us .opener {
-  transition-property: all;
-  transition-duration: 0.2s;
-  transition-timing-function: ease-in;
-  cursor: pointer;
-}
-.about-us .opener:hover {
-  opacity: 0.5;
-}
-.about-us .opener p {
-  color: #374151;
-}
-.about-us .member-profile {
+.about-us .popup-content {
   width: 100%;
   margin-left: auto;
   background-color: white;
@@ -1406,69 +1351,59 @@ h2.pad-t {
   padding-top: 6vw;
   overflow-y: scroll;
 }
-.about-us .member-profile img {
+.about-us .popup-content img {
   margin-bottom: 20px;
 }
-.about-us .member-profile .flex-wrap {
+.about-us .popup-content .flex-wrap {
   margin-top: 3vw;
   flex-direction: column-reverse;
 }
-.about-us .member-profile .intro p {
+.about-us .popup-content .intro p {
   margin-bottom: 0.5em;
   font-family: "Recoleta", serif;
   color: #233876;
   margin-top: 0;
 }
-.about-us .member-profile .tags {
+.about-us .popup-content .tags {
   display: flex;
   flex-wrap: wrap;
 }
-.about-us .member-profile .tags p {
+.about-us .popup-content .tags p {
   margin-right: 1em;
   border: 1px solid grey;
   padding: 0 1em;
   border-radius: 1em;
   white-space: nowrap;
 }
-.about-us .member-profile .bio {
+.about-us .popup-content .bio {
   margin-top: 1em;
 }
 @media (min-width: 64em) {
-  .about-us .member-profile {
+  .about-us .popup-content {
     width: 100%;
   }
-  .about-us .member-profile img {
+  .about-us .popup-content img {
     margin-bottom: 0;
   }
-  .about-us .member-profile .flex-wrap {
+  .about-us .popup-content .flex-wrap {
     flex-direction: row;
   }
-  .about-us .member-profile .half:last-of-type {
+  .about-us .popup-content .half:last-of-type {
     padding-left: 1em;
   }
 }
 @media (min-width: 85.375em) {
-  .about-us .member-profile {
+  .about-us .popup-content {
     width: 75%;
   }
-  .about-us .member-profile .flex-wrap {
+  .about-us .popup-content .flex-wrap {
     flex-direction: row;
   }
 }
 @media (min-width: 94em) {
-  .about-us .member-profile {
+  .about-us .popup-content {
     width: 50%;
   }
-}
-
-/* Popup Open button */
-.open-button {
-  color: #FFF;
-  background: #0066CC;
-  padding: 10px;
-  text-decoration: none;
-  border: 1px solid #0157ad;
-  border-radius: 3px;
 }
 
 .open-button:hover {
@@ -1487,30 +1422,17 @@ h2.pad-t {
 }
 
 /* Popup inner div */
-.popup-content {
-  width: 50vw;
-  margin-left: auto;
-  box-sizing: border-box;
-  padding: 40px;
-  margin-top: 100px;
-  box-shadow: 0px 2px 6px rgb(0, 0, 0);
-  border-radius: 3px;
-  background: #fff;
-  position: relative;
-}
-
 /* Popup close button */
 .close-button {
   width: 25px;
   height: 25px;
   position: absolute;
-  top: -10px;
-  right: -10px;
+  top: 20px;
+  left: 22%;
   border-radius: 20px;
-  background: rgba(0, 0, 0, 0.8);
-  font-size: 20px;
+  background: #233876;
   text-align: center;
-  color: #fff;
+  color: #D1D5DB;
   text-decoration: none;
 }
 

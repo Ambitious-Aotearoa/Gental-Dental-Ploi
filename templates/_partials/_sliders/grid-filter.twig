@@ -15,28 +15,14 @@
         </div>
     </div>
 
-    <a class="open-button" popup-open="popup-1" href="javascript:void(0)"> Popup 
-        Preview</a>
-         
-        <div class="popup" popup-name="popup-1">
-            <div class="popup-content">
-            <h2>Title of Popup </h2>
-        <p>Popup 1 content will be here. Lorem ipsum dolor sit amet, 
-        consectetur adipiscing elit. Aliquam consequat diam ut tortor 
-        dignissim, vel accumsan libero venenatis. Nunc pretium volutpat 
-        convallis. Integer at metus eget neque hendrerit vestibulum. 
-        Aenean vel mattis purus. Fusce condimentum auctor tellus eget 
-        ullamcorper. Vestibulum sagittis pharetra tellus mollis vestibulum. 
-        Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
-        <a class="close-button" popup-close="popup-1" href="javascript:void(0)">x</a>
-            </div>
-        </div> 
+
 
 
 
 
 
     <div class="team-grid pad-sides pad-btm bg-white">
+
         <div class="button-group filters-button-group btn-filter">
             <button class="button is-checked" data-filter="*">Show members</button>
             {% set selectedCategories = [] %}
@@ -54,9 +40,8 @@
 
         <div class="grid">
             <div class="grid-sizer"></div>
-            {% for block in entry.groupMatrix %}
-            {% if block.type == 'informationPoints' %}
-            <a class="opener" data-target="member{{ loop.index }}">
+                {% for block in entry.groupMatrix %}
+                {% if block.type == 'informationPoints' %}
                 <div class="grid-item {% for option in block.staffCategory %} {{ option }} {% endfor %}" data-category="">
                     <div class="visual">
                         {% set imageTeam = block.infoImage.one() %}
@@ -75,52 +60,52 @@
                     {% if block.information %}
                         <p>{{ block.information }}</p>
                     {% endif %}
+                    {# add pop up #}
+                    <a class="open-button" popup-open="popup-{{ loop.index }}" href="javascript:void(0)">See profile</a>
+                    <div class="popup" popup-name="popup-{{ loop.index }}">
+                        <div class="popup-content">
+                            <h2>Title of Popup </h2>
+                            <div class="flex-wrap">
+                                <div class="half">
+                                    <div class="visual">
+                                        {% set imageTeam = block.infoImage.one() %}
+                                        {% if imageTeam %}
+                                            <img src="{{ imageTeam.getUrl() }}" alt="{{ imageTeam.alt }}" />
+                                        {% else %}
+                                            <img src="/uploads/images/placeholder.jpg" alt="placeholder" />
+                                        {% endif %}
+                                    </div> 
+                                </div>
+                                <div class="half">
+                                    <div class="intro">
+                                        {% if block.infoTitle %}
+                                            <p>{{ block.infoTitle }}</p>
+                                        {% endif %}
+                                    </div>
 
-                <div class="member" id="member{{ loop.index }}">
-                    <div class="member-profile">
-                    <h2>Team Profile</h2>
-                    <div class="flex-wrap">
-                        <div class="half">
-                            <div class="visual">
-                                {% set imageTeam = block.infoImage.one() %}
-                                {% if imageTeam %}
-                                    <img src="{{ imageTeam.getUrl() }}" alt="{{ imageTeam.alt }}" />
-                                {% else %}
-                                    <img src="/uploads/images/placeholder.jpg" alt="placeholder" />
-                                {% endif %}
-                            </div> 
+                                    {% if block.information %}
+                                        <p>{{ block.information }}</p>
+                                    {% endif %}
+
+                                    <div class="tags">
+                                        {% for option in block.staffCategory %} <p>{{ option.label }}</p>{% endfor %}
+                                    </div>
+
+                                    <div class="bio">
+                                    {% if block.bio %}
+                                        {{ block.bio }}
+                                    {% else %}
+                                        <p>Profile coming soon</p>
+                                    {% endif %}
+                                    </div>  
+                                </div>               
+                            </div>
+                            <a class="close-button" popup-close="popup-{{ loop.index }}" href="javascript:void(0)">x</a>    
                         </div>
-
-                        <div class="half">
-                            <div class="intro">
-                                {% if block.infoTitle %}
-                                    <p>{{ block.infoTitle }}</p>
-                                {% endif %}
-                            </div>
-
-                            {% if block.information %}
-                                <p>{{ block.information }}</p>
-                            {% endif %}
-
-                            <div class="tags">
-                                {% for option in block.staffCategory %} <p>{{ option.label }}</p>{% endfor %}
-                            </div>
-
-                            <div class="bio">
-                            {% if block.bio %}
-                                {{ block.bio }}
-                            {% else %}
-                                <p>Profile coming soon</p>
-                            {% endif %}
-                            </div>  
-                        </div>               
-                    </div>
-                    </div>
+                    </div> 
                 </div>
+                {% endif %}
+                {% endfor %}
             </div>
-            </a>
-            {% endif %}
-            {% endfor %}
         </div>
     </div>
-

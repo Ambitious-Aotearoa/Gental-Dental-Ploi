@@ -1450,70 +1450,17 @@ h2.pad-t{
 }
 
 .about-us{
-    //pop up ui settings
-    #ui-id-1{
-      display:none;
-    }
-    .ui-dialog .ui-dialog-title{
-        width: 100%;
-        margin: 0;
-        height:0;
-    }
-    .ui-dialog .ui-dialog-titlebar-close{
-        right:0%;
-        z-index: 10;
-        margin-top:$base-font-size;
-        margin-right:$base-font-size;
-        padding: $base-font-size;
-        border-radius: $base-font-size;
-        &:focus-visible{
-            outline-width: 0;
-        }
-        &:hover,
-        &:active{
-            border-width: 0;
-            background-color: $accent-200;
-        }
-        @media #{$mq-medium}{
-            right:50%;
-        }
-        @media #{$mq-large}{
-            right:75%;
-        }
-        @media #{$mq-figma}{
-            right:50%;
-        }
-    }
-    .ui-widget-header {
-        border-width: 0;
-        background: $white;
-    }
-    .ui-dialog .ui-dialog-titlebar{
-        width: 100%;
-        margin: 0;
-        padding:0;
-    }
-    .ui-widget.ui-widget-content{
-        background: transparent;
-        padding:0;
-    }
-    .ui-dialog .ui-dialog-content{
-        padding:0;
-    }
-
-    .opener {
-        @include transition;
-        cursor: pointer;
-        &:hover{
-            opacity: .5;
-        }
-        p{
-            color:$base-font-color;
-        }
-    }
-
+/* Popup Open button */ 
+.open-button{
+    color:#FFF;
+    background:#0066CC;
+    padding:10px;
+    text-decoration:none;
+    border:1px solid #0157ad;
+    border-radius:3px;
+}
     // pop up profile
-    .member-profile{
+    .popup-content{
         width: 100%;
         margin-left: auto;
         background-color: white;
@@ -1577,15 +1524,7 @@ h2.pad-t{
     }
 }
 
-/* Popup Open button */ 
-.open-button{
-    color:#FFF;
-    background:#0066CC;
-    padding:10px;
-    text-decoration:none;
-    border:1px solid #0157ad;
-    border-radius:3px;
-}
+
  
 .open-button:hover{
     background:#01478e;
@@ -1603,30 +1542,29 @@ h2.pad-t{
 }
  
 /* Popup inner div */
-.popup-content {
-    width: 50vw;
-    margin-left: auto;
-    box-sizing: border-box;
-    padding: 40px;
-    margin-top: 100px;
-    box-shadow: 0px 2px 6px rgba(0,0,0,1);
-    border-radius: 3px;
-    background: #fff;
-    position: relative;
-}
+// .popup-content {
+//     width: 50vw;
+//     margin-left: auto;
+//     box-sizing: border-box;
+//     padding: 40px;
+//     margin-top: 100px;
+//     box-shadow: 0px 2px 6px rgba(0,0,0,1);
+//     border-radius: 3px;
+//     background: #fff;
+//     position: relative;
+// }
  
 /* Popup close button */
 .close-button {
     width: 25px;
     height: 25px;
     position: absolute;
-    top: -10px;
-    right: -10px;
+    top: 20px;
+    left: 22%;
     border-radius: 20px;
-    background: rgba(0,0,0,0.8);
-    font-size: 20px;
+    background: $accent-900;
     text-align: center;
-    color: #fff;
+    color:$light-font-color;
     text-decoration:none;
 }
  
