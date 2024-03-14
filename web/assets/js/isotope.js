@@ -25,8 +25,8 @@ $('.button-group').each(function (i, buttonGroup) {
   })
 })
 
-jQuery(window).on('load', function () {
-  $('.grid').isotope({
-    itemSelector: '.grid-item',
-  })
-})
+// jQuery(window).on('load', function () {
+//   $('.grid').isotope({
+//     itemSelector: '.grid-item',
+//   })
+// })
