@@ -1435,13 +1435,13 @@ h2.pad-t {
 }
 @media (min-width: 64em) {
   .about-us .member-profile {
-    width: 50%;
+    width: 100%;
   }
   .about-us .member-profile img {
     margin-bottom: 0;
   }
   .about-us .member-profile .flex-wrap {
-    flex-direction: column-reverse;
+    flex-direction: row;
   }
   .about-us .member-profile .half:last-of-type {
     padding-left: 1em;
@@ -2602,7 +2602,7 @@ nav .topLevel .viewWrapper, nav .topLevel:hover .secondLevel .viewWrapper {
 }
 @media (min-width: 64em) {
   .home #tabs > .flex-wrap {
-    flex-direction: column;
+    flex-direction: row;
   }
   .home #tabs > .flex-wrap .flex-wrap .hours {
     flex-basis: content;

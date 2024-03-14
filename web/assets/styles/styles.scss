@@ -1553,17 +1553,18 @@ h2.pad-t{
         }
 
         @media #{$mq-medium}{
-            width: 50%;
+            width: 100%;
             img{
                 margin-bottom: 0;
             }
             .flex-wrap{
-                flex-direction: column-reverse;
+                flex-direction: row;
             }
             .half:last-of-type{
                 padding-left:$base-font-size;
             }
         }
+
         @media #{$mq-large}{
             width: 75%;
             .flex-wrap{
@@ -2797,8 +2798,6 @@ nav{
                 height: 100% !important;
             }
     
-
-    
             @media (min-width:1300px){
                 .google-maps{
                     margin-top:0;
@@ -2839,7 +2838,7 @@ nav{
 
         @media #{$mq-medium}{
             > .flex-wrap{
-                flex-direction:column;
+                flex-direction:row;
                 .flex-wrap{
                     .hours{
                         flex-basis:content;
