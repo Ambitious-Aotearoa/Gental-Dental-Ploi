@@ -6,16 +6,9 @@ $(function () {
   })
 
   // Close Popup
-  $('[popup-close]').on('click', function () {
+  $('[popup-close]').on('click', function (e) {
+    e.stopPropagation() // Prevent click event from propagating to parent elements
     var popup_name = $(this).attr('popup-close')
     $('[popup-name="' + popup_name + '"]').fadeOut(300)
-  })
-
-  // Close Popup When Click Outside
-  $(document).on('click', '.popup', function (e) {
-    if ($(e.target).closest('.popup-content').length === 0) {
-      // Check if the click is outside '.popup-content'
-      $(this).fadeOut(300)
-    }
   })
 })

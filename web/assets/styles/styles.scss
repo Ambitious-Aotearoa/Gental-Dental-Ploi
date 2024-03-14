@@ -1450,133 +1450,130 @@ h2.pad-t{
 }
 
 .about-us{
-/* Popup Open button */ 
-.open-button{
-    color:#FFF;
-    background:#0066CC;
-    padding:10px;
-    text-decoration:none;
-    border:1px solid #0157ad;
-    border-radius:3px;
-}
-    // pop up profile
-    .popup-content{
-        width: 100%;
-        margin-left: auto;
-        background-color: white;
-        padding:$base-font-size;
-        height:100vh;
-        font-family: $body-font;
-        padding-top:$base;
-        overflow-y: scroll;
-        img{
-            margin-bottom: 20px;
-        }
-        .flex-wrap{
-            margin-top: $md;
-            flex-direction: column-reverse;
-        }
-
-        .intro p{
-            margin-bottom:$base-font-size*.5;
-            font-family: $header-font;
-            color: $accent-900;
-            margin-top: 0;
-        }
-
-        .tags{
-            display: flex;
-            flex-wrap: wrap;
-            p{
-                margin-right: $base-font-size;
-                border: 1px solid grey;
-                padding: 0 $base-font-size;
-                border-radius: $base-font-size;
-                white-space: nowrap;
-            }
-        }
-        .bio{
-            margin-top: $base-font-size;
-        }
-
-        @media #{$mq-medium}{
-            width: 100%;
-            img{
-                margin-bottom: 0;
-            }
-            .flex-wrap{
-                flex-direction: row;
-            }
-            .half:last-of-type{
-                padding-left:$base-font-size;
-            }
-        }
-
-        @media #{$mq-large}{
-            width: 75%;
-            .flex-wrap{
-                flex-direction: row;
-            }
-        }
-        @media #{$mq-figma}{
-            width: 50%;
+    .open-button{
+        p{
+            font-family: $body-font; 
+            color: $base-font-color;
         }
     }
+    
+    .popup {
+        position:fixed;
+        top:0px;
+        left:0px;
+        background:rgba(0,0,0,0.75);
+        width:100%;
+        height:100%;
+        display:none;
+        z-index: 100;
+    }
+
+
+    .popup-content{
+        position: relative;
+        .close-button {
+            background: $accent-900;
+            width: $base-font-size*2;
+            height: $base-font-size*2;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 50px;
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            z-index: 10;
+            line-height: 0;
+            border-width: 0;
+            &:hover {
+                background-color: $accent-200;
+            }
+            @media #{$mq-large}{
+                right:unset;
+                left: calc(25% - 40px);
+                background-color: $white;
+                color: $accent-900;
+            }
+            @media #{$mq-figma}{
+                left: calc(50% - 40px);
+            }
+
+        }
+
+        .team-profile{
+            position: relative;
+            width: 100%;
+            margin-left: auto;
+            background-color: white;
+            padding:$base-font-size;
+            height:100vh;
+            font-family: $body-font;
+            padding-top:$base;
+            overflow-y: scroll;
+
+            .flex-wrap{
+                margin-top: $md;
+                flex-direction: column-reverse;
+
+                img{
+                    margin-bottom: 20px;
+                }
+
+                .intro p{
+                    margin-bottom:$base-font-size*.5;
+                    font-family: $header-font;
+                    color: $accent-900;
+                    margin-top: 0;
+                }
+
+                .tags{
+                    display: flex;
+                    flex-wrap: wrap;
+                    p{
+                        margin-right: $base-font-size;
+                        border: 1px solid grey;
+                        padding: 0 $base-font-size;
+                        border-radius: $base-font-size;
+                        white-space: nowrap;
+                    }
+                }
+                .bio{
+                    margin-top: $base-font-size;
+                }
+
+            }
+    
+            @media #{$mq-medium}{
+               .flex-wrap{
+                flex-direction: row;
+                .half:last-of-type{
+                    margin-top:20px;
+                    padding-left:$base-font-size
+                }
+               }
+            }
+            @media #{$mq-large}{
+                width: 75%;
+            }
+            @media #{$mq-figma}{
+                width: 50%;
+            }
+
+        }
+    }
+
 }
 
 
  
-.open-button:hover{
-    background:#01478e;
-}
+
+
  
-.popup {
-    position:fixed;
-    top:0px;
-    left:0px;
-    background:rgba(0,0,0,0.75);
-    width:100%;
-    height:100%;
-    display:none;
-    z-index: 100;
-}
+
  
-/* Popup inner div */
-// .popup-content {
-//     width: 50vw;
-//     margin-left: auto;
-//     box-sizing: border-box;
-//     padding: 40px;
-//     margin-top: 100px;
-//     box-shadow: 0px 2px 6px rgba(0,0,0,1);
-//     border-radius: 3px;
-//     background: #fff;
-//     position: relative;
-// }
- 
-/* Popup close button */
-.close-button {
-    width: 25px;
-    height: 25px;
-    position: absolute;
-    top: 20px;
-    left: 22%;
-    border-radius: 20px;
-    background: $accent-900;
-    text-align: center;
-    color:$light-font-color;
-    text-decoration:none;
-}
- 
-.close-button:hover {
-    background: rgba(0,0,0,1);
-}
- 
-@media screen and (max-width: 720px) {
-.popup-content {
-    width:90%;
-    } 
-}
+
 
 
 

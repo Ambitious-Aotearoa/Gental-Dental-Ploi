@@ -1330,87 +1330,11 @@ h2.pad-t {
   padding-left: 3vw;
 }
 
-.about-us {
-  /* Popup Open button */
-}
-.about-us .open-button {
-  color: #FFF;
-  background: #0066CC;
-  padding: 10px;
-  text-decoration: none;
-  border: 1px solid #0157ad;
-  border-radius: 3px;
-}
-.about-us .popup-content {
-  width: 100%;
-  margin-left: auto;
-  background-color: white;
-  padding: 1em;
-  height: 100vh;
+.about-us .open-button p {
   font-family: "Sweet Sans Pro", sans-serif;
-  padding-top: 6vw;
-  overflow-y: scroll;
+  color: #374151;
 }
-.about-us .popup-content img {
-  margin-bottom: 20px;
-}
-.about-us .popup-content .flex-wrap {
-  margin-top: 3vw;
-  flex-direction: column-reverse;
-}
-.about-us .popup-content .intro p {
-  margin-bottom: 0.5em;
-  font-family: "Recoleta", serif;
-  color: #233876;
-  margin-top: 0;
-}
-.about-us .popup-content .tags {
-  display: flex;
-  flex-wrap: wrap;
-}
-.about-us .popup-content .tags p {
-  margin-right: 1em;
-  border: 1px solid grey;
-  padding: 0 1em;
-  border-radius: 1em;
-  white-space: nowrap;
-}
-.about-us .popup-content .bio {
-  margin-top: 1em;
-}
-@media (min-width: 64em) {
-  .about-us .popup-content {
-    width: 100%;
-  }
-  .about-us .popup-content img {
-    margin-bottom: 0;
-  }
-  .about-us .popup-content .flex-wrap {
-    flex-direction: row;
-  }
-  .about-us .popup-content .half:last-of-type {
-    padding-left: 1em;
-  }
-}
-@media (min-width: 85.375em) {
-  .about-us .popup-content {
-    width: 75%;
-  }
-  .about-us .popup-content .flex-wrap {
-    flex-direction: row;
-  }
-}
-@media (min-width: 94em) {
-  .about-us .popup-content {
-    width: 50%;
-  }
-}
-
-.open-button:hover {
-  background: #01478e;
-}
-
-.popup {
+.about-us .popup {
   position: fixed;
   top: 0px;
   left: 0px;
@@ -1420,31 +1344,100 @@ h2.pad-t {
   display: none;
   z-index: 100;
 }
-
-/* Popup inner div */
-/* Popup close button */
-.close-button {
-  width: 25px;
-  height: 25px;
+.about-us .popup-content {
+  position: relative;
+}
+.about-us .popup-content .close-button {
+  background: #233876;
+  width: 2em;
+  height: 2em;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 50px;
   position: absolute;
   top: 20px;
-  left: 22%;
-  border-radius: 20px;
-  background: #233876;
-  text-align: center;
-  color: #D1D5DB;
-  text-decoration: none;
+  right: 20px;
+  z-index: 10;
+  line-height: 0;
+  border-width: 0;
 }
-
-.close-button:hover {
-  background: rgb(0, 0, 0);
+.about-us .popup-content .close-button:hover {
+  background-color: #C3DDFD;
 }
-
-@media screen and (max-width: 720px) {
-  .popup-content {
-    width: 90%;
+@media (min-width: 85.375em) {
+  .about-us .popup-content .close-button {
+    right: unset;
+    left: calc(25% - 40px);
+    background-color: #fff;
+    color: #233876;
   }
 }
+@media (min-width: 94em) {
+  .about-us .popup-content .close-button {
+    left: calc(50% - 40px);
+  }
+}
+.about-us .popup-content .team-profile {
+  position: relative;
+  width: 100%;
+  margin-left: auto;
+  background-color: white;
+  padding: 1em;
+  height: 100vh;
+  font-family: "Sweet Sans Pro", sans-serif;
+  padding-top: 6vw;
+  overflow-y: scroll;
+}
+.about-us .popup-content .team-profile .flex-wrap {
+  margin-top: 3vw;
+  flex-direction: column-reverse;
+}
+.about-us .popup-content .team-profile .flex-wrap img {
+  margin-bottom: 20px;
+}
+.about-us .popup-content .team-profile .flex-wrap .intro p {
+  margin-bottom: 0.5em;
+  font-family: "Recoleta", serif;
+  color: #233876;
+  margin-top: 0;
+}
+.about-us .popup-content .team-profile .flex-wrap .tags {
+  display: flex;
+  flex-wrap: wrap;
+}
+.about-us .popup-content .team-profile .flex-wrap .tags p {
+  margin-right: 1em;
+  border: 1px solid grey;
+  padding: 0 1em;
+  border-radius: 1em;
+  white-space: nowrap;
+}
+.about-us .popup-content .team-profile .flex-wrap .bio {
+  margin-top: 1em;
+}
+@media (min-width: 64em) {
+  .about-us .popup-content .team-profile .flex-wrap {
+    flex-direction: row;
+  }
+  .about-us .popup-content .team-profile .flex-wrap .half:last-of-type {
+    margin-top: 20px;
+    padding-left: 1em;
+  }
+}
+@media (min-width: 85.375em) {
+  .about-us .popup-content .team-profile {
+    width: 75%;
+  }
+}
+@media (min-width: 94em) {
+  .about-us .popup-content .team-profile {
+    width: 50%;
+  }
+}
+
 .about-us .team-grid {
   position: relative;
 }
