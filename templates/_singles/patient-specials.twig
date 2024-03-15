@@ -12,14 +12,27 @@
         {% for block in entry.styleThreeMatrix %}
         {% if block.type == 'informationPoints' %}
         <div class="flex-wrap">
+
+
         {% set bgImgTwo = block.bgImage.one() %}
-        
-        <div class="half pad-sides pad-top  bg-300 img-align-end bg-cover" style="background-image: url('{{ bgImgTwo.getUrl() }}');">
-            {% set imageTwo = block.mainImage.one() %}
-            {% if imageTwo %}
-            <img src="{{ imageTwo.getUrl() }}" alt="{{ imageTwo.alt}}">
-            {% endif %}
-        </div>
+        {% if  bgImgTwo %}
+            <div class="half pad-sides pad-top  bg-300 img-align-end bg-cover" style="background-image: url('{{ bgImgTwo.getUrl() }}');">
+                {% set imageTwo = block.mainImage.one() %}
+                {% if imageTwo %}
+                <img src="{{ imageTwo.getUrl() }}" alt="{{ imageTwo.alt}}">
+                {% endif %}
+            </div>
+
+        {% else %}  
+            <div class="half pad-sides pad-top  bg-300 img-align-end bg-cover">
+                {% set imageTwo = block.mainImage.one() %}
+                {% if imageTwo %}
+                <img src="{{ imageTwo.getUrl() }}" alt="{{ imageTwo.alt}}">
+                {% endif %}
+            </div>
+        {% endif %} 
+
+
 
         <div class="half pad-all bg-100 just-cont-center ">
             {% if block.mainTitle %}
