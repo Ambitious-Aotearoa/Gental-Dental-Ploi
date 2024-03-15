@@ -32,7 +32,7 @@
     </div>
 
   {# slider one #}
-  <div class="flex-wrap bg-100">
+  {# <div class="flex-wrap bg-100">
     <div class="half pad-sides pad-top just-cont-between">
       {% if entry.sliderOneTitle %}
         <h2>{{ entry.sliderOneTitle }}</h2>
@@ -43,11 +43,55 @@
         {% endif %}
       </div>
     </div>
-      {% for entry in slider %} 
-        {% include '_partials/_sliders/style-two.twig' %}
-      {% endfor %}
-  </div>
+  </div> #}
 
+<div class="bg-100 pad-all">
+{% for block in entry.servicesMatrix %} 
+    {% if block.type == 'informationPoints' %}
+        <div class="flex-wrap bg-200 services-points">
+            <div class="icon">
+                {% set image = block.titleIcon.one() %}
+                {% if image %}
+                    <img src="{{ image.getUrl() }}" alt="{{ image.alt}}">
+                {% endif %}  
+            </div>
+
+            <div class="content">
+                {% if block.infoTitle %}
+                    <h3>{{ block.infoTitle }}</h3>
+                {% endif %} 
+
+                <div class="intro">
+                    {% if block.introParagraph %}
+                        {{ block.introParagraph }}
+                    {% endif %}   
+                </div>          
+                
+                {% if block.paragraph %}
+                    {{ block.paragraph }}
+                {% endif %} 
+            </div>
+
+
+            <div class="nav">
+                {% if block.pageLink|length %}
+                <ul>
+                    {% for linkEntry in block.pageLink %}
+                    <li>
+                    {% if linkEntry.title %}
+                    <a href="{{ linkEntry.url }}">{{ linkEntry.title }}
+                    <span>{% include '_partials/arrow.twig' %}</span>
+                    </a>
+                    {% endif %}
+                    </li>
+                    {% endfor %}
+                </ul>
+                {% endif %}
+            </div>
+        </div>
+    {% endif %} 
+{% endfor %}
+</div>
 
 {% include '_partials/_services/contact-intro.twig' %}
 {% include '_partials/_services/contact-tabs.twig' %}

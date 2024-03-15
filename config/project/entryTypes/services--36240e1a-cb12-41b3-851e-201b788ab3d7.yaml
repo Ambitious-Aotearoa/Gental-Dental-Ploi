@@ -95,7 +95,7 @@ fieldLayouts:
             elementCondition: null
             fieldUid: ac2de254-74f3-4e52-bc87-071b5dd1ada7 # Slider One Title
             instructions: null
-            label: 'Slider Intro Title'
+            label: 'Services Intro Title'
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
@@ -107,7 +107,7 @@ fieldLayouts:
             elementCondition: null
             fieldUid: 3f0fc869-abab-4809-83cb-4804013ac713 # Style One Text
             instructions: null
-            label: null
+            label: 'Services intro'
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
@@ -116,13 +116,17 @@ fieldLayouts:
             warning: null
             width: 100
           -
-            dismissible: false
             elementCondition: null
-            style: tip
-            tip: 'Slider content comes from Home Page slider. Edit the slider from Home Page, Section Four'
-            type: craft\fieldlayoutelements\Tip
-            uid: 3f864546-a929-4d67-b3ba-8efb72b76823
+            fieldUid: 872f16a9-12bf-490b-a6c8-d93531e37cbd # Services Matrix
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 7584e0ee-07e0-43cb-be31-173bc41d2d43
             userCondition: null
+            warning: null
+            width: 100
         name: 'Section Two'
         uid: 77ceb593-ae39-4df7-9873-8514e5289232
         userCondition: null

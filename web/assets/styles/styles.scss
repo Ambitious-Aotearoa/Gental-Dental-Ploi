@@ -1301,6 +1301,65 @@ h2.pad-t{
     padding-top:$base-font-size*2;
     border-top:1px solid $light-grey
   }
+
+  .services-points{
+    margin-bottom: $base-font-size;
+    padding:$md;
+    .icon{
+       width: 65px;
+    }
+    .intro{
+        font-family: $header-font;
+        color: $accent-900;
+    }
+    ul{
+        margin-top:0
+    }
+
+    a{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+        color: $base-font-color;
+        border-bottom: 1px solid $accent-300;
+        padding:$base-font-size*.5 0;
+        span{
+            display: flex;
+            @include transition;
+            padding:$base-font-size*.3 $base-font-size*1.3;
+            border-radius: 20px;
+            background-color: $accent-200;
+            svg{
+                width: 20px;
+                transform: rotate(45deg);
+            }
+        }
+        &:hover{
+            color:$accent-700;
+            span{
+                background-color: $base-accent-color;
+                svg{
+                    fill:$accent-900;
+                }
+            }
+        }
+    }
+
+
+
+    @media #{$mq-medium}{
+        .content{
+            padding:0 $md;
+        }
+        .content{
+            width:calc(60% - 33px);
+        }
+        .nav{
+            width:calc(40% - 33px);
+        }
+    }
+  }
 }
 
 .iv-sedation{

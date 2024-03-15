@@ -1,4 +1,4 @@
-dateModified: 1710380043
+dateModified: 1710457565
 email:
   fromEmail: jennifer@ambitious.co.nz
   fromName: gentledental
@@ -43,6 +43,7 @@ meta:
     2f022349-da09-40f0-b408-a18c8078d206: 'Page Link' # Page Link
     3a233f41-129b-482b-82c0-b37d9513508d: 'Style Three Text Bold' # Style Three Text Bold
     3a153748-38c8-484f-b564-9946e764a562: Logos # Logos
+    3cb00bd5-17f8-41d0-b7bd-c5c1473d3d88: Paragraph # Paragraph
     3f0fc869-abab-4809-83cb-4804013ac713: 'Style One Text' # Style One Text
     4a7a0920-a2cb-4432-be51-afefad05a771: Invisalign # Invisalign
     4b2f8cca-63bd-4a4d-a08f-a5f0df8881d9: 'Button Text' # Button Text
@@ -87,6 +88,7 @@ meta:
     10f1127e-6d6e-4adb-9202-e604f2c29ec7: 'New Paragraph' # New Paragraph
     19b76073-df98-4d44-907f-433ea8dcc491: 'Extractions & Wisdom Teeth' # Extractions & Wisdom Teeth
     19be04c2-a4d8-4844-ae4e-e0d1a0b78be4: 'Pre heading' # Pre heading
+    28ca2f9b-0b08-40ca-bd30-77baed0137b9: 'Intro Paragraph' # Intro Paragraph
     30b3c509-d7dd-4236-89ac-0c5eb8d3e1e8: Veneers # Veneers
     32c7d1f0-b971-4de2-b8d0-d501f8c8ff25: 'Common Image One' # Common Image One
     33b24ddd-2b0e-4f41-8c1c-d5660e70d157: 'Digital Dentistry' # Digital Dentistry
@@ -110,13 +112,16 @@ meta:
     94bdfa68-a6c9-4dac-b08c-e74d16020db8: 'Amalgam Removal' # Amalgam Removal
     99e67643-418f-426c-8878-bdaf710cbec4: 'Hygiene Treatment ' # Hygiene Treatment 
     316f80e3-198e-4c5c-9d2a-db404d564625: 'Location Image' # Location Image
+    320ad644-e777-4329-addb-d16c357f45f4: 'Title Icon' # Title Icon
     404bd0ae-9bda-40d1-9caa-bd3084d4579b: 'What to expect' # What to expect
     445febbb-905f-47a7-b4ee-594f3ed33721: 'Blog Page' # Blog Page
     453d4f2d-1ca5-455a-adbb-78369ad20816: 'Cosmetic Dentistry' # Cosmetic Dentistry
     481b4eaa-6d7c-45b1-b40d-69cafd4d3004: 'General Button Matrix' # General Button Matrix
     609a7d98-d773-427c-ab93-928a27e885ec: Home # Home
     805ffc42-1721-4cde-a599-12ed2eee29ce: gentledental # gentledental
+    872f16a9-12bf-490b-a6c8-d93531e37cbd: 'Services Matrix' # Services Matrix
     907a37aa-016b-4ada-941a-9ca10f36aeaa: 'Testimonial Author' # Testimonial Author
+    939d423a-ee24-4244-9afe-ff7443f58ad3: 'Page Link' # Page Link
     954fc0cc-ddbd-4037-9b54-d31d9df42734: 'Testimonial Content' # Testimonial Content
     1856c310-64df-4909-811b-e5626d7f5d53: 'Dental Crowns' # Dental Crowns
     2184b1b9-24d8-494b-9f2a-04e18970a142: 'General Images' # General Images
@@ -175,6 +180,7 @@ meta:
     bcad9542-f512-4326-9cbb-beb230689ffc: 'Button Link' # Button Link
     bd6ff484-a3e8-4c42-ac14-545320aaa5f4: 'New Bg Image' # New Bg Image
     c0c99712-082d-4260-bc9d-9068d7fe6846: Dentures # Dentures
+    c3a4dc64-f82e-46af-a48c-636b23f0e5f4: 'Information Points' # Information Points
     c3a47f94-0330-4b12-8975-be713c871ac1: 'Cookie Policy' # Cookie Policy
     c3ff56a2-a801-4506-86de-1a7e8be34e2d: 'Internal Page Button' # Internal Page Button
     c5b9823f-d2a1-46cc-a82e-2dc668e61646: Information # Information
@@ -219,6 +225,7 @@ meta:
     e671779e-74a2-4762-bd12-33f9d7407473: 'Information Points' # Information Points
     e5124545-a6ee-4386-9e7e-8d728b1fb9ea: 'What to Expect' # What to Expect
     e8153262-0a9f-4ded-b8c1-10b4d9581222: 'Information Title' # Information Title
+    e8189736-8f49-44a4-b736-4bb5d7aa79f1: 'Info Title' # Info Title
     ec2cf642-4d80-444f-aaa9-a16e2ed8aa24: 'Gentle Braces' # Gentle Braces
     ec8a45bb-4f7d-4a01-8337-0a7a37fff2c1: 'Slider One Image' # Slider One Image
     ec565f82-1fc1-404f-a28c-8534ba0fe1f6: 'Style Two Matrix' # Style Two Matrix

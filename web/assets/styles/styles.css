@@ -1228,6 +1228,62 @@ h2.pad-t {
   padding-top: 2em;
   border-top: 1px solid #f3f4f6;
 }
+.services .services-points {
+  margin-bottom: 1em;
+  padding: 3vw;
+}
+.services .services-points .icon {
+  width: 65px;
+}
+.services .services-points .intro {
+  font-family: "Recoleta", serif;
+  color: #233876;
+}
+.services .services-points ul {
+  margin-top: 0;
+}
+.services .services-points a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  color: #374151;
+  border-bottom: 1px solid #a4cafe;
+  padding: 0.5em 0;
+}
+.services .services-points a span {
+  display: flex;
+  transition-property: all;
+  transition-duration: 0.2s;
+  transition-timing-function: ease-in;
+  padding: 0.3em 1.3em;
+  border-radius: 20px;
+  background-color: #C3DDFD;
+}
+.services .services-points a span svg {
+  width: 20px;
+  transform: rotate(45deg);
+}
+.services .services-points a:hover {
+  color: #1a56db;
+}
+.services .services-points a:hover span {
+  background-color: #2cdcac;
+}
+.services .services-points a:hover span svg {
+  fill: #233876;
+}
+@media (min-width: 64em) {
+  .services .services-points .content {
+    padding: 0 3vw;
+  }
+  .services .services-points .content {
+    width: calc(60% - 33px);
+  }
+  .services .services-points .nav {
+    width: calc(40% - 33px);
+  }
+}
 
 @media (min-width: 64em) {
   .iv-sedation .style-five.pad-all {
