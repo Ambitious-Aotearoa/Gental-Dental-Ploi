@@ -16,20 +16,37 @@
 {% for entry in page %} 
     {# hero #}
     {% set bgImg = entry.styleOneBgImage.one() %}
+    {% if bgImg %}
     <div class="dark bg-img-svg style-one pad-top" style="background-image: url('{{ bgImg.getUrl() }}');">
-      <div class="pad-sides pad-top text-center">
+        <div class="pad-sides pad-top text-center">
 
-        {% if entry.styleOneTitle %}
-            <h1>{{entry.styleOneTitle}}</h1>
-        {% endif %}
-  
+            {% if entry.styleOneTitle %}
+                <h1>{{entry.styleOneTitle}}</h1>
+            {% endif %}
+    
 
-        {% set imageOne = entry.styleOneImage.one() %}
-        {% if imageOne %}
-          <img src="{{ imageOne.getUrl() }}" alt="{{ imageOne.alt}}">
-        {% endif %}
-      </div>
+            {% set imageOne = entry.styleOneImage.one() %}
+            {% if imageOne %}
+            <img src="{{ imageOne.getUrl() }}" alt="{{ imageOne.alt}}">
+            {% endif %}
+        </div>
     </div>
+    {% else %}
+        <div class="dark bg-img-svg style-one pad-top" >
+        <div class="pad-sides pad-top text-center">
+
+            {% if entry.styleOneTitle %}
+                <h1>{{entry.styleOneTitle}}</h1>
+            {% endif %}
+    
+
+            {% set imageOne = entry.styleOneImage.one() %}
+            {% if imageOne %}
+            <img src="{{ imageOne.getUrl() }}" alt="{{ imageOne.alt}}">
+            {% endif %}
+        </div>
+        </div>    
+    {% endif %}
 
 
   <div class="flex-wrap bg-100 pad-all services-header">

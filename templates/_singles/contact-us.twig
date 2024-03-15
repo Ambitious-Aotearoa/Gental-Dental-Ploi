@@ -12,6 +12,7 @@
 {% block content %} 
 {% for entry in page %} 
       {% set bgImg = entry.styleOneBgImage.one() %}
+      {% if bgImg %}
         <div class="dark bg-img-svg style-one " style="background-image: url('{{ bgImg.getUrl() }}');">
             <div class="pad-sides pad-top text-center">
 
@@ -35,6 +36,31 @@
                 {% endif %}
             </div>
         </div>
+      {% else %}
+        <div class="dark bg-img-svg style-one">
+            <div class="pad-sides pad-top text-center">
+
+                {% if entry.styleOneIntro %}
+                    <div class="intro">
+                    <p >{{entry.styleOneIntro}}</p>
+                    </div>
+                {% endif %}
+
+                {% if entry.styleOneTitle %}
+                    <h1>{{entry.styleOneTitle}}</h1>
+                {% endif %}
+
+                {% if entry.styleOneText %}
+                    {{entry.styleOneText}}
+                {% endif %} 
+
+                {% set imageOne = entry.styleOneImage.one() %}
+                {% if imageOne %}
+                <img src="{{ imageOne.getUrl() }}" alt="{{ imageOne.alt}}">
+                {% endif %}
+            </div>
+        </div>        
+        {% endif %}
 
     {% include '_partials/_services/contact-tabs-contact' %}
 

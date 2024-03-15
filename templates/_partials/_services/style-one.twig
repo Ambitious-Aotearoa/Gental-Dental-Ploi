@@ -18,7 +18,39 @@
     </div>
 
     <div class="half img-align-end">
-   
+      {% set imageOne = entry.styleOneImage.one() %}
+      {% if imageOne %}
+       <link rel="preload" as="image" href="{{imageOne.getUrl() }}" type="image/webp">
+        <img 
+          alt="{{ imageOne.alt}}" fetchpriority="high" 
+          src="{{ imageOne.getUrl() }}" 
+          width="300"
+          sizes="(min-width: 1024px) 50vw"
+          />
+
+      {% endif %}
+    </div>
+  </div>
+
+  {% else %}
+
+  <div class="dark flex-wrap bg-img-svg style-one" >
+    <div class="half pad-all just-cont-between">
+
+      {% if entry.styleOneTitle %}
+          <h1>{{entry.styleOneTitle}}</h1>
+      {% endif %}
+    
+      <div>
+        {% if entry.styleOneText %}
+          {{entry.styleOneText}}
+        {% endif %}
+
+        {% include '_partials/button' %}
+      </div>
+    </div>
+
+    <div class="half img-align-end">
       {% set imageOne = entry.styleOneImage.one() %}
       {% if imageOne %}
        <link rel="preload" as="image" href="{{imageOne.getUrl() }}" type="image/webp">

@@ -82,7 +82,16 @@
                 {% set logoBanner = logos.singleImage.one() %}
                 <img src="{{ logoBanner.getUrl()  }}" alt="{{logoBanner.alt}}" />
               </div>
+
+            {% else %}
+              <div class="img-wrapper">
+                {% set logoBanner = logos.singleImage.one() %}
+                <img src="{{ logoBanner.getUrl()  }}" alt="{{logoBanner.alt}}" />
+              </div>
             {% endif %}
+
+
+
             <p class="date">{{ post.postDate|date('d-m-Y')}}</p>
             <h3>{{ post.title }}</h3>
             {% if post.generalText %}

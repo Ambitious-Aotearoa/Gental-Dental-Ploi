@@ -8,24 +8,43 @@
   {% for entry in page %} 
 
     {% set bgImg = entry.styleOneBgImage.one() %}
-    <div class="dark bg-img-svg style-one pad-btm" style="background-image: url('{{ bgImg.getUrl() }}');">
-      <div class="pad-sides pad-top pad-btm text-center">
-        {% if entry.styleOneTitle %}
-            <h1>{{entry.styleOneTitle}}</h1>
-        {% endif %}
+    {% if bgImg %}
+        <div class="dark bg-img-svg style-one pad-btm" style="background-image: url('{{ bgImg.getUrl() }}');">
+        <div class="pad-sides pad-top pad-btm text-center">
+            {% if entry.styleOneTitle %}
+                <h1>{{entry.styleOneTitle}}</h1>
+            {% endif %}
 
-        {% if entry.generalText %}
-            <div class="intro">
-              <p>{{entry.generalText}}</p>
-            </div>
-        {% endif %}
+            {% if entry.generalText %}
+                <div class="intro">
+                <p>{{entry.generalText}}</p>
+                </div>
+            {% endif %}
 
-        {% if entry.styleOneText %}
-            {{entry.styleOneText}}
-        {% endif %} 
-      </div>
-    </div>
+            {% if entry.styleOneText %}
+                {{entry.styleOneText}}
+            {% endif %} 
+        </div>
+        </div>
+    {% else %}
+        <div class="dark bg-img-svg style-one pad-btm">
+        <div class="pad-sides pad-top pad-btm text-center">
+            {% if entry.styleOneTitle %}
+                <h1>{{entry.styleOneTitle}}</h1>
+            {% endif %}
 
+            {% if entry.generalText %}
+                <div class="intro">
+                <p>{{entry.generalText}}</p>
+                </div>
+            {% endif %}
+
+            {% if entry.styleOneText %}
+                {{entry.styleOneText}}
+            {% endif %} 
+        </div>
+        </div>    
+    {% endif %}
 
     <div class="flex-wrap bg-50  style-three {% block wrapper %}  {% endblock %}">
       <div class="half pad-sides pad-btm  pad-top cont-align-end">
@@ -129,13 +148,21 @@
   <div class="style-two">
     <div class="flex-it">
       {% set bgImgTwo = entry.newBgImage.one() %}
-      
+      {% if bgImgTwo %}
       <div class="half pad-sides pad-top  bg-300 img-align-end bg-cover" style="background-image: url('{{ bgImgTwo.getUrl() }}');">
         {% set imageTwo = entry.newMainImage.one() %}
         {% if imageTwo %}
           <img src="{{ imageTwo.getUrl() }}" alt="{{ imageTwo.alt}}">
         {% endif %}
       </div>
+      {% else %}
+      <div class="half pad-sides pad-top  bg-300 img-align-end bg-cover">
+        {% set imageTwo = entry.newMainImage.one() %}
+        {% if imageTwo %}
+          <img src="{{ imageTwo.getUrl() }}" alt="{{ imageTwo.alt}}">
+        {% endif %}
+      </div>      
+      {% endif %}
 
       <div class="half pad-all bg-light-grey just-cont-center">
         {% if entry.newTitle %}
