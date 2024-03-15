@@ -154,16 +154,6 @@ ul {
   text-align: right;
 }
 
-.intro p{
-  font-size: calc($base-font-size*1.5);
-  line-height: 1.25;
-  margin-top:$sm;
-  font-weight:500;
-  @media #{$mq-xxlarge} {
-    margin-top:$md;
-  }
-}
-
 
 
 
@@ -190,21 +180,59 @@ h1,h2,h3,h4,h5,h6 {
   }
 }
 
-h1{font-size: calc($base-font-size*2.8); margin-bottom:$sm}
-h2{font-size: calc($base-font-size*2.4);}
-h3{font-size: calc($base-font-size*1.8); line-height:1.12em}
+h1{
+    // 44
+    font-size: calc($base-font-size*2.8); 
+    margin-bottom:$sm
+}
+h2{
+    // 38
+    font-size: calc($base-font-size*2.4);
+}
+h3{
+    // 28
+    font-size: calc($base-font-size*1.9); 
+    line-height:1.12em
+}
+
+.intro p{
+    font-size: calc($base-font-size*1.5);
+    line-height: 1.25;
+    margin-top:$sm;
+    font-weight:500;
+    @media #{$mq-xxlarge} {
+      margin-top:$md;
+    }
+  }
 
 
 @media #{$mq-small} {
-  h1{font-size: 7.5vw; }
-  h2{font-size: 6.8vw;}
-  h3{font-size: 4vw;}
+  h1{font-size: calc($base-font-size*4.1); }
+  h2{font-size: calc($base-font-size*3.8);}
+  h3{font-size: calc($base-font-size*2.8)}
+  .intro p{font-size: calc($base-font-size*1.6)}
 }
+
 @media #{$mq-medium} {
-  h1{font-size: 5.7vw; }
-  h2{font-size: 4.7vw;}
-  h3{font-size: 2.2vw;}
+    h1{font-size: calc($base-font-size*4.1); }
+    h2{font-size: calc($base-font-size*3.1);}
+    h3{font-size: calc($base-font-size*2.2)}
+    .intro p{font-size: calc($base-font-size*1.5)}
 }
+
+@media #{$mq-large} {
+    h1{font-size: calc($base-font-size*6.1); }
+    h2{font-size: calc($base-font-size*4.7);}
+    h3{font-size: calc($base-font-size*2.5)}
+    .intro p{font-size: calc($base-font-size*1.5)}
+}
+  
+
+
+
+
+
+
 
 /**
  * bg colors
@@ -1300,6 +1328,24 @@ h2.pad-t{
   .border-top{
     padding-top:$base-font-size*2;
     border-top:1px solid $light-grey
+  }
+
+  .services-header{
+    @media #{$mq-medium}{
+        h2{
+            max-width:80%;
+        }
+        div{
+            width: 60%;
+        }
+        .header-intro{
+            margin-left:$md;
+            width:40%;
+            display: flex;
+            flex-direction: column;
+            justify-content:flex-end ;
+        }
+    }
   }
 
   .services-points{

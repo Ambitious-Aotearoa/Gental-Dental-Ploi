@@ -31,21 +31,21 @@
       </div>
     </div>
 
-  {# slider one #}
-  {# <div class="flex-wrap bg-100">
-    <div class="half pad-sides pad-top just-cont-between">
+
+  <div class="flex-wrap bg-100 pad-all services-header">
+    <div class="">
       {% if entry.sliderOneTitle %}
-        <h2>{{ entry.sliderOneTitle }}</h2>
+        <h2 class="max-60">{{ entry.sliderOneTitle }}</h2>
       {% endif %}
-      <div class="pad-btm border-top">
+    </div>
+    <div class="header-intro">
         {% if entry.styleOneText %}
           {{ entry.styleOneText }}
         {% endif %}
-      </div>
     </div>
-  </div> #}
+  </div>
 
-<div class="bg-100 pad-all">
+<div class="bg-100 pad-sides pad-btm">
 {% for block in entry.servicesMatrix %} 
     {% if block.type == 'informationPoints' %}
         <div class="flex-wrap bg-200 services-points">
