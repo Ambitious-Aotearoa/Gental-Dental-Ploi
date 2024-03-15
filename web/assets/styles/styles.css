@@ -553,6 +553,10 @@ h2.pad-t {
 .slider-hero .swiper-slide.flex-wrap .bttn {
   margin-top: 20px;
 }
+.slider-hero .swiper-slide.flex-wrap .upper {
+  text-transform: uppercase;
+  color: #a4cafe;
+}
 
 @media (min-width: 600px) and (max-width: 1023px) {
   .slider-hero .swiper-slide.flex-wrap {

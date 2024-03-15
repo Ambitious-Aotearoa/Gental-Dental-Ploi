@@ -520,6 +520,11 @@ h2.pad-t{
         .bttn{
             margin-top:20px;
         }
+        .upper{
+            text-transform: uppercase;
+            color:$accent-300;
+        }
+
     }
 }
 @media (min-width:600px) and (max-width:1023px){
@@ -1313,7 +1318,6 @@ h2.pad-t{
 
 
 .services{
-  
   h1{
     margin-bottom: -$base;
   }
