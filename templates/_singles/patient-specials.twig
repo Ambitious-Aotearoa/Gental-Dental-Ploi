@@ -8,7 +8,43 @@
 
 
     {% include '_partials/_services/style-one.twig' %}
-    {% include '_partials/_services/style-two.twig' %}
+    <div class="style-two">
+        {% for block in entry.styleThreeMatrix %}
+        {% if block.type == 'informationPoints' %}
+        <div class="flex-wrap">
+        {% set bgImgTwo = block.bgImage.one() %}
+        
+        <div class="half pad-sides pad-top  bg-300 img-align-end bg-cover" style="background-image: url('{{ bgImgTwo.getUrl() }}');">
+            {% set imageTwo = block.mainImage.one() %}
+            {% if imageTwo %}
+            <img src="{{ imageTwo.getUrl() }}" alt="{{ imageTwo.alt}}">
+            {% endif %}
+        </div>
+
+        <div class="half pad-all bg-100 just-cont-center ">
+            {% if block.mainTitle %}
+                <h2>{{block.mainTitle}}</h2>
+            {% endif %}
+
+            <div class="intro">
+            {% if block.textBold %}
+                {{block.textBold}}
+            {% endif %}
+            </div>
+            {% if block.smallText %}
+                {{block.smallText}}
+            {% endif %}
+
+
+            {% set buttonText = block.buttonText ?? 'Book now' %}
+            {% embed '_partials/button' %}
+                {% block title %}{{buttonText}} {% endblock %}
+            {% endembed %} 
+        </div>
+        </div>
+        {% endif %}
+        {% endfor %}
+    </div>
 
 {% endfor %}
 {% endblock %}

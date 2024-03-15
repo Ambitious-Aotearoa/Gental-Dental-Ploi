@@ -1,0 +1,250 @@
+field: 362538d5-5537-49bb-9b75-74948e937d97 # Style Three Matrix
+fieldLayouts:
+  227e0475-88f9-4e10-92e4-5b07de6d2fa7:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: cbed48e0-8684-4d3c-bf7d-8c532e4fae32 # Bg image
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: ff33e0c0-7fad-433f-ab08-cc54f4b0ae62
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 26a969a9-c211-450a-a2df-3eff34a08f7b # Main Image
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 5a13de83-9edc-4972-b72b-70ca7ccf3cf3
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 9f1a421a-6927-46b7-8f31-17df882694bd # Main Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 0f69a998-57bf-4bbb-9a98-35e61dd701ac
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 8373a98d-afd1-4d74-b7b9-0e5860ae4eee # Text Bold
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: b9326391-0181-4f78-b6b4-35391228dc3f
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 58accbe7-18c0-4b6d-af46-9241e19658b8 # Small Text
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 9b6d162a-29c2-4a33-8f35-bbcba8408dac
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: f23ffa5d-ef7f-4218-8269-8123544a909c # Button Text
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: d438d98e-8c09-495e-acbb-511e9fa2841e
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: ea73016d-9245-417f-91cf-b328b570b413
+        userCondition: null
+fields:
+  9f1a421a-6927-46b7-8f31-17df882694bd: # Main Title
+    columnSuffix: jxxroavi
+    contentColumnType: text
+    fieldGroup: null
+    handle: mainTitle
+    instructions: null
+    name: 'Main Title'
+    searchable: false
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: false
+      columnType: null
+      initialRows: 4
+      multiline: false
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
+  26a969a9-c211-450a-a2df-3eff34a08f7b: # Main Image
+    columnSuffix: null
+    contentColumnType: string
+    fieldGroup: null
+    handle: mainImage
+    instructions: null
+    name: 'Main Image'
+    searchable: false
+    settings:
+      allowSelfRelations: false
+      allowSubfolders: false
+      allowUploads: true
+      allowedKinds:
+        - image
+      branchLimit: null
+      defaultUploadLocationSource: 'volume:e17d1087-9a94-4873-a162-18d74f187ea1' # Images
+      defaultUploadLocationSubpath: null
+      localizeRelations: false
+      maintainHierarchy: false
+      maxRelations: 1
+      minRelations: null
+      previewMode: full
+      restrictFiles: true
+      restrictLocation: false
+      restrictedDefaultUploadSubpath: null
+      restrictedLocationSource: 'volume:e17d1087-9a94-4873-a162-18d74f187ea1' # Images
+      restrictedLocationSubpath: null
+      selectionLabel: null
+      showSiteMenu: true
+      showUnpermittedFiles: false
+      showUnpermittedVolumes: false
+      sources: '*'
+      targetSiteId: null
+      validateRelatedElements: false
+      viewMode: large
+    translationKeyFormat: null
+    translationMethod: site
+    type: craft\fields\Assets
+  58accbe7-18c0-4b6d-af46-9241e19658b8: # Small Text
+    columnSuffix: axgnrddo
+    contentColumnType: text
+    fieldGroup: null
+    handle: smallText
+    instructions: null
+    name: 'Small Text'
+    searchable: false
+    settings:
+      availableTransforms: ''
+      availableVolumes: '*'
+      ckeConfig: e4cf4cf0-9fac-4d90-a42f-2bdb6eb23e8f # Just Paragrpah
+      columnType: text
+      defaultTransform: null
+      enableSourceEditingForNonAdmins: false
+      purifierConfig: null
+      purifyHtml: true
+      showUnpermittedFiles: false
+      showUnpermittedVolumes: false
+      showWordCount: false
+      wordLimit: null
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\ckeditor\Field
+  8373a98d-afd1-4d74-b7b9-0e5860ae4eee: # Text Bold
+    columnSuffix: jirbxtvk
+    contentColumnType: text
+    fieldGroup: null
+    handle: textBold
+    instructions: null
+    name: 'Text Bold'
+    searchable: false
+    settings:
+      availableTransforms: ''
+      availableVolumes: '*'
+      ckeConfig: e4cf4cf0-9fac-4d90-a42f-2bdb6eb23e8f # Just Paragrpah
+      columnType: text
+      defaultTransform: null
+      enableSourceEditingForNonAdmins: false
+      purifierConfig: null
+      purifyHtml: true
+      showUnpermittedFiles: false
+      showUnpermittedVolumes: false
+      showWordCount: false
+      wordLimit: null
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\ckeditor\Field
+  cbed48e0-8684-4d3c-bf7d-8c532e4fae32: # Bg image
+    columnSuffix: null
+    contentColumnType: string
+    fieldGroup: null
+    handle: bgImage
+    instructions: null
+    name: 'Bg image'
+    searchable: false
+    settings:
+      allowSelfRelations: false
+      allowSubfolders: false
+      allowUploads: true
+      allowedKinds:
+        - image
+      branchLimit: null
+      defaultUploadLocationSource: 'volume:e17d1087-9a94-4873-a162-18d74f187ea1' # Images
+      defaultUploadLocationSubpath: null
+      localizeRelations: false
+      maintainHierarchy: false
+      maxRelations: 1
+      minRelations: null
+      previewMode: full
+      restrictFiles: true
+      restrictLocation: false
+      restrictedDefaultUploadSubpath: null
+      restrictedLocationSource: 'volume:e17d1087-9a94-4873-a162-18d74f187ea1' # Images
+      restrictedLocationSubpath: null
+      selectionLabel: null
+      showSiteMenu: true
+      showUnpermittedFiles: false
+      showUnpermittedVolumes: false
+      sources: '*'
+      targetSiteId: null
+      validateRelatedElements: false
+      viewMode: large
+    translationKeyFormat: null
+    translationMethod: site
+    type: craft\fields\Assets
+  f23ffa5d-ef7f-4218-8269-8123544a909c: # Button Text
+    columnSuffix: lkxwampx
+    contentColumnType: text
+    fieldGroup: null
+    handle: buttonText
+    instructions: null
+    name: 'Button Text'
+    searchable: false
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: false
+      columnType: null
+      initialRows: 4
+      multiline: false
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
+handle: informationPoints
+name: 'Information Points'
+sortOrder: 1

@@ -105,13 +105,13 @@ fieldLayouts:
         elements:
           -
             elementCondition: null
-            fieldUid: ec565f82-1fc1-404f-a28c-8534ba0fe1f6 # Style Two Matrix
+            fieldUid: 362538d5-5537-49bb-9b75-74948e937d97 # Style Three Matrix
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
-            uid: 155e55d6-2663-4918-8e94-6873ea606359
+            uid: d09fd3de-5035-4220-b96f-c14314a7e987
             userCondition: null
             warning: null
             width: 100

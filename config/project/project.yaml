@@ -1,4 +1,4 @@
-dateModified: 1710467505
+dateModified: 1710470233
 email:
   fromEmail: jennifer@ambitious.co.nz
   fromName: gentledental
@@ -85,10 +85,12 @@ meta:
     9d715b00-d450-4320-91a3-366dee9abad2: 'Exam & X-ray' # Exam & X-ray
     9e13c565-0c39-4311-9482-c7fd2e9687c5: 'IV Sedation ' # IV Sedation 
     9ef8a5e5-a9a9-4267-9b4c-00c286bae17c: 'Paragraph Matrix Large' # Paragraph Matrix Large
+    9f1a421a-6927-46b7-8f31-17df882694bd: 'Main Title' # Main Title
     9f6531ad-88af-4137-99a6-15a7b7a9dd51: 'Style One Image' # Style One Image
     10f1127e-6d6e-4adb-9202-e604f2c29ec7: 'New Paragraph' # New Paragraph
     19b76073-df98-4d44-907f-433ea8dcc491: 'Extractions & Wisdom Teeth' # Extractions & Wisdom Teeth
     19be04c2-a4d8-4844-ae4e-e0d1a0b78be4: 'Pre heading' # Pre heading
+    26a969a9-c211-450a-a2df-3eff34a08f7b: 'Main Image' # Main Image
     28ca2f9b-0b08-40ca-bd30-77baed0137b9: 'Intro Paragraph' # Intro Paragraph
     30b3c509-d7dd-4236-89ac-0c5eb8d3e1e8: Veneers # Veneers
     32c7d1f0-b971-4de2-b8d0-d501f8c8ff25: 'Common Image One' # Common Image One
@@ -100,6 +102,7 @@ meta:
     52be9314-c27e-4f0e-8ebe-4c4393ca4210: Information # Information
     53e77d06-163d-4658-88fb-05be3873089b: 'General Title' # General Title
     54b14d4b-c86d-4d3b-b9df-d9e7d6ebf73f: 'Section Main Image' # Section Main Image
+    58accbe7-18c0-4b6d-af46-9241e19658b8: 'Small Text' # Small Text
     62a9acf3-c346-4a58-a199-9b7e04e204bb: 'Information Points' # Information Points
     65f491e7-0041-45dd-b19d-d53956e2cdd5: 'Style One Intro' # Style One Intro
     77d908c2-264d-4aff-9094-d72feb9be2ad: 'What to expect image ' # What to expect image 
@@ -135,6 +138,7 @@ meta:
     6559a804-b843-4bb6-bca5-e1ec814c419e: Simple # Simple
     7320ebc2-4493-487d-8677-c46e7e51aa5d: 'Error Page' # Error Page
     8094ee3a-05fe-44e6-b9d3-51a6561f5be0: 'Info Title' # Info Title
+    8373a98d-afd1-4d74-b7b9-0e5860ae4eee: 'Text Bold' # Text Bold
     9440fb59-9a0c-4447-99cc-7650bc984f49: 'WTE Other Text' # WTE Other Text
     9623f1dc-d3b1-4ea2-a5d4-4e5f7ece13a6: 'Blog Page' # Blog Page
     14345bfb-9b9b-49ef-9d81-513c55c551b8: 'Phone Click to Call' # Phone Click to Call
@@ -146,6 +150,7 @@ meta:
     55861a05-5a37-4493-99d8-b2376473b946: 'Slider One Matrix' # Slider One Matrix
     71026f51-1096-43ff-90d8-2927379c7ae6: 'Blog Entries' # Blog Entries
     76557e3e-f62b-49ba-a346-41bfbc961d37: 'Cosmetic Dentistry' # Cosmetic Dentistry
+    362538d5-5537-49bb-9b75-74948e937d97: 'Style Three Matrix' # Style Three Matrix
     486804e2-2852-455e-8538-94ed3c5220cb: Fillings # Fillings
     678567e8-7ba0-4a2c-8f98-5e1811aff168: 'Teeth Whitening' # Teeth Whitening
     876105a7-1b99-49f7-ba13-3621866076f1: 'New Bold Text' # New Bold Text
@@ -194,6 +199,7 @@ meta:
     c22979d9-6eb8-4f37-9a36-a616abd12bda: 'Children’s Dentistry' # Children’s Dentistry
     c69928ed-19bc-4644-aa8d-1e98785c6de0: 'General Text' # General Text
     c994346d-54e3-401a-9a53-774808cb5157: 'Second Small Text' # Second Small Text
+    cbed48e0-8684-4d3c-bf7d-8c532e4fae32: 'Bg image' # Bg image
     cd0aa182-fd17-4b21-a799-d0ba8866da3e: 'Location Name' # Location Name
     cd088c47-d9e7-433c-b39d-d4531bb17a92: 'Map Location' # Map Location
     cd63c26e-303f-482d-a135-a7b3de15de87: 'Info Image' # Info Image
@@ -235,9 +241,11 @@ meta:
     ef4492f8-f0eb-421f-a236-9f24da727822: 'Dental Bridges' # Dental Bridges
     eff72286-26a1-4eb5-aa88-a052a2ae3765: 'Location City Address' # Location City Address
     f0044759-9baf-4c87-8ded-4a78d85c08dc: 'Button Text' # Button Text
+    f1c35f45-4f40-4192-9846-f9096573da64: 'Information Points' # Information Points
     f4d2deca-1b76-43d7-bf4f-d651482944af: 'Button Wording' # Button Wording
     f7c9040c-9e6c-4120-8a89-fba64c4c8703: 'Staff Category' # Staff Category
     f8efb37f-2b19-4527-8c69-90ac671ff584: 'Staff Filter' # Staff Filter
+    f23ffa5d-ef7f-4218-8269-8123544a909c: 'Button Text' # Button Text
     f72d8b67-4a9d-4dff-aa8b-bc044f57ae30: Information # Information
     f89c1aa7-8c8e-44f6-a609-1c87f95d517a: 'Style Three Title' # Style Three Title
     f65144ba-3668-443a-9f65-e0ae94ea878f: 'Information Points' # Information Points
