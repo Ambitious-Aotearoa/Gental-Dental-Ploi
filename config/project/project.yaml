@@ -1,4 +1,4 @@
-dateModified: 1710457565
+dateModified: 1710467505
 email:
   fromEmail: jennifer@ambitious.co.nz
   fromName: gentledental
@@ -47,6 +47,7 @@ meta:
     3f0fc869-abab-4809-83cb-4804013ac713: 'Style One Text' # Style One Text
     4a7a0920-a2cb-4432-be51-afefad05a771: Invisalign # Invisalign
     4b2f8cca-63bd-4a4d-a08f-a5f0df8881d9: 'Button Text' # Button Text
+    4b332c35-c207-42ff-b831-595dd78f82a1: 'Patient Specials' # Patient Specials
     4c18fc7f-7c51-4e3f-bd27-b71b70c6d3a6: 'Group matrix' # Group matrix
     5abd7d2b-1c00-4a9b-8e22-ee8fe0abf3c9: 'Single Image' # Single Image
     5bbbfde3-bc7c-4989-945a-e3a2fc58b195: 'Periodontal Treatment' # Periodontal Treatment
@@ -164,6 +165,7 @@ meta:
     aac3d669-b78b-4f72-9d15-0fb45d644341: 'Intro Text' # Intro Text
     abb58424-a7ba-44ae-8f21-160d31e05234: Information # Information
     ac2de254-74f3-4e52-bc87-071b5dd1ada7: 'Slider One Title' # Slider One Title
+    ad23597f-bd35-41ab-8b15-08e4ea9f117b: 'Patient Specials' # Patient Specials
     ada2559d-eaa9-4a99-8546-79c12deed182: 'General Paragraph' # General Paragraph
     ae39b74a-37a5-4bc5-b33f-ab9f35cfe627: 'Info Image' # Info Image
     af660c92-92f2-40b4-a212-48293ee4c5c7: 'Url Link' # Url Link

@@ -1,0 +1,12 @@
+defaultPlacement: end
+enableVersioning: true
+handle: patientSpecials
+name: 'Patient Specials'
+propagationMethod: all
+siteSettings:
+  805ffc42-1721-4cde-a599-12ed2eee29ce: # gentledental
+    enabledByDefault: true
+    hasUrls: true
+    template: _singles/patient-specials.twig
+    uriFormat: patient-specials
+type: single

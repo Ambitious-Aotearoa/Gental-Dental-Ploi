@@ -43,60 +43,59 @@
       </div>
     </div>
 
-<div class="bg-50 articles">
-  <h2>
-    {% if entry.generalTitle %}
-      {{entry.generalTitle}}
-    {% endif %}
-  </h2>
-<div class="flex-wrap">
-{% for block in entry.articleMatrix %}
-{% if block.type == 'informationPoints' %}
-  <div class="wrap">
-      <p>
-        {% if block.smallText %}
-          {{block.smallText}}
-        {% endif %}
-      </p>
-      <p class="large">
-        {% if block.largeText %}
-          {{block.largeText}}
-        {% endif %}
-      </p>
-
-      <p>
-        {% if block.secondSmallText %}
-          {{block.secondSmallText}}
-        {% endif %}
-      
-      </p>
-      <div class="content">
-          {% set iconImg = block.icon.one() %}
-          {% if iconImg %}
-            <img src="{{ iconImg.getUrl() }}" alt="{{iconImg.alt}}" />
-          {% endif %}
-          <p>           
-            {% if block.information %}
-              {{block.information}}
+    <div class="bg-50 articles">
+        <h2>
+            {% if entry.generalTitle %}
+            {{entry.generalTitle}}
             {% endif %}
-          </p>
-      </div>
-      {% for linkEntry in block.buttonLink %}
-          <div class="bttn">
-              {% if linkEntry.title %}
-                  <a href="{{ linkEntry.url }}">
-                  <p>{{ block.buttonText }}</p>
-                    {% include '_partials/arrow.twig' %}
-                  </a>
-              {% endif %}
-          </div>
-      {% endfor %}
-  </div>
+        </h2>
+        <div class="flex-wrap">
+        {% for block in entry.articleMatrix %}
+        {% if block.type == 'informationPoints' %}
+            <div class="wrap">
+                <p>
+                    {% if block.smallText %}
+                    {{block.smallText}}
+                    {% endif %}
+                </p>
+                <p class="large">
+                    {% if block.largeText %}
+                    {{block.largeText}}
+                    {% endif %}
+                </p>
 
-{% endif %}
-{% endfor %}
-  </div>
-</div>
+                <p>
+                    {% if block.secondSmallText %}
+                    {{block.secondSmallText}}
+                    {% endif %}
+                
+                </p>
+                <div class="content">
+                    {% set iconImg = block.icon.one() %}
+                    {% if iconImg %}
+                        <img src="{{ iconImg.getUrl() }}" alt="{{iconImg.alt}}" />
+                    {% endif %}
+                    <p>           
+                        {% if block.information %}
+                        {{block.information}}
+                        {% endif %}
+                    </p>
+                </div>
+                {% for linkEntry in block.buttonLink %}
+                    <div class="bttn">
+                        {% if linkEntry.title %}
+                            <a href="{{ linkEntry.url }}">
+                            <p>{{ block.buttonText }}</p>
+                                {% include '_partials/arrow.twig' %}
+                            </a>
+                        {% endif %}
+                    </div>
+                {% endfor %}
+            </div>
+        {% endif %}
+        {% endfor %}
+        </div>
+    </div>
 
  {% endfor %}
 {% endblock %}
