@@ -115,6 +115,18 @@ fieldLayouts:
             userCondition: null
             warning: null
             width: 100
+          -
+            elementCondition: null
+            fieldUid: ec565f82-1fc1-404f-a28c-8534ba0fe1f6 # Style Two Matrix
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 79faeca3-079e-46a3-b276-621e7da1b428
+            userCondition: null
+            warning: null
+            width: 100
         name: 'Section Two'
         uid: 0225c115-c031-44f3-ab5a-3df5434e3018
         userCondition: null
