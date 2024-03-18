@@ -1926,7 +1926,7 @@ header{
         margin-top:0;
       }
     }
-    @media (min-width:600px){
+    @media (min-width:992px){
       margin-bottom: 0;
       position: fixed;
       .logo{
@@ -1942,18 +1942,15 @@ header{
       cursor: pointer;
       display: block;
       color:$white;
-      @media (min-width:600px){
+      @media (min-width:992px){
           display: none;
       }
   }
   
   nav{
     z-index: 10;
-    max-height: 100vh;
+    max-height: calc(100vh - 70px);
     overflow-y: scroll;
-  
-  
-    
     .topLevel{
       position: static;
       margin: 0;
@@ -1995,7 +1992,7 @@ header{
         .secondLevel{
           ul{
             position: static;
-            min-width: 200px;
+            // min-width: 200px;
             background:$accent-50;
             left: 0px;
             width: 100%;
@@ -2068,7 +2065,7 @@ header{
     }
     
   
-    @media(min-width:600px){
+    @media(min-width:992px){
       max-height: unset;
       overflow-y: unset;
   
@@ -2094,24 +2091,31 @@ header{
               }
             }
           }
+
+
           .secondLevel {
             z-index: 1;
             margin-top:0;
-            background-color: $white;
+            background-color:rgba(0,0,0,0.75);
             position: absolute;
             width: 100vw;
+            height:calc(100vh - 130px);
             left:0px;
             opacity: 0;
             transform-origin: 0 0;
             transform: scaleY(0);
+            overflow-y:scroll ;
             ul{
               background-color: $white;
-              display: flex;
-              flex-wrap: wrap;
+            //   display: flex;
+            //   flex-wrap: wrap;
               li{
-                min-width:50%;
+                // min-width:50%;
                 a{
                   justify-content: flex-start;
+                  img{
+                    width: 20px;
+                  }
                 }
               }
             }
@@ -2129,6 +2133,32 @@ header{
             }
           }
         }
+
+        .dropdown:first-of-type {
+            p{
+                justify-content: left;
+                padding-left: 20px;
+            }
+            ul{
+                width:25vw;
+                li{
+                    padding-left: 20px;
+                }
+            }
+        }
+
+        .blog-style{
+            .firstnav{
+                display: flex;
+                width: 100vw;
+                text-align: left;;
+                li{
+                    width: 25vw;
+                }
+            }
+        }
+
+
   
         .blogNav{
           padding:$md;
@@ -2142,17 +2172,17 @@ header{
     }
   
     
-    @media(min-width:800px){
-      .topLevel div{
-        .secondLevel{
-          ul{
-            li{
-              min-width:33.333%;
-            }
-          }
-        }
-      }
-    }
+    // @media(min-width:800px){
+    //   .topLevel div{
+    //     .secondLevel{
+    //       ul{
+    //         li{
+    //           min-width:33.333%;
+    //         }
+    //       }
+    //     }
+    //   }
+    // }
   
   
     @media(min-width:1300px){
@@ -2166,11 +2196,11 @@ header{
               }
             }
           }
-          &#services{
-            ul li{
-              width:33.33%;
-            }
-          }
+        //   &#services{
+        //     ul li{
+        //       width:33.33%;
+        //     }
+        //   }
         }
         &:hover{
           .secondLevel{
@@ -2566,7 +2596,7 @@ header{
 .blog-entry .hero,
 .style-one{
   padding-top:calc($base + $base);
-  @media (min-width:600px){
+  @media (min-width:992px){
     padding-top:calc($base + 16vw);
   }
   @media #{$mq-medium}{

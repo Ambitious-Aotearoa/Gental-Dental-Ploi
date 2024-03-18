@@ -35,7 +35,7 @@ function navigation() {
 
   /////Close hamburger menu and ul toggles when clicking outside on mobile devices
   $(document).click(function (event) {
-    if (window.innerWidth <= 600) {
+    if (window.innerWidth <= 992) {
       var target = $(event.target)
 
       // Check if the clicked element is not within the navigation menu or the hamburger button
@@ -51,7 +51,7 @@ function navigation() {
 
 //stop menu from disappearing when adjusting browser from mobile to desktop
 function checkMediaQuery() {
-  const mediaQuery = window.matchMedia('(min-width: 600px)')
+  const mediaQuery = window.matchMedia('(min-width: 992px)')
   // Check if the media query matches
   if (!mediaQuery.matches) {
     $('.topLevel').css('display', 'none')
