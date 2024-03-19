@@ -51,12 +51,10 @@
                 <p class="date">{{ otherEntry.postDate|date('d-m-Y') }}</p>
               {% endif %} 
 
-              {% if otherEntry.generalText %}
-                {% set blogIntro =  otherEntry.blogIntro|split(' ') %}
-                {% set introChop = blogIntro|slice(0, 20)|join(' ') %}
-
-                <div>{{introChop}} ...</div>
-              {% endif %}
+            {% if otherEntry.blogIntro %}
+                {% set introChop = otherEntry.blogIntro|striptags|split(' ')|slice(0, 20)|join(' ') %}
+                <p>{{ introChop }} ...</p>
+            {% endif %}
           </a> 
           </li>
       {% endfor %}

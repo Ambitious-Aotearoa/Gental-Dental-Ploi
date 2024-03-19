@@ -1570,7 +1570,7 @@ h2.pad-t {
   flex-wrap: wrap;
 }
 .blogs .blog-entry-wrap .blog-entry {
-  padding: 20px;
+  padding: 1.5em;
   width: 100%;
   transition-property: all;
   transition-duration: 0.2s;
@@ -1798,6 +1798,7 @@ nav {
   z-index: 10;
   max-height: calc(100vh - 70px);
   overflow-y: scroll;
+  font-family: "Recoleta", serif;
 }
 nav .topLevel {
   position: static;
@@ -1859,7 +1860,7 @@ nav .topLevel > div .secondLevel ul li a img {
   width: 40px;
   margin-right: 10px;
 }
-nav .topLevel > div .secondLevel ul li:hover a img {
+nav .topLevel > div .secondLevel ul.animate li:hover a img {
   margin-right: 20px;
   transform: scale(1.2);
   transition-property: all;
@@ -1873,6 +1874,7 @@ nav .topLevel > div .secondLevel .firstnav > li span {
   text-transform: uppercase;
   color: #3f83f8;
   padding: 0 1em;
+  font-family: "Sweet Sans Pro", sans-serif;
 }
 nav .topLevel > div .secondLevel .firstnav > li:first-of-type {
   margin-top: 0;
@@ -2016,7 +2018,7 @@ nav .topLevel .viewWrapper, nav .topLevel:hover .secondLevel .viewWrapper {
     min-width: 20%;
   }
   nav .topLevel div .secondLevel ul li a img {
-    width: 2.5vw;
+    width: 2.1vw;
   }
   nav .topLevel div:hover .secondLevel .viewWrapper {
     display: flex;
@@ -2029,6 +2031,9 @@ nav .topLevel .viewWrapper, nav .topLevel:hover .secondLevel .viewWrapper {
   }
   nav .topLevel .blog-style .firstnav li {
     width: 25%;
+  }
+  nav .topLevel .blog-style .firstnav li ul li {
+    width: 100%;
   }
 }
 @media (min-width: 1600px) {

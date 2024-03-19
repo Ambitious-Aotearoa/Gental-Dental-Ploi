@@ -12,8 +12,9 @@
     {% include '_partials/_services/style-two.twig' %}
 
     {% embed '_partials/_services/style-three.twig' %}
-      {% block copy %} pad-btm   cont-align-end{% endblock %}
-      {% block visual %} pad-sides pad-btm no-left{% endblock %}
+     {% block wrapper %} pad-btm {% endblock %}
+      {% block copy %} pad-top cont-align-end {% endblock %}
+      {% block visual %} pad-sides no-left{% endblock %}
     {% endembed %}
     {% include '_partials/_services/style-four.twig' %}
     {% embed '_partials/_services/style-five.twig' %}

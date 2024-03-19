@@ -26,9 +26,9 @@
   {% endfor %}
 
   {% if pageInfo.currentPage == 1 %}
-    <div class="flex-wrap bg-50 style-three">
+    <div class="flex-wrap bg-50 style-three pad-btm">
         <div class="half pad-sides just-cont-center content">
-          <div>
+          <div class="pad-top">
             <p class="date">{{ mostRecentPost.postDate|date('d-m-Y')}}</p>
 
             {% if mostRecentPost.title %}
@@ -36,11 +36,10 @@
             {% endif %}
 
             <div class="intro">
-                {% if mostRecentPost.generalText %}
-                  {% set blogIntro =  mostRecentPost.generalText|split(' ') %}
-                  {% set introChop = blogIntro|slice(0, 20)|join(' ') %}
-                  <p>{{introChop}} ...</p>
-                {% endif %}
+            {% if mostRecentPost.blogIntro %}
+                {% set introChop = mostRecentPost.blogIntro|striptags|split(' ')|slice(0, 20)|join(' ') %}
+                <p>{{ introChop }} ...</p>
+            {% endif %}
             </div>
 
             <div class="bttn">
@@ -94,10 +93,9 @@
 
             <p class="date">{{ post.postDate|date('d-m-Y')}}</p>
             <h3>{{ post.title }}</h3>
-            {% if post.generalText %}
-              {% set blogIntro =  post.generalText|split(' ') %}
-              {% set introChop = blogIntro|slice(0, 20)|join(' ') %}
-              <p>{{introChop}} ...</p>
+            {% if post.blogIntro %}
+                {% set introChop = post.blogIntro|striptags|split(' ')|slice(0, 20)|join(' ') %}
+                <p>{{ introChop }} ...</p>
             {% endif %}
           </a>
         {% endif %}

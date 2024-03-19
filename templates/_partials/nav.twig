@@ -29,7 +29,7 @@
             </p>
             <div class="secondLevel">
               <div class="viewWrapper">
-                <ul>
+                <ul class="animate">
                 {{ _self.navItem('What to Expect', 'what-to-expect', 'tooth-2.svg') }}
                 {{ _self.navItem('Digital Dentistry', 'digital-dentistry', 'computer-1.svg') }}
                 {{ _self.navItem('IV Sedation', 'iv-sedation', 'medicine-1.svg') }}
@@ -51,7 +51,7 @@
                   <ul class="firstnav">
                     <li>
                         <span>Prevent</span>
-                        <ul>
+                        <ul class="animate">
                             {{ _self.navItem('Exam X-ray', 'exam-xray', 'exam-xray.svg') }}
                             {{ _self.navItem('Cosmetic Dentistry', 'cosmetic-dentistry', 'cosmetic.svg') }}
                         </ul>  
@@ -59,7 +59,7 @@
 
                     <li>
                         <span>Restore</span>
-                        <ul>
+                        <ul class="animate">
                             {{ _self.navItem('Emergency Dentistry', 'emergency-dentist', 'emergency-dental.svg') }}
                             {{ _self.navItem('Root Canal Therapy', 'root-canal-therapy', 'root-canal.svg') }}
                             {{ _self.navItem('Fillings', 'fillings', 'fillings.svg') }}
@@ -71,7 +71,7 @@
                     </li>
                     <li>
                         <span>Cosmetic</span>
-                        <ul>
+                        <ul class="animate">
                             {{ _self.navItem('Invisalign', 'invisalign', 'invisalign.svg') }}
                             {{ _self.navItem('Gentle Braces', 'gentle-braces', 'bracers.svg') }}
                             {{ _self.navItem('Cosmetic Dentistry', 'cosmetic-dentistry', 'cosmetic.svg') }}
@@ -83,7 +83,7 @@
                     </li>
                     <li>
                         <span>Protect</span>
-                        <ul>
+                        <ul class="animate">
                             {{ _self.navItem('Hygiene Treatments', 'hygiene-treatment', 'hygeine.svg') }}
                             {{ _self.navItem('Periodontal Treatments', 'periodontal-treatment', 'periodontal.svg') }}
                              {{ _self.navItem("Children's Dentistry", 'childrens-dentistry', 'childrens.svg') }}
@@ -97,14 +97,16 @@
                         <div>
                           <img src="{{ blogImg.getUrl()  }}" alt="{{blogImg.alt}}" />
                         </div>
+
                         <p class="date">{{ mostRecentPostX.postDate|date('d-m-Y')}}</p>
+
                         {% if mostRecentPostX.title %}
-                        <p class="title">{{mostRecentPostX.title}}</p>
+                            <p class="title">{{mostRecentPostX.title}}</p>
                         {% endif %}
-                        {% if mostRecentPostX.generalText %}
-                        {% set blogIntro =  mostRecentPostX.generalText|split(' ') %}
-                        {% set introChop = blogIntro|slice(0, 20)|join(' ') %}
-                        <p>{{introChop}} ...</p>
+
+                        {% if mostRecentPostX.blogIntro %}
+                            {% set introChop = mostRecentPostX.blogIntro|striptags|split(' ')|slice(0, 20)|join(' ') %}
+                            <p>{{ introChop }} ...</p>
                         {% endif %}
                     </a>
                   </div>
@@ -122,7 +124,7 @@
             </p>
             <div class="secondLevel">
               <div class="viewWrapper">
-                <ul>
+                <ul class="animate">
                     {{ _self.navItem('Ghuznee Street', 'contact-us#tabs-1', 'gentle_dental_icon.svg') }}
                     {{ _self.navItem('Lambton Quay', 'contact-us#tabs-2', 'gentle_dental_icon.svg') }}
                     {{ _self.navItem('Lower Hutt', 'contact-us#tabs-3', 'gentle_dental_icon.svg') }}
