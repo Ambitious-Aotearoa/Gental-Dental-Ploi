@@ -1747,6 +1747,7 @@ h2.pad-t {
 }
 
 header {
+  font-family: "Recoleta", serif;
   background-color: #233876;
   position: relative;
   z-index: 5;
@@ -1764,6 +1765,24 @@ header .logo img {
 }
 header .logo .bttn {
   margin-top: 0;
+}
+header .call {
+  display: flex;
+  align-items: center;
+}
+header .call .freecall {
+  color: #fff;
+  display: flex;
+  align-items: center;
+}
+header .call .freecall svg {
+  margin-right: 10px;
+}
+header .call .freecall:hover {
+  color: #2cdcac;
+}
+header .call .bttn {
+  margin-left: 2em;
 }
 @media (min-width: 992px) {
   header {
