@@ -1914,7 +1914,7 @@ header{
     z-index: 5;
     width: 100%;
     .logo{
-      padding:10px;
+      padding:10px $base;
       display: flex;
       flex-direction: row;
       justify-content: space-between;
@@ -1930,8 +1930,13 @@ header{
       margin-bottom: 0;
       position: fixed;
       .logo{
-        padding:10px 9vw;
+        padding:10px $base-font-size;
       }
+    }
+    @media(min-width:1600px){
+       .logo{
+        padding:10px calc($md + $base-font-size);
+       }
     }
   }
   
@@ -1964,7 +1969,7 @@ header{
         a {
           color: #292929 !important;
           text-decoration: none !important;
-          padding:15px;
+          padding:$base-font-size;
         }
   
         &:not(.dropdown){
@@ -1981,6 +1986,7 @@ header{
             justify-content: space-between;
             align-items: center;
             margin-bottom:0;
+            // background:$accent-50;
             i{
               @include transition;
               margin-right:$md;
@@ -1988,12 +1994,12 @@ header{
             }
           }
         }
-  
+
         .secondLevel{
           ul{
             position: static;
             // min-width: 200px;
-            background:$accent-50;
+            // background:$accent-50;
             left: 0px;
             width: 100%;
             margin: 0;
@@ -2002,7 +2008,7 @@ header{
               a{
                 display: flex;
                 align-items: center;
-                padding: 15px;
+                padding: $base-font-size;
                 img{
                   @include transition;
                   width:40px;
@@ -2020,12 +2026,26 @@ header{
               }
             }
           }
+
+          .firstnav{
+            > li{
+                margin: 20px 0;
+                span{
+                    text-transform: uppercase;
+                    color:$accent-500;
+                    padding: 0 $base-font-size;
+                }
+            }
+            > li:first-of-type{
+                margin-top:0;
+                padding-top:$base-font-size*1.2;
+            }
+          }
         }
   
         @include transition;
         &:hover {
           @include transition;
-          background:$accent-150;
         }
       }
   
@@ -2087,7 +2107,11 @@ header{
             > p{
               justify-content: center;
               i{
+                margin-right: 0;
                 transition: all .3s ease-in;
+              }
+              &:last-of-type{
+                margin-right: $base-font-size;
               }
             }
           }
@@ -2107,10 +2131,7 @@ header{
             overflow-y:scroll ;
             ul{
               background-color: $white;
-            //   display: flex;
-            //   flex-wrap: wrap;
               li{
-                // min-width:50%;
                 a{
                   justify-content: flex-start;
                   img{
@@ -2137,13 +2158,14 @@ header{
         .dropdown:first-of-type {
             p{
                 justify-content: left;
-                padding-left: 20px;
+                // padding-left: 20px;
             }
             ul{
+                padding: 20px 0;
                 width:25vw;
-                li{
-                    padding-left: 20px;
-                }
+                // li{
+                //     padding-left: 20px;
+                // }
             }
         }
 
@@ -2151,9 +2173,24 @@ header{
             .firstnav{
                 display: flex;
                 width: 100vw;
-                text-align: left;;
+                text-align: left;
                 li{
                     width: 25vw;
+                }
+            }
+        }
+
+        .dropdown:last-of-type {
+            p{
+                justify-content: right;
+                // padding-right: 20px;
+            }
+            ul{
+                width:25vw;
+                margin-left: auto;
+                padding: 20px 0;
+                li{
+                    padding-left: 20px;
                 }
             }
         }
@@ -2171,19 +2208,6 @@ header{
       }
     }
   
-    
-    // @media(min-width:800px){
-    //   .topLevel div{
-    //     .secondLevel{
-    //       ul{
-    //         li{
-    //           min-width:33.333%;
-    //         }
-    //       }
-    //     }
-    //   }
-    // }
-  
   
     @media(min-width:1300px){
       .topLevel div{
@@ -2196,11 +2220,6 @@ header{
               }
             }
           }
-        //   &#services{
-        //     ul li{
-        //       width:33.33%;
-        //     }
-        //   }
         }
         &:hover{
           .secondLevel{
@@ -2213,6 +2232,42 @@ header{
           }
         }
       }
+
+        .topLevel .blog-style{
+            .firstnav{
+                width: 75vw;
+                li{
+                    width: 25%;
+                }
+            }
+        }
+    }
+
+    @media(min-width:1600px){
+
+        .topLevel > div.dropdown:first-of-type {
+            p{
+                padding-left: $md;
+            }
+            .secondLevel ul{
+                a{
+                    padding-left:$md;
+                }
+            }
+        }
+        .topLevel > div.dropdown:last-of-type {
+            p{
+                padding-right: $md;
+            }
+
+        }
+
+        .topLevel .blog-style{
+            .firstnav{
+                width: 75vw;
+                padding-left: $md;
+            }
+        }
     }
   }
   

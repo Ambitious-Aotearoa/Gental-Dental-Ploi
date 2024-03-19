@@ -1753,7 +1753,7 @@ header {
   width: 100%;
 }
 header .logo {
-  padding: 10px;
+  padding: 10px 6vw;
   display: flex;
   flex-direction: row;
   justify-content: space-between;
@@ -1771,7 +1771,12 @@ header .logo .bttn {
     position: fixed;
   }
   header .logo {
-    padding: 10px 9vw;
+    padding: 10px 1em;
+  }
+}
+@media (min-width: 1600px) {
+  header .logo {
+    padding: 10px calc(3vw + 1em);
   }
 }
 
@@ -1811,7 +1816,7 @@ nav .topLevel > div {
 nav .topLevel > div a {
   color: #292929 !important;
   text-decoration: none !important;
-  padding: 15px;
+  padding: 1em;
 }
 nav .topLevel > div:not(.dropdown) a {
   display: block;
@@ -1835,7 +1840,6 @@ nav .topLevel > div.dropdown > p i {
 }
 nav .topLevel > div .secondLevel ul {
   position: static;
-  background: #EBF5FF;
   left: 0px;
   width: 100%;
   margin: 0;
@@ -1846,7 +1850,7 @@ nav .topLevel > div .secondLevel ul li {
 nav .topLevel > div .secondLevel ul li a {
   display: flex;
   align-items: center;
-  padding: 15px;
+  padding: 1em;
 }
 nav .topLevel > div .secondLevel ul li a img {
   transition-property: all;
@@ -1862,11 +1866,22 @@ nav .topLevel > div .secondLevel ul li:hover a img {
   transition-duration: 0.2s;
   transition-timing-function: ease-in;
 }
+nav .topLevel > div .secondLevel .firstnav > li {
+  margin: 20px 0;
+}
+nav .topLevel > div .secondLevel .firstnav > li span {
+  text-transform: uppercase;
+  color: #3f83f8;
+  padding: 0 1em;
+}
+nav .topLevel > div .secondLevel .firstnav > li:first-of-type {
+  margin-top: 0;
+  padding-top: 1.2em;
+}
 nav .topLevel > div:hover {
   transition-property: all;
   transition-duration: 0.2s;
   transition-timing-function: ease-in;
-  background: #E1EFFE;
 }
 nav .topLevel .blogNav {
   padding: 15px;
@@ -1925,7 +1940,11 @@ nav .topLevel .viewWrapper, nav .topLevel:hover .secondLevel .viewWrapper {
     justify-content: center;
   }
   nav .topLevel > div.dropdown > p i {
+    margin-right: 0;
     transition: all 0.3s ease-in;
+  }
+  nav .topLevel > div.dropdown > p:last-of-type {
+    margin-right: 1em;
   }
   nav .topLevel > div .secondLevel {
     z-index: 1;
@@ -1960,13 +1979,10 @@ nav .topLevel .viewWrapper, nav .topLevel:hover .secondLevel .viewWrapper {
   }
   nav .topLevel .dropdown:first-of-type p {
     justify-content: left;
-    padding-left: 20px;
   }
   nav .topLevel .dropdown:first-of-type ul {
+    padding: 20px 0;
     width: 25vw;
-  }
-  nav .topLevel .dropdown:first-of-type ul li {
-    padding-left: 20px;
   }
   nav .topLevel .blog-style .firstnav {
     display: flex;
@@ -1975,6 +1991,17 @@ nav .topLevel .viewWrapper, nav .topLevel:hover .secondLevel .viewWrapper {
   }
   nav .topLevel .blog-style .firstnav li {
     width: 25vw;
+  }
+  nav .topLevel .dropdown:last-of-type p {
+    justify-content: right;
+  }
+  nav .topLevel .dropdown:last-of-type ul {
+    width: 25vw;
+    margin-left: auto;
+    padding: 20px 0;
+  }
+  nav .topLevel .dropdown:last-of-type ul li {
+    padding-left: 20px;
   }
   nav .topLevel .blogNav {
     padding: 3vw;
@@ -1996,6 +2023,27 @@ nav .topLevel .viewWrapper, nav .topLevel:hover .secondLevel .viewWrapper {
   }
   nav .topLevel div:hover .secondLevel .viewWrapper .blogNav {
     max-width: 25%;
+  }
+  nav .topLevel .blog-style .firstnav {
+    width: 75vw;
+  }
+  nav .topLevel .blog-style .firstnav li {
+    width: 25%;
+  }
+}
+@media (min-width: 1600px) {
+  nav .topLevel > div.dropdown:first-of-type p {
+    padding-left: 3vw;
+  }
+  nav .topLevel > div.dropdown:first-of-type .secondLevel ul a {
+    padding-left: 3vw;
+  }
+  nav .topLevel > div.dropdown:last-of-type p {
+    padding-right: 3vw;
+  }
+  nav .topLevel .blog-style .firstnav {
+    width: 75vw;
+    padding-left: 3vw;
   }
 }
 

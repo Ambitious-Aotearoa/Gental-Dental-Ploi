@@ -35,6 +35,7 @@
                 {{ _self.navItem('IV Sedation', 'iv-sedation', 'medicine-1.svg') }}
                 {{ _self.navItem('Oral Health Tip', 'oral-health-tips', 'toothbrush-1.svg') }}
                 {{ _self.navItem('Payments', 'payments', 'smart-card-1.svg') }}
+                 {{ _self.navItem('Patient Specials', 'patient-specials', 'whitening.svg') }}
               </ul>
             </div>
             </div>
@@ -112,7 +113,24 @@
           </div>
 
           <div><a href="/blog">Blogs</a></div>
-          <div><a href="contact-us">Contact Us</a></div>
+
+
+        <div class="dropdown">
+            <p>
+              <a href="/contact-us"><span>Contact Us </span></a>
+              <i class="fa-solid fa-chevron-down"></i>
+            </p>
+            <div class="secondLevel">
+              <div class="viewWrapper">
+                <ul>
+                    {{ _self.navItem('Ghuznee Street', 'contact-us#tabs-1', 'tooth-2.svg') }}
+                    {{ _self.navItem('Lambton Quay', 'contact-us#tabs-2', 'tooth-2.svg') }}
+                    {{ _self.navItem('Lower Hutt', 'contact-us#tabs-3', 'tooth-2.svg') }}
+                    {{ _self.navItem('Upper Hutt', 'contact-us#tabs-4', 'tooth-2.svg') }}
+              </ul>
+            </div>
+            </div>
+          </div>
         </div> 
       </nav>
     </header>
