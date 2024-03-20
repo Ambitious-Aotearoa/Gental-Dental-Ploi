@@ -50,8 +50,7 @@ document.addEventListener('DOMContentLoaded', function () {
 })
 
 gsap.registerPlugin(ScrollTrigger)
-// var offsetheight = $('header').height()
-// var offset = offsetheight + 60
+var offset = $('header').height()
 
 let sections = gsap.utils.toArray('.panel')
 gsap.to(sections, {
@@ -59,7 +58,7 @@ gsap.to(sections, {
   ease: 'none',
   scrollTrigger: {
     trigger: '.container',
-    start: 'top top',
+    start: 'top top+=' + offset,
     pin: true,
     scrub: 1,
     snap: 1 / (sections.length - 1),
