@@ -1,20 +1,16 @@
-document.addEventListener('DOMContentLoaded', function () {
-  gsap.registerPlugin(ScrollTrigger)
-
-  marquee()
-  function marquee() {
-    const tween = gsap
-      .to('.marquee__part', {
-        xPercent: -100,
-        repeat: -1,
-        duration: 20,
-        ease: 'linear',
-      })
-      .totalProgress(0.5)
-  }
-})
-
 gsap.registerPlugin(ScrollTrigger)
+
+marquee()
+function marquee() {
+  const tween = gsap
+    .to('.marquee__part', {
+      xPercent: -100,
+      repeat: -1,
+      duration: 20,
+      ease: 'linear',
+    })
+    .totalProgress(0.5)
+}
 
 function startPoint() {
   return window.innerWidth <= 991 ? '.logo' : 'header'
