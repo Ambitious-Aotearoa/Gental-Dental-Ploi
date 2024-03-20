@@ -32,7 +32,6 @@ $(function () {
   // Offset scroll position if hash exists in URL
   if (hash) {
     var offsetheight = $('header').height()
-
     var offset = offsetheight + 60
 
     $('html, body').animate(

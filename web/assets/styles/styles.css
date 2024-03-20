@@ -1747,9 +1747,10 @@ h2.pad-t {
 }
 
 header {
+  margin-bottom: 0;
+  position: fixed;
   font-family: "Recoleta", serif;
   background-color: #233876;
-  position: relative;
   z-index: 5;
   width: 100%;
 }
@@ -1781,10 +1782,6 @@ header .call .bttn {
   display: none;
 }
 @media (min-width: 992px) {
-  header {
-    margin-bottom: 0;
-    position: fixed;
-  }
   header .call {
     display: flex;
     align-items: center;
@@ -2864,8 +2861,6 @@ section {
 }
 .container .panel .half .info-points {
   height: 100%;
-  padding-left: 60px;
-  padding-right: 60px;
   border-right: 1px solid #233876;
 }
 .container .panel .half .text-list ul {
@@ -2892,10 +2887,6 @@ section {
   .container .panel .half h3 {
     font-size: 6vw;
   }
-  .container .panel .half .info-points {
-    padding-left: 100px;
-    padding-right: 100px;
-  }
   .container .panel .half .text-list ul {
     padding-left: 20%;
   }
@@ -2906,7 +2897,7 @@ section {
 }
 @media (min-width: 64em) {
   .container .panel {
-    min-height: calc(100vh - 110px);
+    min-height: calc(100vh - 130px);
   }
   .container .panel .half {
     width: 50vw;

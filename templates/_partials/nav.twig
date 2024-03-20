@@ -8,30 +8,28 @@
 
 <header>
     <div class="bg-900 logo">
-      <div>
-        {% set navLogo = logos.newMainImage.one() %}
-        <a href="/"><img src="{{navLogo.getUrl()  }}" alt="{{navLogo.alt}}" /></a>
-      </div>
+            <div>
+                {% set navLogo = logos.newMainImage.one() %}
+                <a href="/"><img src="{{navLogo.getUrl()  }}" alt="{{navLogo.alt}}" /></a>
+            </div> 
 
+            <div class="call">
+                <a class="freecall" href="tel:0508436853">
+                {% include '_partials/phone.twig' %}
+                0508 GENTLE
+                </a>
+                {% embed '_partials/button' %}
+                    {% block title %}Book Now {% endblock %}
+                {% endembed %}
+            </div>
 
-    <div class="call">
-        <a class="freecall" href="tel:0508436853">
-        {% include '_partials/phone.twig' %}
-        0508 GENTLE
-        </a>
-        {% embed '_partials/button' %}
-            {% block title %}Book Now {% endblock %}
-        {% endembed %}
+            <div class="hamburger">
+                <i class="fa fa-bars"></i>
+            </div>
     </div>
 
 
-      <div class="hamburger">
-        <i class="fa fa-bars"></i>
-      </div>
-    </div>
-
-
-    <nav>
+    {# <nav>
     
         <div class="topLevel">
         <div class="dropdown">
@@ -146,5 +144,5 @@
             </div>
             </div>
         </div> 
-    </nav>
+    </nav> #}
 </header>

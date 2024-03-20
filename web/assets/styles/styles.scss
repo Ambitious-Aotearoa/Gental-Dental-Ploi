@@ -1909,9 +1909,10 @@ h2.pad-t{
 
 
 header{
+    margin-bottom: 0;
+    position: fixed;
     font-family: $header-font;
     background-color: $accent-900;
-    position: relative;
     z-index: 5;
     width: 100%;
     .logo{
@@ -1947,8 +1948,8 @@ header{
 
     }
     @media (min-width:992px){
-      margin-bottom: 0;
-      position: fixed;
+    //   margin-bottom: 0;
+    //   position: fixed;
       .call{
         display: flex;
         align-items: center;
@@ -3152,8 +3153,8 @@ section{
             }
             .info-points{
                 height:100%;
-                padding-left: 60px;
-                padding-right:60px;
+                // padding-left: 60px;
+                // padding-right:60px;
                 border-right:1px solid $accent-900;
             }
 
@@ -3186,11 +3187,11 @@ section{
                     font-size: 6vw;
                 }
                 font-size: $base-font-size * 1.2;
-                .info-points{
-                    padding-left: 100px;
-                    padding-right: 100px;
+                // .info-points{
+                //     padding-left: 100px;
+                //     padding-right: 100px;
                     
-                }
+                // }
                 .text-list{
                     ul{
                         padding-left:20%;
@@ -3207,7 +3208,7 @@ section{
 
     @media #{$mq-medium}{
         .panel{
-            min-height:calc(100vh - 110px);
+            min-height:calc(100vh - 130px);
             .half{
                 width:50vw;
                 flex-basis: 50vw;
