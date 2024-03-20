@@ -3148,14 +3148,14 @@ section{
             width:100vw;
             flex-basis: 100vw;
             max-width: 100vw;
-            .pad-top{
-                height: 100%;
+
+            &.normal{
+                padding:$base;
             }
             .info-points{
                 height:100%;
-                // padding-left: 60px;
-                // padding-right:60px;
                 border-right:1px solid $accent-900;
+                padding: $base;
             }
 
             .text-list{
@@ -3178,27 +3178,18 @@ section{
                 }
             }
         }
+        &.last{
+            background-color: green;
+        }
     }
 
     @media #{$mq-small}{
         .panel{
             .half{
-                h3{
-                    font-size: 6vw;
-                }
                 font-size: $base-font-size * 1.2;
-                // .info-points{
-                //     padding-left: 100px;
-                //     padding-right: 100px;
-                    
-                // }
                 .text-list{
                     ul{
                         padding-left:20%;
-                        li{
-                            padding-bottom: $base-font-size ;
-                            margin-bottom:$base-font-size ;
-                        }
                     }
                 }
             }
@@ -3213,13 +3204,7 @@ section{
                 width:50vw;
                 flex-basis: 50vw;
                 max-width: 50vw;
-                h3{font-size: 2.2vw;}
                 font-size: $base-font-size;
-                .info-points{
-                    padding-left: 6vw;
-                    padding-right: 6vw;
-                    
-                }
             }
         }
     }
