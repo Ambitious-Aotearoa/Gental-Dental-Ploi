@@ -5,11 +5,11 @@
                     {% if entry.sliderOneTitle %}
                         <h2>{{ entry.sliderOneTitle }}</h2>
                     {% endif %}
-                    {# <div class="flex-wrap">
+                    <div class="flex-wrap">
                         {% set image = entry.sliderOneImage.one() %} {% if image %}
                         <img src="{{ image.getUrl() }}" alt="{{ image.alt }}"/>
                         {% endif %}
-                    </div> #}
+                    </div>
                 </div>
                 {% set firstEntry = entry.sliderTwoMatrix|filter(block => block.type == 'informationPoints')|first %}
                 {% if firstEntry %}  
@@ -38,11 +38,11 @@
                     {% if entry.sliderOneTitle %}
                     <h2>{{ entry.sliderOneTitle }}</h2>
                     {% endif %}
-                    {# <div class="flex-wrap">
+                    <div class="flex-wrap">
                         {% set image = entry.sliderOneImage.one() %} {% if image %}
                         <img src="{{ image.getUrl() }}" alt="{{ image.alt }}"/>
                         {% endif %}
-                    </div> #}
+                    </div>
                 </div>
             </div>
         </div> 
