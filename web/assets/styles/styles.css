@@ -1766,10 +1766,6 @@ header .logo img {
 header .logo .bttn {
   margin-top: 0;
 }
-header .call {
-  display: flex;
-  align-items: center;
-}
 header .call .freecall {
   color: #fff;
   display: flex;
@@ -1782,12 +1778,20 @@ header .call .freecall:hover {
   color: #2cdcac;
 }
 header .call .bttn {
-  margin-left: 2em;
+  display: none;
 }
 @media (min-width: 992px) {
   header {
     margin-bottom: 0;
     position: fixed;
+  }
+  header .call {
+    display: flex;
+    align-items: center;
+  }
+  header .call .bttn {
+    display: block;
+    margin-left: 2em;
   }
   header .logo {
     padding: 10px 1em;

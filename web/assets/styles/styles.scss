@@ -1928,8 +1928,7 @@ header{
       }
     }
     .call{
-        display: flex;
-        align-items: center;
+
         .freecall{
             color:$white;
             display: flex;
@@ -1942,13 +1941,22 @@ header{
             }
         }
         .bttn{
-            margin-left: $base-font-size*2;
+            display: none;
         }
+
 
     }
     @media (min-width:992px){
       margin-bottom: 0;
       position: fixed;
+      .call{
+        display: flex;
+        align-items: center;
+        .bttn{
+            display: block;
+            margin-left: $base-font-size*2;
+        }
+      }
       .logo{
         padding:10px $base-font-size;
       }

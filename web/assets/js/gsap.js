@@ -15,36 +15,36 @@ document.addEventListener('DOMContentLoaded', function () {
 
   let sections = gsap.utils.toArray('.panel')
 
-  //   function updateAnimation(matchMedia) {
-  //     gsap.to(sections, {
-  //       xPercent: matchMedia.matches ? -100 * (sections.length - 1) : -100 * (sections.length - 0.5),
-  //       ease: 'none',
-  //       scrollTrigger: {
-  //         trigger: '.container',
-  //         start: matchMedia.matches ? 'top top+=100' : 'top top+=0', // Example adjustment based on media query
-  //         pin: true,
-  //         scrub: 1,
-  //         snap: false,
+  function updateAnimation(matchMedia) {
+    gsap.to(sections, {
+      xPercent: matchMedia.matches ? -100 * (sections.length - 1) : -100 * (sections.length - 0.5),
+      ease: 'none',
+      scrollTrigger: {
+        trigger: '.container',
+        start: matchMedia.matches ? 'top top+=100' : 'top top+=0', // Example adjustment based on media query
+        pin: true,
+        scrub: 1,
+        snap: false,
 
-  //         end: () => '+=' + document.querySelector('.container').offsetWidth,
-  //         // markers: {
-  //         //   startColor: 'green',
-  //         // },
-  //       },
-  //     })
-  //   }
+        end: () => '+=' + document.querySelector('.container').offsetWidth,
+        // markers: {
+        //   startColor: 'green',
+        // },
+      },
+    })
+  }
 
-  //   // Create MediaQueryList object
-  //   let mql = window.matchMedia('(min-width: 1024px)')
+  // Create MediaQueryList object
+  let mql = window.matchMedia('(min-width: 1024px)')
 
-  //   // Initial check
-  //   updateAnimation(mql)
+  // Initial check
+  updateAnimation(mql)
 
-  //   // Add listener for changes
-  //   mql.addEventListener('change', (e) => updateAnimation(e))
+  // Add listener for changes
+  mql.addEventListener('change', (e) => updateAnimation(e))
 
-  //   window.addEventListener('resize', function () {
-  //     updateAnimation(mql)
-  //     ScrollTrigger.refresh()
-  //   })
+  window.addEventListener('resize', function () {
+    updateAnimation(mql)
+    ScrollTrigger.refresh()
+  })
 })
