@@ -16,12 +16,10 @@ document.addEventListener('DOMContentLoaded', function () {
 
 gsap.registerPlugin(ScrollTrigger)
 
-// function startPoint() {
-//   return window.innerWidth <= 991 ? 'header' : 'header'
-// }
-// var offset = $(startPoint()).height()
-
-var offset = $('header').height()
+function startPoint() {
+  return window.innerWidth <= 991 ? '.logo' : 'header'
+}
+var offset = $(startPoint()).outerHeight(true)
 
 let sections = gsap.utils.toArray('.panel')
 gsap.to(sections, {
