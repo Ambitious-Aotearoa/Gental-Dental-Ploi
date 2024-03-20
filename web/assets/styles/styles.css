@@ -2881,9 +2881,6 @@ section {
 .container .panel .half .text-list ul li a:hover {
   color: #2cdcac;
 }
-.container .panel.last {
-  background-color: green;
-}
 @media (min-width: 48em) {
   .container .panel .half {
     font-size: 1.2em;
