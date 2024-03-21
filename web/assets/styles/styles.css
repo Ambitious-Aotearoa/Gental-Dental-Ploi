@@ -29,6 +29,7 @@ body {
   font-weight: 400;
   font-size: 1em;
   line-height: 1.57;
+  opacity: 1;
 }
 @media (min-width: 126em) {
   body {
@@ -36,14 +37,22 @@ body {
   }
 }
 
+.body-wrapper {
+  transition-property: all;
+  transition-duration: 0.2s;
+  transition-timing-function: ease-in;
+}
+.body-wrapper.functionClass {
+  transition-property: all;
+  transition-duration: 0.2s;
+  transition-timing-function: ease-in;
+  position: relative;
+  filter: brightness(0.5);
+}
+
 ::-webkit-scrollbar {
   width: 0; /* Remove scrollbar space */
   background: transparent; /* Optional: just make scrollbar invisible */
-}
-
-.overflow-wrapper {
-  overflow-x: hidden;
-  overflow-y: hidden;
 }
 
 a {
@@ -1971,10 +1980,7 @@ nav .topLevel .viewWrapper, nav .topLevel:hover .secondLevel .viewWrapper {
   nav .topLevel > div .secondLevel {
     z-index: 1;
     margin-top: 0;
-    background-color: rgba(0, 0, 0, 0.75);
     position: absolute;
-    width: 100vw;
-    height: calc(100vh - 130px);
     left: 0px;
     opacity: 0;
     transform-origin: 0 0;
@@ -2013,6 +2019,10 @@ nav .topLevel .viewWrapper, nav .topLevel:hover .secondLevel .viewWrapper {
   }
   nav .topLevel .blog-style .firstnav li {
     width: 25vw;
+  }
+  nav .topLevel .dropdown:last-of-type .secondLevel {
+    left: unset;
+    right: 0;
   }
   nav .topLevel .dropdown:last-of-type p {
     justify-content: right;
@@ -2683,18 +2693,21 @@ section {
   border-top-right-radius: 10px;
 }
 .r-tabs .r-tabs-tab:hover,
-.r-tabs .r-tabs-state-active {
+.r-tabs .r-tabs-accordion-title.r-tabs-state-active,
+.r-tabs li.r-tabs-state-active {
   transition-property: all;
   transition-duration: 0.2s;
   transition-timing-function: ease-in;
   background-color: #233876;
 }
 .r-tabs .r-tabs-tab:hover a:not(.bttn a),
-.r-tabs .r-tabs-state-active a:not(.bttn a) {
+.r-tabs .r-tabs-accordion-title.r-tabs-state-active a:not(.bttn a),
+.r-tabs li.r-tabs-state-active a:not(.bttn a) {
   color: #D1D5DB;
 }
 .r-tabs .r-tabs-tab:hover a:not(.bttn a) svg,
-.r-tabs .r-tabs-state-active a:not(.bttn a) svg {
+.r-tabs .r-tabs-accordion-title.r-tabs-state-active a:not(.bttn a) svg,
+.r-tabs li.r-tabs-state-active a:not(.bttn a) svg {
   transition-property: all;
   transition-duration: 0.2s;
   transition-timing-function: ease-in;
@@ -2741,7 +2754,11 @@ section {
   padding-right: 2em;
 }
 .r-tabs .form-wrap {
-  padding: 2em;
+  padding: 2.5em;
+}
+.r-tabs .border {
+  border-left: 1px solid #D1D5DB;
+  border-right: 1px solid #D1D5DB;
 }
 @media (min-width: 48em) {
   .r-tabs .contact-wrap .flex-wrap,
@@ -2798,7 +2815,7 @@ section {
     flex: unset;
   }
   .r-tabs .contact-pad {
-    padding: 2.5em;
+    padding: 3em 3.5em;
   }
   .r-tabs .location-wrap .bttn,
   .r-tabs .address-wrap .bttn {
@@ -2822,6 +2839,7 @@ section {
   }
   .r-tabs .form-wrap {
     flex-basis: 60%;
+    padding: 3em 2.5em;
   }
 }
 
@@ -2831,6 +2849,12 @@ section {
   }
   .r-tabs .r-tabs-accordion-title {
     display: none;
+  }
+  .border {
+    border-bottom: 1px solid #D1D5DB;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    overflow: hidden;
   }
 }
 

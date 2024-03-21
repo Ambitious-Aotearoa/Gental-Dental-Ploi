@@ -24,7 +24,7 @@ function navigation() {
   $('.topLevel div').click(function (e) {
     e.stopPropagation()
     $(this).find('.viewWrapper').toggle()
-    if (window.innerWidth <= 600) {
+    if (window.innerWidth <= 992) {
       if ($(this).find('.viewWrapper').is(':visible')) {
         $(this).find('i').css('transform', 'rotate(180deg)')
       } else {
@@ -32,6 +32,19 @@ function navigation() {
       }
     }
   })
+
+  $('.dropdown').hover(
+    function () {
+      $('html, body').css('overscroll-behavior', 'none')
+      $('body').css('overflow-y', 'hidden')
+      $('.body-wrapper').addClass('functionClass')
+    },
+    function () {
+      $('html, body').css('overscroll-behavior', 'auto')
+      $('body').css('overflow-y', 'unset')
+      $('.body-wrapper').removeClass('functionClass')
+    }
+  )
 
   /////Close hamburger menu and ul toggles when clicking outside on mobile devices
   $(document).click(function (event) {

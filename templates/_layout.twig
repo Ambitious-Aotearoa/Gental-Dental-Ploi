@@ -16,9 +16,10 @@
   
 <body {{ attr(bodyAttributes ?? {}) }}>
 {% include '_partials/nav.twig' %}
-  {% block content %}
-  {% endblock %}
-
+    <div class="body-wrapper">
+    {% block content %}
+    {% endblock %}
+    </div>
   {% include '_partials/footer.twig' %}
   
   {% block scripts %}
