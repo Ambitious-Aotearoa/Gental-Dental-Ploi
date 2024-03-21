@@ -3,11 +3,7 @@
 {% set docTitle = entry.title %} 
 {% set metaDesc = entry.metaDescription %}
 {% set page = craft.entries().section('contactUs').all() %}
-{% block head %} 
-  {{ parent() }}
-      <link media="(min-width: 1000px)" href="https://code.jquery.com/ui/1.11.4/themes/smoothness/jquery-ui.css" rel="stylesheet"/>
-      <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css"/>
-{% endblock %}
+
 
 {% block content %} 
 {% for entry in page %} 
@@ -62,7 +58,7 @@
         </div>        
         {% endif %}
 
-    {% include '_partials/_services/contact-tabs-contact' %}
+    {% include '_partials/_services/contact-tabs.twig' %} 
 
 
 
@@ -76,6 +72,7 @@
 
 {% block scripts %}
   {{ parent() }}
-  <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.js"></script>
-  <script  type="module" src="/assets/js/tabs.js"></script>
+    <script src="/assets/js/jquery-2.1.0.min.js"></script>
+    <script src="/assets/js/jquery.responsiveTabs.js" type="text/javascript"></script>
+    <script src="/assets/js/jquery.tabs.js"></script>
 {% endblock %}

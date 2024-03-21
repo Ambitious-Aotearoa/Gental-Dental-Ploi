@@ -2751,379 +2751,6 @@ header{
 
 
 
-
-//contact tabs on  home and contact pages////
-//dont change tabs wrapper
-.tabs-wrapper{
-    position: relative;
-    &:after{
-        content: '';
-        width: 100%;
-        height:50px;
-        background-color: $accent-150;
-        position: absolute;
-        z-index: 0;
-        top:0;
-        left:0;
-    }
-
-    .ui-state-default, .ui-widget-content .ui-state-default, .ui-widget-header .ui-state-default, .ui-button, html .ui-button.ui-state-disabled:hover, html .ui-button.ui-state-disabled:active{
-        border-width: 0;
-    }
-
-    #tabs{
-        width:90%;
-        margin: 0 auto;
-        border-width:0;
-        position: relative;
-        z-index: 1;
-        padding: 0;
-
-        border-top-left-radius:10px;
-        border-top-right-radius:10px;
-        overflow:hidden;
-
-        &.ui-widget {
-        font-family: $body-font;
-        font-size: $base-font-size;
-        }
-        .tab-content-wrap .tab-content{
-            padding:0;
-        }
-        .tab-nav{
-            border:0;
-            *{
-                border:0;
-            }
-        }
-    
-        ul{
-        padding:0;
-        border-width: 0;
-        background:$accent-300;
-        border-radius:0;
-        border-top-left-radius: 10px;
-        border-top-right-radius: 10px;
-        overflow: hidden;
-        }
-    
-        //listItem are the tab headers
-        .listItem{
-            *{
-                border:0;
-            }
-            @include transition;
-            background: $accent-300;
-            font-family: $header-font;
-            border-top-left-radius: 0px;
-            border-top-right-radius: 0px;
-            display: flex;
-            margin:0;
-            a{
-                width:100%;
-                display: flex;
-                align-items: center;
-                line-height:1.8;
-                padding: 10px;
-                color:$accent-900;
-                font-size:$base-font-size*1.2;
-            }
-            svg{
-                width: $base-font-size*1.5;
-                margin-right:$base-font-size;
-                fill:$accent-900;
-            }
-        
-            &:hover,
-            &.ui-state-active{
-                @include transition;
-                background: $accent-900;
-                a{
-                color:$white;
-                }
-                svg{
-                @include transition;
-                fill:#6EC1E4;
-                }
-            }
-        }
-
-        .tab-content-wrap{
-            p.title{
-                text-transform: uppercase;
-                color:$accent-500;
-            }
-            h2{
-                margin-bottom: $base-font-size;
-            }
-            p:not(.title, .bttn p){
-                margin-bottom: $base-font-size*.5;
-            }
-        }
-    
-        @media #{$mq-medium}{
-            background-color: $white;
-            border-top-left-radius: 0px;
-            border-top-right-radius: 0px;
-            width: 100%;
-            .tab-content-wrap,
-            .tab-nav{
-                padding:0 5%;
-            }
-    
-            .tab-nav{
-                ul{
-                display: flex;
-                    .listItem{
-                        width:100%;
-                        &:hover,
-                        &.ui-state-active{
-
-                            border-top-left-radius: 10px !important;
-                            border-top-right-radius: 10px;
-
-                        }
-                    }
-                }
-            }
-        }
-    }
-
-    .google-maps {
-        position: relative;
-        padding-bottom: 55%;
-        height: 100%;
-        overflow: hidden;
-    }
-
-    .google-maps iframe {
-        position: absolute;
-        top: 0;
-        left: 0;
-        width: 100% !important;
-        height: 100% !important;
-    }
-
-    @media (min-width:1300px){
-        .google-maps{
-            margin-top:0;
-        }
-    }
-}
-
-
-
-//sepcific tabs home and services styles
-.services,
-.home{
-    #tabs{
-        background-color: $accent-150;
-        .flex-wrap{
-            padding:20px;
-            .bttn{
-                margin:20px 0;
-            }
-            .location{
-                .bttn a{
-                    background-color:$accent-800;
-                    svg{
-                        fill:$light-font-color;
-                    }
-                    p{
-                        color: $light-font-color;
-                    }
-                }
-            }
-        }
-
-        @media #{$mq-small}{
-            .flex-wrap{
-                padding:$md;
-                .contact-wrapper-home{
-                    display: flex;
-                    flex-direction:row;
-                    .hours{
-                        flex-basis:65%;
-                    }
-                    .location{
-                        margin-top:0;
-                        display: flex;
-                        flex-direction: column;
-                        justify-content: space-between;
-                    }
-                }
-            }
-        }
-
-        @media #{$mq-medium}{
-            background-color: $white;
-            .flex-wrap.bg-900{
-                border-bottom-left-radius: 10px;
-                border-bottom-right-radius: 10px;
-                margin-bottom: $base;
-            }
-            .flex-wrap{
-                flex-direction:row;
-                .contact-wrapper-home{
-                    flex-direction:column;
-                }
-            }
-        }
-
-        @media #{$mq-large}{
-            .flex-wrap{
-                .contact-wrapper-home{
-                    flex-direction:row;
-                }
-            }
-        }
-        @media #{$mq-figma}{
-            .flex-wrap{
-                .contact-wrapper-home{
-                    .hours{
-                        flex-basis:content;
-                        margin-right:$md;
-                    }
-                }
-            }
-        }
-    }
-}
-
-
-//sepcific tabs contact styles
-.contact-us{
-
-    //top section
-    .flex-wrap.bg-900{
-        padding: 20px;
-        .bttn{
-            margin-top:20px;
-        }
-        .title{
-            margin-top:40px;
-        }
-    }
-
-    .bottom-tab.flex-wrap{
-        flex-direction: column-reverse;
-        .form{
-            padding: 20px;
-        }
-    } 
-
-    @media #{$mq-small}{
-        .flex-wrap.bg-900{
-            flex-direction: row;
-            flex-wrap: wrap;
-            .dark:first-of-type{
-                flex-basis:100%;
-            }
-            .dark:not(:first-of-type){
-                flex-basis:50%;
-            }
-        }
-        .bottom-tab.flex-wrap .form-layout.flex-wrap{
-            flex-direction: row;
-        }
-    }
-
-    @media #{$mq-medium}{
-        .flex-wrap.bg-900{
-            padding: $md;
-            .title{
-                margin-top:0px;
-            }
-            .dark:first-of-type{
-                flex-basis:33.333%;
-            }
-            .dark:not(:first-of-type){
-                flex-basis:33.333%;
-            }
-        }
-
-        .bottom-tab.flex-wrap{
-            flex-direction: row;
-            margin-bottom: $base;
-            border: 1px solid $light-grey;
-            border-top-width: 0;
-            border-bottom-right-radius: 20px;
-            border-bottom-left-radius: 20px;
-            overflow: hidden;
-            .form{
-                padding: $md;
-
-            }
-            .form-layout.flex-wrap{
-                flex-direction: column;
-            }
-        } 
-    }
-
-    @media #{$mq-large}{
-        .flex-wrap.bg-900{
-            padding: $md;
-            flex-wrap: nowrap;
-            .title{
-                margin-top:0px;
-            }
-            .dark:first-of-type{
-                flex-basis:45%;
-            }
-            .dark:not(:first-of-type){
-                flex-basis:content;
-                padding-left:$md;
-            }
-        }
-
-        .bottom-tab.flex-wrap {
-            .form-layout.flex-wrap{
-                flex-direction: row;
-
-            }
-            .maps{
-                flex-basis:40%;
-            }
-            .form{
-                flex-basis:60%;
-            }
-        }
-    }
-
-
-
-
-
-.tabs-wrapper:after,
-.bg-150.tab-nav{
-  background-color:$accent-800;
-}
-
-}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 //////// home horizontal slider  gsap page
 section{
     overflow-x: hidden;
@@ -3208,4 +2835,302 @@ section{
 
 
 
+
+
+
+
+
+
+
+
+////*********New tabs**************///////
+.tabs-wrapper{
+    position: relative;
+    padding: 0 $md;
+    &:after{
+        content: '';
+        width: 100%;
+        height:57px;
+
+        position: absolute;
+        z-index: 0;
+        top:0;
+        left:0;
+    }
+}
+
+.contact-us .tabs-wrapper{
+    &:after{
+        background-color:$accent-800;
+    } 
+}
+.services .tabs-wrapper,
+.home .tabs-wrapper{
+    &:after{
+        background-color:$accent-150;
+    }
+}
+
+.r-tabs{
+    position: relative;
+    z-index: 2;
+
+    /* Accordion responsive breakpoint */
+    .r-tabs-nav {
+        display: none;
+    }
+
+    .r-tabs-accordion-title {
+        display: block;
+    }
+
+    .r-tabs-panel {
+        display: none;
+    }
+    /* Accordion responsive breakpoint */
+
+    .tabs-pad{
+        padding: $base-font-size*2;
+        .hours-wrap,
+        .address-wrap{
+            flex:1;
+        }
+    }
+
+    .r-tabs-tab,
+    .r-tabs-accordion-title {
+        background-color: $accent-300;
+        padding: $base-font-size;
+        width: 100%;
+        @include transition;
+        a{
+            @include transition;
+            display: flex;
+            color:$accent-900;
+            font-family: $header-font;
+            svg{
+                width: $base-font-size*1.5;
+                margin-right:$base-font-size;
+                fill:$accent-900;
+            }
+           }
+    }
+
+    .r-tabs-nav {
+        margin: 0;
+        padding: 0;
+        border-top-left-radius: 10px;
+        border-top-right-radius: 10px;
+        background-color: $accent-300;
+        @include transition;
+        overflow: hidden;
+        .r-tabs-tab:hover,
+        .r-tabs-state-active{
+            @include transition;
+            border-top-left-radius: 10px;
+            border-top-right-radius: 10px;
+            overflow: hidden;
+            
+        }
+    }
+
+    .r-tabs-accordion-title:first-of-type{
+        border-top-left-radius: 10px;
+        border-top-right-radius: 10px;
+    }
+
+
+    .r-tabs-tab:hover,
+   .r-tabs-state-active{
+    @include transition;
+        background-color: $accent-900;
+        a:not(.bttn a){
+            color: $light-font-color;
+            svg{
+                @include transition;
+                fill:#6EC1E4;
+                }
+        }
+   }
+
+
+   
+   p.title{
+        text-transform: uppercase;
+        color:$accent-500;
+    }
+    h2{
+        margin-bottom: $base-font-size;
+    }
+    p:not(.title, .bttn p){
+        margin-bottom: $base-font-size*.5;
+    }
+    .contact-pad{
+        p.title{
+            margin-top:$base-font-size*2;
+        }
+    }
+    .bttn{
+        margin-top:20px;
+        margin-bottom: 40px;
+        a{
+            p{
+                font-family: $header-font;
+                font-size: $base-font-size*1.2;
+            }
+        }
+    }
+
+    .google-maps {
+        position: relative;
+        padding-bottom: 55%;
+        height: 100%;
+        overflow: hidden;
+        iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100% !important;
+            height: 100% !important;
+        }
+    }
+
+
+    .address-wrap{
+        .bttn{
+            margin-bottom: 0;
+        }
+    }
+
+    .location-wrap{
+        padding-right: $base-font-size*2;
+
+    }
+
+    .form-wrap{
+        padding:$base-font-size*2;
+    }
+
+
+    @media #{$mq-small}{
+        .contact-wrap,
+        .location-wrap{
+            .flex-wrap{
+                flex-direction: row;
+            }
+        }
+
+        .contact-wrap{
+            .flex-wrap{
+                div{
+                    flex:1;
+                }
+            }
+        }
+
+        .address-wrap{
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            .bttn{
+                a{
+                    background-color: $accent-700;
+                    p{
+                        color:$white
+                    }
+                    svg{
+                        fill: $white;
+                    }
+                }
+                margin-bottom: 40px;
+            }
+        }
+        .hours-wrap{
+            margin-right: $base;
+        }
+          
+    }
+
+    @media #{$mq-medium}{
+        .location-wrap{ 
+            .flex-wrap{
+                flex-direction:column;
+            }
+        }
+        .address-wrap{
+            .bttn{
+                margin-bottom: 0;
+            }
+        }
+        .contact-wrap{
+            .flex-wrap{
+                padding-left:$base-font-size*2;
+                > div:first-of-type{
+                    margin-right:$base-font-size*1.2;
+                }
+            }
+        }
+        .contact-pad{
+            p.title{
+                margin-top:0;
+            }
+        }
+    }
+
+
+
+    @media #{$mq-large}{
+        .tabs-pad{
+            padding: $base-font-size*2;
+            .hours-wrap,
+            .address-wrap{
+                flex:unset;
+            }
+        }
+        .contact-pad{
+            padding: $base-font-size*2.5; 
+        }
+
+        .location-wrap,
+        .address-wrap{
+            .bttn{
+                margin-top: $base-font-size*2.5;
+                margin-bottom: $base-font-size*1.5;
+            }
+        }
+        .location-wrap{
+            padding:$base-font-size*2;
+            .flex-wrap{
+                flex-direction:row;
+                
+            }
+        }
+
+        .heading-wrap{
+            width: 40%;
+        }
+        .contact-wrap{
+            width: 60%;;
+        }
+
+        .map-wrap{
+            flex-basis: 40%;
+        }
+        .form-wrap{
+            flex-basis: 60%;
+        }
+        
+    }
+
+}
+
+
+@media only screen and (min-width: 900px) {
+    .r-tabs .r-tabs-nav {
+        display: flex;
+    }
+    .r-tabs .r-tabs-accordion-title {
+        display: none;
+    }
+}
 
