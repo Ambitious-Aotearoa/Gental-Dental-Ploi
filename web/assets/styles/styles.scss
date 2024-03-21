@@ -50,7 +50,8 @@ body {
     &.functionClass{
         @include transition;
         position: relative;
-        filter: brightness(.5);
+        filter: brightness(.8) grayscale(.3) opacity(.5) saturate(.9);
+        
 
     }
 }
