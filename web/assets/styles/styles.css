@@ -1426,6 +1426,9 @@ h2.pad-t {
 .payments .style-one .intro {
   margin-bottom: 1em;
 }
+.payments .style-three h2 {
+  white-space: nowrap;
+}
 .payments .style-six .text-style-one img {
   max-width: 60%;
   margin-bottom: 2em;

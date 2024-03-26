@@ -10,43 +10,43 @@
     {% set bgImg = entry.styleOneBgImage.one() %}
     {% if bgImg %}
         <div class="dark bg-img-svg style-one pad-btm" style="background-image: url('{{ bgImg.getUrl() }}');">
-        <div class="pad-sides pad-top pad-btm text-center">
-            {% if entry.styleOneTitle %}
-                <h1>{{entry.styleOneTitle}}</h1>
-            {% endif %}
+            <div class="pad-sides pad-top pad-btm text-center">
+                {% if entry.styleOneTitle %}
+                    <h1>{{entry.styleOneTitle}}</h1>
+                {% endif %}
 
-            {% if entry.generalText %}
-                <div class="intro">
-                <p>{{entry.generalText}}</p>
-                </div>
-            {% endif %}
+                {% if entry.generalText %}
+                    <div class="intro">
+                    <p>{{entry.generalText}}</p>
+                    </div>
+                {% endif %}
 
-            {% if entry.styleOneText %}
-                {{entry.styleOneText}}
-            {% endif %} 
-        </div>
+                {% if entry.styleOneText %}
+                    {{entry.styleOneText}}
+                {% endif %} 
+            </div>
         </div>
     {% else %}
         <div class="dark bg-img-svg style-one pad-btm">
-        <div class="pad-sides pad-top pad-btm text-center">
-            {% if entry.styleOneTitle %}
-                <h1>{{entry.styleOneTitle}}</h1>
-            {% endif %}
+            <div class="pad-sides pad-top pad-btm text-center">
+                {% if entry.styleOneTitle %}
+                    <h1>{{entry.styleOneTitle}}</h1>
+                {% endif %}
 
-            {% if entry.generalText %}
-                <div class="intro">
-                <p>{{entry.generalText}}</p>
-                </div>
-            {% endif %}
+                {% if entry.generalText %}
+                    <div class="intro">
+                    <p>{{entry.generalText}}</p>
+                    </div>
+                {% endif %}
 
-            {% if entry.styleOneText %}
-                {{entry.styleOneText}}
-            {% endif %} 
-        </div>
+                {% if entry.styleOneText %}
+                    {{entry.styleOneText}}
+                {% endif %} 
+            </div>
         </div>    
     {% endif %}
 
-    <div class="flex-wrap bg-50  style-three {% block wrapper %}  {% endblock %}">
+    <div class="flex-wrap bg-800 dark  style-three">
       <div class="half pad-sides pad-btm  pad-top cont-align-end">
         {% if entry.styleThreeTitle %}
           <h2>{{entry.styleThreeTitle}}</h2>
@@ -81,116 +81,117 @@
       </div>
     </div>
 
-  <div class="bg-100 style-six pad-all">
-      {% set image = entry.styleSixImage.all() %}
-      <div class="align-items-center text-center pad-btm">
-        <div class="pad-top flex-wrap just-cont-center-row visual">
-
-          <div class="third img-style-one other">
-            {% if image|length >= 2 %}
-            <img src="{{ image[0].getUrl() }}" alt="{{ image[0].alt }}" />
+    <div class="style-two">
+        <div class="flex-it">
+        {% set bgImgTwo = entry.newBgImage.one() %}
+        {% if bgImgTwo %}
+        <div class="half pad-sides pad-top  bg-300 img-align-end bg-cover" style="background-image: url('{{ bgImgTwo.getUrl() }}');">
+            {% set imageTwo = entry.newMainImage.one() %}
+            {% if imageTwo %}
+            <img src="{{ imageTwo.getUrl() }}" alt="{{ imageTwo.alt}}">
             {% endif %}
-          </div>
+        </div>
+        {% else %}
+        <div class="half pad-sides pad-top  bg-300 img-align-end bg-cover">
+            {% set imageTwo = entry.newMainImage.one() %}
+            {% if imageTwo %}
+            <img src="{{ imageTwo.getUrl() }}" alt="{{ imageTwo.alt}}">
+            {% endif %}
+        </div>      
+        {% endif %}
 
-          <div class="text-style-one just-cont-center">
+        <div class="half pad-all bg-light-grey just-cont-center">
+            {% set logoImage = entry.styleOneImage.one() %}
+            {% if logoImage %}
+            <img src="{{ logoImage.getUrl() }}" alt="{{ logoImage.alt}}">
+            {% endif %}
+
+            {% if entry.newTitle %}
+            <h2>{{entry.newTitle}}</h2>
+            {% endif %}
+
             <div class="intro">
-              {% set imageTitle = entry.singleImage.one() %}
-              {% if imageTitle %}
-                <img src="{{ imageTitle.getUrl() }}" alt="{{ imageTitle.alt}}">
-              {% endif %}
-              
-              {% if entry.styleSixTextBold %}
-              {{ entry.styleSixTextBold }}
-              {% endif %}
+            {% if entry.newBoldText %}
+            <p> {{entry.newBoldText}}</p>
+            {% endif %}
             </div>
-            {% if entry.styleSixText %}
-            {{ entry.styleSixText }}
+            {% if entry.newParagraph %}
+            <p>{{entry.newParagraph}}</p> 
+            {% endif %}
+
+            <div class="bttn">
+            {% set url = entry.newUrl.one() %}
+            {% if url %}
+                <a href="{{ url.getUrl() }}" >
+                <p>{% if entry.newButtonTitle %}{{entry.newButtonTitle}}{% endif %} </p>
+                {% include '_partials/arrow.twig' %}
+                </a>
             {% endif %} 
-            
-        {% embed '_partials/button.twig' %} 
-            {% block url %}
-            {% if entry.urlLink %}
-                  {{entry.urlLink}}
-              {% endif %} 
-            {% endblock %} 
-            {% block title %} 
-                {% if entry.generalTitle %}
-                  {{entry.generalTitle}}
-              {% endif %} 
-             {% endblock %} 
-        {% endembed %}
-          </div>
-
-          <div class="third img-style-two other just-cont-between">
-            <div>
-              {% if image|length >= 2 %}
-              <img src="{{ image[1].getUrl() }}" alt="{{ image[1].alt }}" />
-              {% endif %}
             </div>
-            <div>
-              {% if image|length >= 2 %}
-              <img src="{{ image[2].getUrl() }}" alt="{{ image[2].alt }}" />
-              {% endif %}
-            </div>
-          </div>
+        </div>
         </div>
     </div>
 
-      {% set image2 = entry.commonImageOne.one() %} 
-      {% if image2 %}
-      <img class="image-color" src="{{ image2.getUrl() }}" alt="{{ image2.alt }}" />
-      {% endif %}
-  </div>
-  
+    <div class="bg-100 style-six pad-all">
+        {% set image = entry.styleSixImage.all() %}
+        <div class="align-items-center text-center pad-btm">
+            <div class="pad-top flex-wrap just-cont-center-row visual">
 
+            <div class="third img-style-one other">
+                {% if image|length >= 2 %}
+                <img src="{{ image[0].getUrl() }}" alt="{{ image[0].alt }}" />
+                {% endif %}
+            </div>
 
+            <div class="text-style-one just-cont-center">
+                <div class="intro">
+                {% set imageTitle = entry.singleImage.one() %}
+                {% if imageTitle %}
+                    <img src="{{ imageTitle.getUrl() }}" alt="{{ imageTitle.alt}}">
+                {% endif %}
+                
+                {% if entry.styleSixTextBold %}
+                {{ entry.styleSixTextBold }}
+                {% endif %}
+                </div>
+                {% if entry.styleSixText %}
+                {{ entry.styleSixText }}
+                {% endif %} 
+                
+            {% embed '_partials/button.twig' %} 
+                {% block url %}
+                {% if entry.urlLink %}
+                    {{entry.urlLink}}
+                {% endif %} 
+                {% endblock %} 
+                {% block title %} 
+                    {% if entry.generalTitle %}
+                    {{entry.generalTitle}}
+                {% endif %} 
+                {% endblock %} 
+            {% endembed %}
+            </div>
 
-  <div class="style-two">
-    <div class="flex-it">
-      {% set bgImgTwo = entry.newBgImage.one() %}
-      {% if bgImgTwo %}
-      <div class="half pad-sides pad-top  bg-300 img-align-end bg-cover" style="background-image: url('{{ bgImgTwo.getUrl() }}');">
-        {% set imageTwo = entry.newMainImage.one() %}
-        {% if imageTwo %}
-          <img src="{{ imageTwo.getUrl() }}" alt="{{ imageTwo.alt}}">
-        {% endif %}
-      </div>
-      {% else %}
-      <div class="half pad-sides pad-top  bg-300 img-align-end bg-cover">
-        {% set imageTwo = entry.newMainImage.one() %}
-        {% if imageTwo %}
-          <img src="{{ imageTwo.getUrl() }}" alt="{{ imageTwo.alt}}">
-        {% endif %}
-      </div>      
-      {% endif %}
-
-      <div class="half pad-all bg-light-grey just-cont-center">
-        {% if entry.newTitle %}
-          <h2>{{entry.newTitle}}</h2>
-        {% endif %}
-
-        <div class="intro">
-          {% if entry.newBoldText %}
-           <p> {{entry.newBoldText}}</p>
-          {% endif %}
+            <div class="third img-style-two other just-cont-between">
+                <div>
+                {% if image|length >= 2 %}
+                <img src="{{ image[1].getUrl() }}" alt="{{ image[1].alt }}" />
+                {% endif %}
+                </div>
+                <div>
+                {% if image|length >= 2 %}
+                <img src="{{ image[2].getUrl() }}" alt="{{ image[2].alt }}" />
+                {% endif %}
+                </div>
+            </div>
+            </div>
         </div>
-        {% if entry.newParagraph %}
-         <p>{{entry.newParagraph}}</p> 
-        {% endif %}
 
-        <div class="bttn">
-          {% set url = entry.newUrl.one() %}
-          {% if url %}
-            <a href="{{ url.getUrl() }}" >
-            <p>{% if entry.newButtonTitle %}{{entry.newButtonTitle}}{% endif %} </p>
-            {% include '_partials/arrow.twig' %}
-            </a>
-          {% endif %} 
-        </div>
-      </div>
+        {% set image2 = entry.commonImageOne.one() %} 
+        {% if image2 %}
+        <img class="image-color" src="{{ image2.getUrl() }}" alt="{{ image2.alt }}" />
+        {% endif %}
     </div>
-  </div>
-
 
   {% endfor %}
 {% endblock %}

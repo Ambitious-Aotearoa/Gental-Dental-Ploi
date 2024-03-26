@@ -1533,16 +1533,18 @@ h2.pad-t{
   
   
   .payments{
-  .style-one{
-    position: relative;
-    background-size: cover;
-    background-position: 50% 80%;
-    .intro{
-      margin-bottom:$base-font-size;
+    .style-one{
+        position: relative;
+        background-size: cover;
+        background-position: 50% 80%;
+        .intro{
+        margin-bottom:$base-font-size;
+        }
     }
-  
-  
-  }
+
+    .style-three h2{
+        white-space: nowrap;
+      }
 
     .style-six{
       .text-style-one{
