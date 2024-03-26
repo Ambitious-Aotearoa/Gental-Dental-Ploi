@@ -101,7 +101,7 @@
         {% endif %}
 
         <div class="half pad-all bg-light-grey just-cont-center">
-            {% set logoImage = entry.singleImage.one() %}
+            {% set logoImage = entry.styleOneImage.one() %}
             {% if logoImage %}
             <img src="{{ logoImage.getUrl() }}" alt="{{ logoImage.alt}}">
             {% endif %}
