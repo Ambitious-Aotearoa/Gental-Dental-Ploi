@@ -132,7 +132,7 @@
         </div>
     </div>
 
-    <div class="bg-100 style-six pad-all">
+    <div class="bg-150 style-six pad-all">
         {% set image = entry.styleSixImage.all() %}
         <div class="align-items-center text-center pad-btm">
             <div class="pad-top flex-wrap just-cont-center-row visual">
@@ -193,5 +193,14 @@
         {% endif %}
     </div>
 
+    {% include '_partials/_services/payments-tabs.twig' %}
+
   {% endfor %}
+{% endblock %}
+
+{% block scripts %}
+  {{ parent() }}
+    <script src="/assets/js/jquery-2.1.0.min.js"></script>
+    <script src="/assets/js/jquery.responsiveTabs.js" type="text/javascript"></script>
+    <script src="/assets/js/jquery.tabs.js"></script>
 {% endblock %}
