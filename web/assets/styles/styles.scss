@@ -51,8 +51,11 @@ body {
         @include transition;
         position: relative;
         filter: brightness(.8) grayscale(.3) opacity(.5) saturate(.9);
-        
+    }
+    padding-top:100px;
 
+    @media #{$mq-medium}{
+        padding-top: 130px;
     }
 }
 
@@ -535,19 +538,19 @@ h2.pad-t{
 
     }
 }
-@media (min-width:600px) and (max-width:1023px){
-    .slider-hero{
-        .swiper-slide.flex-wrap{
-            padding-top:120px;
-        }
-    }  
-}
+// @media (min-width:600px) and (max-width:1023px){
+//     .slider-hero{
+//         .swiper-slide.flex-wrap{
+//             padding-top:120px;
+//         }
+//     }  
+// }
 @media #{$mq-medium}{
-    .slider-hero{
-        .swiper-slide.flex-wrap{
-            padding-top:calc($base + $md);
-        }
-    }
+    // .slider-hero{
+    //     .swiper-slide.flex-wrap{
+    //         padding-top:calc($base + $md);
+    //     }
+    // }
     .hero-slider-wrap{
         .half.img-align-end{
             img{
@@ -1577,52 +1580,6 @@ h2.pad-t{
   }
 
 
-  .what-to-expect{
-    
-    .style-one{
-        padding-top:0;
-        @media (min-width:600px){
-            padding-top:calc($base + 16vw);
-          }
-        @media #{$mq-medium}{
-          padding-top:$base;
-          .half.just-cont-between{
-            padding-top:calc($base + 9vw);
-          }
-          .half.img-align-end{
-            padding-top:calc($base + 9vw);
-          }
-        }
-
-        @media #{$mq-large}{
-            padding-top:$base;
-            .half.just-cont-between{
-              padding-top:calc($base + 4vw);
-            }
-            .half.img-align-end{
-              padding-top:calc($base + 4vw);
-            }
-          }
-
-        @media #{$mq-large}{
-            padding-top:$base;
-            .half.just-cont-between{
-              padding-top:$base;
-            }
-            .half.img-align-end{
-              padding-top:$base;
-
-            }
-          }
-      }
-
-}
-
-// .patient-specials{
-//    .style-two{
-//     background-color: $accent-100;
-//    } 
-// }
   
   .thank-you,
   .four-o-four{
@@ -1863,6 +1820,7 @@ h2.pad-t{
       .otherBlogTitle{
         font-family: $header-font;
         font-size:$base-font-size*2;
+        line-height: 1em;
       }
   
       .otherBlogTitle{
@@ -2668,7 +2626,11 @@ header{
 }
 
 .contact-us{
+    .body-wrapper{
+        padding-top:0;
+    }
   .style-one{
+    padding-top:100px;
     background-color: $accent-800;
     background-size: 100%;
     background-position:50% 80%;
@@ -2692,21 +2654,28 @@ header{
       }
     }
   }
+  @media (min-width:992px){
+    .style-one{
+        padding-top:12vw;
+    }
+  }
+  @media (min-width:1600px){
+    .style-one{
+        padding-top:8vw;
+    }
+  }
 }
 
-.blog-entry .hero,
-.style-one{
-  padding-top:calc($base + $base);
-  @media (min-width:992px){
-    padding-top:calc($base + 16vw);
-  }
-  @media #{$mq-medium}{
-    padding-top:calc($base + 8vw);
-  }
-  @media #{$mq-figma}{
-    padding-top:calc($base + 3vw);
-  }
-}
+// .blog-entry .hero,
+// .style-one{
+
+//   @media #{$mq-medium}{
+//     padding-top:8vw;
+//   }
+//   @media #{$mq-figma}{
+//     padding-top:6vw;
+//   }
+// }
 
 .contact-form{
     margin-top:$base-font-size*2;
@@ -3001,7 +2970,16 @@ section{
 
     .address-wrap{
         .bttn{
-            margin-bottom: 0;
+            a{
+                background-color: $accent-700;
+                p{
+                    color:$white
+                }
+                svg{
+                    fill: $white;
+                }
+            }
+            margin-bottom: 40px;
         }
     }
 
@@ -3040,18 +3018,6 @@ section{
             display: flex;
             flex-direction: column;
             justify-content: space-between;
-            .bttn{
-                a{
-                    background-color: $accent-700;
-                    p{
-                        color:$white
-                    }
-                    svg{
-                        fill: $white;
-                    }
-                }
-                margin-bottom: 40px;
-            }
         }
         .hours-wrap{
             margin-right: $base;

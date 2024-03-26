@@ -5,11 +5,24 @@ $(document).ready(function () {
     startCollapsed: 'false',
     collapsible: 'accordion',
     setHash: true,
-    click: function (e, tab) {
-      $('.info').html('Tab <strong>' + tab.id + '</strong> clicked!')
-    },
-    activate: function (e, tab) {
-      $('.info').html('Tab <strong>' + tab.id + '</strong> activated!')
-    },
   })
+})
+
+$(function () {
+  // Check if there's a hash in the URL
+  var hash = window.location.hash
+  if (hash) {
+    var navHeight = $('.logo').height()
+    var topLevelHeight = $('.dropdown p').height()
+    var tabsOffset = 80
+    var offset = navHeight + topLevelHeight + tabsOffset
+
+    $('html, body').animate(
+      {
+        scrollTop: $(hash).offset().top - offset,
+      },
+      300
+    )
+    console.log(topLevelHeight)
+  }
 })
