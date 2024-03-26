@@ -185,7 +185,7 @@ fieldLayouts:
             elementCondition: null
             fieldUid: 5abd7d2b-1c00-4a9b-8e22-ee8fe0abf3c9 # Single Image
             instructions: null
-            label: null
+            label: 'Logo Image'
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
@@ -265,7 +265,7 @@ fieldLayouts:
             userCondition: null
             warning: null
             width: 100
-        name: 'Section Three'
+        name: 'Southern Cross Section'
         uid: 974bd4c4-7875-4b6c-8d8d-4cea952bb4a9
         userCondition: null
       -
@@ -355,7 +355,7 @@ fieldLayouts:
             userCondition: null
             warning: null
             width: 100
-        name: 'Section Four'
+        name: 'Afterpay section'
         uid: 30c7b8d5-b494-47da-a340-4c0f93a64e95
         userCondition: null
 handle: payments

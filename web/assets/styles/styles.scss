@@ -1554,6 +1554,11 @@ h2.pad-t{
         }
       }
     }
+
+    .style-two .half.bg-light-grey img{
+        width: 300px;
+        margin-bottom: $base-font-size;
+    }
   
     @media #{$mq-small}{
   
@@ -1572,6 +1577,10 @@ h2.pad-t{
           display: flex;
         }
       }
+
+      .style-two .half.bg-light-grey img{
+            width: 18vw;
+        }
     }
   
     .text-style-one.just-cont-center{
