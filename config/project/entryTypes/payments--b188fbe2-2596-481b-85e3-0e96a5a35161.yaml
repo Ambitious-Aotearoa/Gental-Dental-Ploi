@@ -183,13 +183,13 @@ fieldLayouts:
         elements:
           -
             elementCondition: null
-            fieldUid: 5abd7d2b-1c00-4a9b-8e22-ee8fe0abf3c9 # Single Image
+            fieldUid: 9f6531ad-88af-4137-99a6-15a7b7a9dd51 # Style One Image
             instructions: null
-            label: 'Logo Image'
+            label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
-            uid: faea35d3-11fa-48fd-9d18-f507716f4e51
+            uid: e71994eb-000f-4107-89e6-a35b62fc346f
             userCondition: null
             warning: null
             width: 100
@@ -271,6 +271,18 @@ fieldLayouts:
       -
         elementCondition: null
         elements:
+          -
+            elementCondition: null
+            fieldUid: 5abd7d2b-1c00-4a9b-8e22-ee8fe0abf3c9 # Single Image
+            instructions: null
+            label: 'Logo Image'
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: faea35d3-11fa-48fd-9d18-f507716f4e51
+            userCondition: null
+            warning: null
+            width: 100
           -
             elementCondition: null
             fieldUid: 7ca3f4e6-92ef-44d1-b6ef-74b955ada7eb # New Title

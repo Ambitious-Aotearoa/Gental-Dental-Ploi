@@ -1433,6 +1433,10 @@ h2.pad-t {
   max-width: 60%;
   margin-bottom: 2em;
 }
+.payments .style-two .half.bg-light-grey img {
+  width: 300px;
+  margin-bottom: 1em;
+}
 @media (min-width: 48em) {
   .payments .intro {
     margin-bottom: 1em;
@@ -1444,6 +1448,9 @@ h2.pad-t {
   }
   .payments .style-two .flex-it {
     display: flex;
+  }
+  .payments .style-two .half.bg-light-grey img {
+    width: 18vw;
   }
 }
 .payments .text-style-one.just-cont-center p:not(a p) {
