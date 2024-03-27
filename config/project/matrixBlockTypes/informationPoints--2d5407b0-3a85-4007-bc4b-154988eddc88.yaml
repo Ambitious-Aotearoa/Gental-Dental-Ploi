@@ -31,6 +31,18 @@ fieldLayouts:
             width: 100
           -
             elementCondition: null
+            fieldUid: 2aa602ce-6760-43c3-8223-67c448579f50 # Extra Note
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: cb474adc-c354-4ec8-9451-cc2e66d59951
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
             fieldUid: 69b08a5d-a056-4b38-8854-2ea86d542196 # Button Text
             instructions: null
             label: null
@@ -57,6 +69,26 @@ fieldLayouts:
         uid: 88325328-2ced-4dc3-ba1f-8deefbd8b98d
         userCondition: null
 fields:
+  2aa602ce-6760-43c3-8223-67c448579f50: # Extra Note
+    columnSuffix: ihybtzgd
+    contentColumnType: text
+    fieldGroup: null
+    handle: extraNote
+    instructions: null
+    name: 'Extra Note'
+    searchable: false
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: false
+      columnType: null
+      initialRows: 4
+      multiline: false
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
   42e7b171-d028-431d-a295-ae319b31d22c: # Service Price
     columnSuffix: kkslwely
     contentColumnType: text

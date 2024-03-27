@@ -21,16 +21,21 @@
                     {% if block.type == 'informationPoints' %}
                     
                             <div class="service-wrapper">
-                                <div class="intro">
-                                {% if block.serviceFeature %}
-                                    <p>{{block.serviceFeature}}</p>
-                                {% endif %}
-                                {% if block.servicePrice %}
-                                    <h2>{{block.servicePrice}}</h2>
-                                {% endif %}
+                                <div>
+                                    <div class="intro">
+                                    {% if block.serviceFeature %}
+                                        <p>{{block.serviceFeature}}</p>
+                                    {% endif %}
+                                    </div>
+
+                                    {% if block.servicePrice %}
+                                        <h2>{{block.servicePrice}}</h2>
+                                    {% endif %}
+                                    {% if block.extraNote %}
+                                        <p>{{block.extraNote}}</p>
+                                    {% endif %}
                                 </div>
-
-
+                               
                                 {% set buttonText = block.buttonText ?? 'Book Now' %}
                                 {% set buttonLink = block.buttonLink[0].url ?? '/contact-us' %}
                                 {% embed '_partials/button' %}
