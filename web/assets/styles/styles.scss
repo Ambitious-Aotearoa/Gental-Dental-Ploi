@@ -3130,28 +3130,52 @@ section{
 //payments page style
 
 .payments-tabs-style{
+
     .r-tabs-nav {
         justify-content: center;
-        border-top:1px solid $light-font-color;
-        border-bottom:1px solid $light-font-color;
-        li{
-            padding:$base-font-size*0.5 $base-font-size*2;
-            a{
-                display: block;
-                padding:$base-font-size*0.5 $base-font-size;
-                color: $base-font-color;
-                border-radius: $base-font-size*2;
-                @include transition;
-                p{
-                    margin-bottom: 0;
-                }
-                &:hover{
-                    color: $accent-900;
-                    background-color: $accent-300;
-                }
+        border-top:1px solid $accent-300;
+        border-bottom:1px solid $accent-300;
+        flex-wrap:wrap;
+
+    }
+    .r-tabs-accordion-title{
+        border-top:1px solid $accent-300;
+        display: flex;
+        justify-content: center; 
+
+       
+        &:last-of-type,
+        &.r-tabs-state-active{
+            border-bottom:1px solid $accent-300;
+        }
+    }
+
+
+    .r-tabs-accordion-title,
+    li{
+        padding:$base-font-size*0.5 $base-font-size*2;
+        a{
+            display: block;
+            padding:$base-font-size*0.5 $base-font-size;
+            color: $base-font-color;
+            border-radius: $base-font-size*2;
+            @include transition;
+            white-space: nowrap;
+            p{
+                margin-bottom: 0;
+            }
+            &:hover{
+                color: $accent-900;
+                background-color: $accent-300;
             }
         }
     }
+
+    .r-tabs-state-active a{
+        color: $accent-900;
+        background-color: $accent-300;
+    }
+
     .flex-wrap{
         padding:3vw;
     }
@@ -3162,10 +3186,16 @@ section{
         justify-content: space-between;
         width: 100%;
         padding: 0 3vw;
-
+        h2{
+            color: $accent-700;
+        }
         .intro{
             text-align: center;
             margin-top: 0;
+            color:$accent-900
+        }
+        .bttn a{
+            background-color: $base-accent-color;
         }
     }
 
@@ -3176,7 +3206,8 @@ section{
         }
         .service-wrapper{
             flex-basis: 50%;
-            border-right:1px solid $accent-200;
+            border-right:1px solid $accent-300;
+            &:nth-of-type(2n),
             &:last-of-type{
                 border-right-width: 0;
             }
@@ -3185,6 +3216,9 @@ section{
     @media #{$mq-medium}{
         .service-wrapper{
             flex-basis: 33.333%;
+            &:nth-of-type(2n){
+                border-right-width: 1px;
+            }
         }
     }
 }

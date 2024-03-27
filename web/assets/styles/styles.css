@@ -2813,13 +2813,24 @@ section {
 
 .payments-tabs-style .r-tabs-nav {
   justify-content: center;
-  border-top: 1px solid #D1D5DB;
-  border-bottom: 1px solid #D1D5DB;
+  border-top: 1px solid #a4cafe;
+  border-bottom: 1px solid #a4cafe;
+  flex-wrap: wrap;
 }
-.payments-tabs-style .r-tabs-nav li {
+.payments-tabs-style .r-tabs-accordion-title {
+  border-top: 1px solid #a4cafe;
+  display: flex;
+  justify-content: center;
+}
+.payments-tabs-style .r-tabs-accordion-title:last-of-type, .payments-tabs-style .r-tabs-accordion-title.r-tabs-state-active {
+  border-bottom: 1px solid #a4cafe;
+}
+.payments-tabs-style .r-tabs-accordion-title,
+.payments-tabs-style li {
   padding: 0.5em 2em;
 }
-.payments-tabs-style .r-tabs-nav li a {
+.payments-tabs-style .r-tabs-accordion-title a,
+.payments-tabs-style li a {
   display: block;
   padding: 0.5em 1em;
   color: #374151;
@@ -2827,11 +2838,18 @@ section {
   transition-property: all;
   transition-duration: 0.2s;
   transition-timing-function: ease-in;
+  white-space: nowrap;
 }
-.payments-tabs-style .r-tabs-nav li a p {
+.payments-tabs-style .r-tabs-accordion-title a p,
+.payments-tabs-style li a p {
   margin-bottom: 0;
 }
-.payments-tabs-style .r-tabs-nav li a:hover {
+.payments-tabs-style .r-tabs-accordion-title a:hover,
+.payments-tabs-style li a:hover {
+  color: #233876;
+  background-color: #a4cafe;
+}
+.payments-tabs-style .r-tabs-state-active a {
   color: #233876;
   background-color: #a4cafe;
 }
@@ -2846,9 +2864,16 @@ section {
   width: 100%;
   padding: 0 3vw;
 }
+.payments-tabs-style .service-wrapper h2 {
+  color: #1a56db;
+}
 .payments-tabs-style .service-wrapper .intro {
   text-align: center;
   margin-top: 0;
+  color: #233876;
+}
+.payments-tabs-style .service-wrapper .bttn a {
+  background-color: #2cdcac;
 }
 @media (min-width: 48em) {
   .payments-tabs-style .flex-wrap {
@@ -2857,15 +2882,18 @@ section {
   }
   .payments-tabs-style .service-wrapper {
     flex-basis: 50%;
-    border-right: 1px solid #C3DDFD;
+    border-right: 1px solid #a4cafe;
   }
-  .payments-tabs-style .service-wrapper:last-of-type {
+  .payments-tabs-style .service-wrapper:nth-of-type(2n), .payments-tabs-style .service-wrapper:last-of-type {
     border-right-width: 0;
   }
 }
 @media (min-width: 64em) {
   .payments-tabs-style .service-wrapper {
     flex-basis: 33.333%;
+  }
+  .payments-tabs-style .service-wrapper:nth-of-type(2n) {
+    border-right-width: 1px;
   }
 }
 
