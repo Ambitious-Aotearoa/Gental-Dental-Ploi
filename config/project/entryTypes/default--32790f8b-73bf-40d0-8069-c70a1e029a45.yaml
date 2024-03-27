@@ -1,0 +1,59 @@
+fieldLayouts:
+  0e58b5f5-52a0-4060-9bae-ae40734dc9bd:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            autocapitalize: true
+            autocomplete: false
+            autocorrect: true
+            class: null
+            disabled: false
+            elementCondition: null
+            id: null
+            inputType: null
+            instructions: null
+            label: null
+            max: null
+            min: null
+            name: null
+            orientation: null
+            placeholder: null
+            readonly: false
+            requirable: false
+            size: null
+            step: null
+            tip: null
+            title: null
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: ed929f29-c76f-453c-8031-42489f7365e8
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 80dcbaa1-b2f4-4a5b-935d-2bddf51bf24e # Payments Matrix
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 852db324-2694-44bd-96cd-0827fe77b7b1
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 87dc8d81-a36a-4ce8-943e-e45e1b05245c
+        userCondition: null
+handle: default
+hasTitleField: true
+name: Default
+section: 99fcc0f4-cee6-4722-986b-e92f739adb2e # Payment Pricing
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+sortOrder: 1
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

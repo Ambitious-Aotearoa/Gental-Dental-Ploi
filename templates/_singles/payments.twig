@@ -132,6 +132,8 @@
         </div>
     </div>
 
+        {% include '_partials/_services/payments-tabs.twig' %}
+
     <div class="bg-150 style-six pad-all">
         {% set image = entry.styleSixImage.all() %}
         <div class="align-items-center text-center pad-btm">
@@ -193,7 +195,7 @@
         {% endif %}
     </div>
 
-    {% include '_partials/_services/payments-tabs.twig' %}
+
 
   {% endfor %}
 {% endblock %}

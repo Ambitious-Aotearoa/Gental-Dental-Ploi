@@ -1,0 +1,146 @@
+field: 80dcbaa1-b2f4-4a5b-935d-2bddf51bf24e # Payments Matrix
+fieldLayouts:
+  0f551017-1589-44c9-83d9-c166e3fdc7d3:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: b07355c7-de9d-4660-b5dd-243804e51f33 # Service Feature
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 6c94b93d-457b-4198-b189-df5d1e1baa7d
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 42e7b171-d028-431d-a295-ae319b31d22c # Service Price
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: e6db4333-37be-4ffa-aceb-a9b050187fb7
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 69b08a5d-a056-4b38-8854-2ea86d542196 # Button Text
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: c98d10c3-6236-41c7-b29b-a76b09d4f930
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: fccee174-1cb3-4b1e-b5c4-ed7f803a690c # Button Link
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: c05fc558-d7aa-4643-bbbb-b2e86308a8a3
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 88325328-2ced-4dc3-ba1f-8deefbd8b98d
+        userCondition: null
+fields:
+  42e7b171-d028-431d-a295-ae319b31d22c: # Service Price
+    columnSuffix: kkslwely
+    contentColumnType: text
+    fieldGroup: null
+    handle: servicePrice
+    instructions: null
+    name: 'Service Price'
+    searchable: false
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: false
+      columnType: null
+      initialRows: 4
+      multiline: false
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
+  69b08a5d-a056-4b38-8854-2ea86d542196: # Button Text
+    columnSuffix: ezyaotwn
+    contentColumnType: text
+    fieldGroup: null
+    handle: buttonText
+    instructions: null
+    name: 'Button Text'
+    searchable: false
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: false
+      columnType: null
+      initialRows: 4
+      multiline: false
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
+  b07355c7-de9d-4660-b5dd-243804e51f33: # Service Feature
+    columnSuffix: lotwlbho
+    contentColumnType: text
+    fieldGroup: null
+    handle: serviceFeature
+    instructions: null
+    name: 'Service Feature'
+    searchable: false
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: false
+      columnType: null
+      initialRows: 4
+      multiline: false
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
+  fccee174-1cb3-4b1e-b5c4-ed7f803a690c: # Button Link
+    columnSuffix: null
+    contentColumnType: string
+    fieldGroup: null
+    handle: buttonLink
+    instructions: null
+    name: 'Button Link'
+    searchable: false
+    settings:
+      allowSelfRelations: false
+      branchLimit: null
+      localizeRelations: false
+      maintainHierarchy: false
+      maxRelations: 1
+      minRelations: null
+      selectionLabel: null
+      showSiteMenu: true
+      sources: '*'
+      targetSiteId: null
+      validateRelatedElements: false
+      viewMode: null
+    translationKeyFormat: null
+    translationMethod: site
+    type: craft\fields\Entries
+handle: informationPoints
+name: 'Information Points'
+sortOrder: 1
