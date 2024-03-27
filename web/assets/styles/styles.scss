@@ -3231,6 +3231,14 @@ section{
             }
         }
     }
+
+    @media #{$mq-large}{
+        .service-wrapper{
+            h2{
+                font-size: 3.7em;
+            }
+        }
+    }
 }
 
 
