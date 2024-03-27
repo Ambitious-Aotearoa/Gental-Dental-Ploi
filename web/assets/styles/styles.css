@@ -1,3 +1,4 @@
+@charset "UTF-8";
 @font-face {
   font-family: "Recoleta";
   src: url("../fonts/recoleta-regular-webfont.woff2") format("woff2"), url("../fonts/recoleta-regular-webfont.woff") format("woff");
@@ -2885,12 +2886,12 @@ section {
     flex-direction: row;
     flex-wrap: wrap;
   }
-  .payments-tabs-style .service-wrapper {
+  .payments-tabs-style ß .service-wrapper {
     flex-basis: 50%;
     min-width: 50%;
     border-right: 1px solid #a4cafe;
   }
-  .payments-tabs-style .service-wrapper:nth-of-type(2n), .payments-tabs-style .service-wrapper:last-of-type {
+  .payments-tabs-style ß .service-wrapper:nth-of-type(2n), .payments-tabs-style ß .service-wrapper:last-of-type {
     border-right-width: 0;
   }
 }
@@ -2901,6 +2902,14 @@ section {
   }
   .payments-tabs-style .service-wrapper:nth-of-type(2n) {
     border-right-width: 1px;
+  }
+  .payments-tabs-style .service-wrapper:nth-of-type(3n) {
+    border-right-width: 0px;
+  }
+}
+@media (min-width: 85.375em) {
+  .payments-tabs-style .service-wrapper h2 {
+    font-size: 3.7em;
   }
 }
 
