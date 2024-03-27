@@ -3186,8 +3186,12 @@ section{
         justify-content: space-between;
         width: 100%;
         padding: 0 3vw;
+        > div{
+            text-align: center;
+        }
         h2{
             color: $accent-700;
+            margin-bottom: $base-font-size*.3;
         }
         .intro{
             text-align: center;

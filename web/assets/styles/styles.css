@@ -2864,8 +2864,12 @@ section {
   width: 100%;
   padding: 0 3vw;
 }
+.payments-tabs-style .service-wrapper > div {
+  text-align: center;
+}
 .payments-tabs-style .service-wrapper h2 {
   color: #1a56db;
+  margin-bottom: 0.3em;
 }
 .payments-tabs-style .service-wrapper .intro {
   text-align: center;
