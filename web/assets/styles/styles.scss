@@ -3186,6 +3186,7 @@ section{
         justify-content: space-between;
         width: 100%;
         padding: 0 3vw;
+        margin: $base-font-size 0;
         > div{
             text-align: center;
         }
@@ -3210,6 +3211,7 @@ section{
         }
         .service-wrapper{
             flex-basis: 50%;
+            min-width:50%;
             border-right:1px solid $accent-300;
             &:nth-of-type(2n),
             &:last-of-type{
@@ -3220,6 +3222,7 @@ section{
     @media #{$mq-medium}{
         .service-wrapper{
             flex-basis: 33.333%;
+            min-width: 33.333%;
             &:nth-of-type(2n){
                 border-right-width: 1px;
             }

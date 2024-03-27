@@ -2863,6 +2863,7 @@ section {
   justify-content: space-between;
   width: 100%;
   padding: 0 3vw;
+  margin: 1em 0;
 }
 .payments-tabs-style .service-wrapper > div {
   text-align: center;
@@ -2886,6 +2887,7 @@ section {
   }
   .payments-tabs-style .service-wrapper {
     flex-basis: 50%;
+    min-width: 50%;
     border-right: 1px solid #a4cafe;
   }
   .payments-tabs-style .service-wrapper:nth-of-type(2n), .payments-tabs-style .service-wrapper:last-of-type {
@@ -2895,6 +2897,7 @@ section {
 @media (min-width: 64em) {
   .payments-tabs-style .service-wrapper {
     flex-basis: 33.333%;
+    min-width: 33.333%;
   }
   .payments-tabs-style .service-wrapper:nth-of-type(2n) {
     border-right-width: 1px;
