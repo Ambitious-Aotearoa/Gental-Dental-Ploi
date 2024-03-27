@@ -1,4 +1,4 @@
-dateModified: 1711493300
+dateModified: 1711499775
 email:
   fromEmail: jennifer@ambitious.co.nz
   fromName: gentledental
@@ -79,6 +79,7 @@ meta:
     8c54049f-51b2-4d3d-8203-b44147a1952d: 'Small text' # Small text
     8ce62eca-8fec-4a88-bef7-1f67bb892542: 'Button text' # Button text
     8d9a31ba-d65e-493b-9959-8e5325e6a347: 'Section Title' # Section Title
+    8d787164-9a1b-450c-8ae0-a56339a1cb4b: 'Two Images' # Two Images
     8e29f58e-cc00-49b7-a6c6-4b56b719e48f: 'Image and Content Group - Max 2' # Image and Content Group - Max 2
     8f5e9acf-59c9-435b-bb34-81cfa94c5e7a: 'Information Points' # Information Points
     9b573e02-6472-4a9d-a815-d0e626d781be: 'Privacy Policy' # Privacy Policy

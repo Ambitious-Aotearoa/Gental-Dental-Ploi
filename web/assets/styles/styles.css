@@ -1429,6 +1429,20 @@ h2.pad-t {
 .payments .style-three h2 {
   white-space: nowrap;
 }
+@media (min-width: 64em) {
+  .payments .pricing-style .flex-wrap {
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+  }
+}
+.payments .pricing-style .flex-wrap img {
+  max-width: 6vw;
+  margin: 3vw;
+}
+.payments .pricing-style .flex-wrap .just-cont-center {
+  padding: 0 3vw;
+}
 .payments .style-six .text-style-one img {
   max-width: 60%;
   margin-bottom: 2em;
@@ -1452,9 +1466,6 @@ h2.pad-t {
   .payments .style-two .half.bg-light-grey img {
     width: 18vw;
   }
-}
-.payments .text-style-one.just-cont-center p:not(a p) {
-  max-width: 60%;
 }
 
 .thank-you .bttn,

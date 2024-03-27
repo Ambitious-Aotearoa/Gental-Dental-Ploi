@@ -375,16 +375,58 @@ fieldLayouts:
         elements:
           -
             elementCondition: null
-            fieldUid: 80dcbaa1-b2f4-4a5b-935d-2bddf51bf24e # Payments Matrix
+            fieldUid: a4e6d74d-d154-4eeb-9700-cb668d206f43 # Style Four title
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
-            uid: 73a4f903-f90e-4130-8a44-5bf7f5f2d2d6
+            uid: 7aa45dca-2435-41b1-be96-d4bb422bc04d
             userCondition: null
             warning: null
             width: 100
+          -
+            elementCondition: null
+            fieldUid: 6e187611-43d9-424c-95df-6b4f3cbf718b # Intro text
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 17ef029c-c4f8-4e1c-a15a-ec1295bec5b5
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: ada2559d-eaa9-4a99-8546-79c12deed182 # General Paragraph
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: cd3c41d0-9614-468f-80b9-2265ff5da727
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 8d787164-9a1b-450c-8ae0-a56339a1cb4b # Two Images
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 8b25f1de-912b-478c-a01a-2a49639e63b3
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            heading: 'go to payments channels'
+            type: craft\fieldlayoutelements\Heading
+            uid: 2b5f04c9-4b42-449a-bbfc-037d629fc41f
+            userCondition: null
         name: 'Payment section'
         uid: 1ce49527-994d-41d1-9b5e-96cb8e841d6d
         userCondition: null

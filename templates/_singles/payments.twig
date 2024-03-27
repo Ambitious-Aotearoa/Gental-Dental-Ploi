@@ -132,9 +132,46 @@
         </div>
     </div>
 
-        {% include '_partials/_services/payments-tabs.twig' %}
+    <div class="bg-150 pad-all pricing-style">
+        {% set image = entry.twoImages.all() %}
+        
+        <div class="align-items-center text-center">
+            <div class="flex-wrap">
 
-    <div class="bg-150 style-six pad-all">
+                <div class="">
+                    {% if image|length >= 1 %}
+                    <img src="{{ image[0].getUrl() }}" alt="{{ image[0].alt }}" />
+                    {% endif %}
+                </div>
+
+                <div class="just-cont-center">
+                    {% if entry.styleFourTitle %}
+                        <h2> {{ entry.styleFourTitle }}</h2>
+                    {% endif %}
+                    <div class="intro">
+                        {% if entry.introText %}
+                            {{ entry.introText }}
+                        {% endif %}
+                    </div>
+                    {% if entry.generalParagraph %}
+                        {{ entry.generalParagraph }}
+                    {% endif %} 
+                </div>
+
+                <div class="">
+                    <div>
+                        {% if image|length >= 1 %}
+                        <img src="{{ image[1].getUrl() }}" alt="{{ image[1].alt }}" />
+                        {% endif %}
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    {% include '_partials/_services/payments-tabs.twig' %}
+
+    <div class="bg-150 style-six pad-sides pad-btm">
         {% set image = entry.styleSixImage.all() %}
         <div class="align-items-center text-center pad-btm">
             <div class="pad-top flex-wrap just-cont-center-row visual">

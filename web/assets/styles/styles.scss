@@ -1546,8 +1546,26 @@ h2.pad-t{
         white-space: nowrap;
       }
 
+      .pricing-style{
+        .flex-wrap{
+            @media #{$mq-medium}{
+                flex-direction: row;
+                justify-content: center;
+                align-items: center; 
+            }
+            img{
+                max-width: 6vw;
+                margin: 3vw;
+            }
+            .just-cont-center{
+                padding:0 3vw;
+            }
+        }
+      }
+
     .style-six{
       .text-style-one{
+
         img{
           max-width:60%;
           margin-bottom:$base-font-size*2;
@@ -1582,12 +1600,7 @@ h2.pad-t{
             width: 18vw;
         }
     }
-  
-    .text-style-one.just-cont-center{
-      p:not(a p){
-          max-width:60%;
-      }
-    }
+
   }
 
 
