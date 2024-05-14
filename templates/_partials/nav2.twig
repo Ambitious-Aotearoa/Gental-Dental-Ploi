@@ -3,7 +3,7 @@
 
 
 {% macro navItem(label, path, image) %}
-   <li class=""><a href="{{ url(path) }}"><img src="/uploads/images/{{image}}" alt="{{label}} icon">{{ label }}</a></li>
+   <li class=""><a href="{{ url(path) }}"><img src="/uploads/images/{{image}}" alt="{{label}} icon"><p>{{ label }}</p></a></li>
 {% endmacro %}
 
 <header>

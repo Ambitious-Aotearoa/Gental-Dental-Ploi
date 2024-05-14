@@ -2929,6 +2929,10 @@ section {
 .test .body-wrapper {
   padding-top: 0;
 }
+.test .logo {
+  z-index: 2000;
+  position: relative;
+}
 .test .bg-100 {
   padding-top: 100px;
 }
@@ -2948,6 +2952,12 @@ section {
   text-decoration: none;
   color: #374151;
 }
+.test nav ul a p {
+  margin: 0;
+}
+.test nav .hamburger {
+  display: block;
+}
 .test nav .navbar .nav-links-wrapper ul.links .sub-menu {
   display: none;
 }
@@ -2964,7 +2974,6 @@ section {
   position: relative;
   margin: auto;
   width: 100%;
-  padding: 10px 20px;
   background-color: #fff;
   justify-content: space-between;
 }
@@ -2989,57 +2998,40 @@ section {
   height: calc(100vh - 80px);
   overflow: scroll;
 }
-.test nav .navbar .links {
+.test nav .navbar ul.links {
   display: block;
   color: #374151;
 }
-.test nav .navbar .links .link {
+.test nav .navbar ul.links li.link {
   padding: 1em;
+  border-bottom: 1px solid #f3f4f6;
 }
-.test nav .navbar .links .link .arrow {
+.test nav .navbar ul.links li.link .arrow {
   position: absolute;
   right: 20px;
 }
-.test nav .navbar .links .link:hover .arrow {
+.test nav .navbar ul.links li.link:hover .arrow {
   transform: rotate(0deg);
   transition: all 0.5s ease-in;
 }
-.test nav .navbar .links .link:hover .sub-menu {
+.test nav .navbar ul.links li.link:hover .sub-menu {
   display: none;
 }
-.test nav .navbar .sub-menu {
+.test nav .navbar ul.links li.link .sub-menu {
   position: relative;
   top: 0;
   margin-top: 1em;
   display: none;
 }
-.test nav .navbar .sub-menu ul.new-wrapper img {
-  max-width: 40px;
-}
-.test nav .navbar .sub-menu li {
-  border-bottom: 1px solid #f3f4f6;
-}
-.test nav .navbar .sub-menu li .header-intro {
-  margin-top: 3vw;
-}
-.test nav .navbar .sub-menu li .header-intro p {
-  margin-bottom: 0;
-}
-.test nav .navbar .sub-menu li .content {
+.test nav .navbar ul.links li.link .sub-menu ul.new-wrapper li a {
   display: flex;
-  flex-direction: row-reverse;
-  justify-content: space-between;
-  padding: 1vw 2vw;
+  flex-direction: row;
+  align-items: center;
+  padding: 1vw 0;
 }
-.test nav .navbar .sub-menu li .content svg {
-  max-width: 40%;
-  margin-right: 0;
-}
-.test nav .navbar .sub-menu li .content:first-of-type {
-  padding-top: 40px;
-}
-.test nav .hamburger {
-  display: block;
+.test nav .navbar ul.links li.link .sub-menu ul.new-wrapper li a img {
+  max-width: 2.2em;
+  margin-right: 1em;
 }
 
 /*# sourceMappingURL=styles.css.map */

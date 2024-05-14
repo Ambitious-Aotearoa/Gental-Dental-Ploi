@@ -3276,22 +3276,10 @@ section{
     .body-wrapper{
         padding-top: 0;
     }
-    //////////////////
-// .body-wrapper{
-
-//     &.active-nav{
-//         &:after{
-//             content:'';
-//             position: absolute;
-//             width: 100%;
-//             height: 100%;
-//             background-color: rgba($color: #000000, $alpha: 0.5);
-//             z-index: 1;
-//             top: 0;
-//             left: 0;
-//         }
-//     }
-// }
+.logo{
+    z-index: 2000;
+    position: relative;
+}
 
     .bg-100{
         padding-top: 100px;
@@ -3312,7 +3300,14 @@ section{
             a{
                 text-decoration: none;
                 color:$base-font-color;
+                p{
+                    margin: 0;
+                }
             }
+        }
+
+        .hamburger{
+            display: block;
         }
     
     
@@ -3337,7 +3332,6 @@ section{
             position: relative;
             margin: auto;
             width: 100%;
-            padding:10px 20px;
             background-color:$white;
             justify-content: space-between;
             .arrow {
@@ -3363,12 +3357,13 @@ section{
                 overflow: scroll;
             }
             
-            .links{
+            ul.links{
                 display: block;
                 // margin-top: 20px;
                 color:$base-font-color;
-                .link{
+                li.link{
                     padding:$base-font-size;
+                    border-bottom: 1px solid $light-grey;
                     .arrow{
                         position: absolute;
                         right: 20px;
@@ -3379,58 +3374,47 @@ section{
                             transform: rotate(0deg);
                             transition: all .5s ease-in;
                         }
+
+                        //no hover on mobile
                         .sub-menu {
                             display: none;
                         }
                     }
+
+                    .sub-menu{
+                        position: relative;
+                        top: 0;
+                        margin-top: $base-font-size;
+                        display: none;
+                        ul.new-wrapper{
+                            li{
+                                a{
+                                    display: flex;
+                                    flex-direction: row;
+                                    align-items: center;
+                                    padding: 1vw 0;
+                                    img{
+                                        max-width: $base-font-size*2.2;
+                                        margin-right: $base-font-size;
+                                    }
+                                }
+                            }
+                        }
+
+                    }
+
                 }
             } 
 
 
-            .sub-menu{
-                position: relative;
-                top: 0;
-                margin-top: $base-font-size;
-                display: none;
-                ul.new-wrapper{
-                    img{
-                        max-width: 40px;
-                    }
-                }
-                li{
-                    border-bottom: 1px solid $light-grey;
-                    .header-intro{
-                        margin-top:$md;
-                        p{
-                            margin-bottom: 0;
-                        }
-                    }
-                    .content{
-                        display: flex;
-                        flex-direction: row-reverse;
-                        justify-content:space-between;
-                        padding: 1vw 2vw;
-  
-                        svg{
-                            max-width: 40%;
-                            margin-right: 0;
-                        }
-                        &:first-of-type{
-                            padding-top:40px
-                        }
-                    }
-    
-                }
-            }
+
     
 
         }
     
     
     
-        .hamburger{
-            display: block;
-        }
+
     
     }
     
