@@ -3276,10 +3276,10 @@ section{
     .body-wrapper{
         padding-top: 0;
     }
-.logo{
-    z-index: 2000;
-    position: relative;
-}
+    .logo{
+        z-index: 2000;
+        position: relative;
+    }
 
     .bg-100{
         padding-top: 100px;
@@ -3291,8 +3291,6 @@ section{
         left: 0;
         width: 100%;
         z-index: 99;
-    
-    
         ul{
             margin:0;
             list-style: none;
@@ -3359,7 +3357,6 @@ section{
             
             ul.links{
                 display: block;
-                // margin-top: 20px;
                 color:$base-font-color;
                 li.link{
                     padding:$base-font-size;
@@ -3405,127 +3402,110 @@ section{
 
                 }
             } 
-
-
-
-    
-
         }
-    
-    
-    
-
-    
     }
     
+
+     @media (min-width: 1024px) and (hover: hover) and (pointer: fine) {
+        nav{
     
+        .hamburger {
+            display: none;
+        }
+        .navbar{
+            // background-color: $white;
+            justify-content: center;
     
+            .nav-links-wrapper {
+                position: static;
+                left: unset;
+                top: unset;
+                display: flex;
+                padding: unset;
+                height: 60px;
+                overflow: unset;
+                z-index: revert-layer;
+            } 
     
+            ul.links{
+                display: flex;
+                justify-content: space-between;
+                margin-top:0;
+                width: 100%;
+                li.link {
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    list-style: none;
+                    border-bottom-width:0;
+                    .arrow{
+                        position: relative;
+                        right: unset;
+                    }
+                    //top level nav
+                    a:not(.sub-menu a){
+                        padding-left: 20px; 
+                        padding-right:5px;
+                        z-index: 10;
+                        position: relative;
+                    }
     
+                    .sub-menu {
+                        position: absolute;
+                        top:-100vh;
+                        left: 0;
+                        background: $white;
+                        // display: flex;
+                        // flex-wrap: wrap;
+                        z-index: -10;
+                        width: 100%;
+                        height:100vh;
+                        max-height: calc(100vh - 80px);
+                        overflow: hidden;
+                        transition:top .25s ease-in;
+                        transition-delay:.25s; 
+                        // .new-wrapper{
+                        //     display: flex;
+                        //     flex-wrap: wrap;
+                        //     align-content: center; 
+                        //     width: 100%;
+                        //     a{
+                        //         padding: 0;
+                        //     }
+                        // }
+                        .content{
+                            border-bottom-width: 0;
+                            text-align: center;
+                            align-items: center;
+                        }
+                    }
+                }
     
+                li.link:hover{
+                    > .arrow{
+                        transform: rotate(180deg);
+                        transition: all .2s ease-in;
+                        z-index: 10;
+                        position: relative;
+                    }
     
-    
-    // @media (min-width: 1025px)  {
-    //   nav{
-    
-    //     .hamburger {
-    //         display: none;
-    
-    //     }
-    //     .navbar{
-    //         // background-color: $white;
-    //         justify-content: center;
-    
-    //         .logo-wrapper {
-    //             width: unset;
-    //             padding: 0;
-    //         }
-            
-    //         .nav-links-wrapper {
-    //             justify-content: center;
-    //             position: static;
-    //             left: unset;
-    //             top: unset;
-    //             display: flex;
-    //             padding: unset;
-    //             height: 60px;
-    //             overflow: unset;
-    //             z-index: revert-layer;
-    
-    //         } 
-    
-    //         .links{
-    //             display: flex;
-    //             margin-top:0;
-    //             .link {
-    //                 display: flex;
-    //                 align-items: center;
-    //                 justify-content: space-between;
-    //                 list-style: none;
-    
-    //                 //top level nav
-    //                 a:not(.sub-menu a){
-    //                     padding-left: 20px; 
-    //                     padding-right:5px;
-    //                     z-index: 10;
-    //                     position: relative;
-    //                 }
-    
-    //                 .sub-menu {
-    //                     position: absolute;
-    //                     top:-100vh;
-    //                     left: 0;
-    //                     background: $white;
-    //                     display: flex;
-    //                     flex-wrap: wrap;
-    //                     // padding:$md;
-    //                     z-index: -10;
-    //                     width: 100%;
-    //                     height:calc(100vh - 130px);
-    //                     max-height: calc(100vh - 80px);
-    //                     overflow: hidden;
-    //                     // transition:top .55s ease-in;
-    //                     // transition-delay:.55s; 
-    //                     .new-wrapper{
-    //                         display: flex;
-    //                         flex-wrap: wrap;
-    //                         align-content: center; 
-    //                         width: 100%;
-    //                         a{
-    //                             padding: 0;
-    //                         }
-    //                     }
-    //                     .content{
-    //                         border-bottom-width: 0;
-    //                         text-align: center;
-    //                         align-items: center;
-    //                     }
-    //                 }
-    
-    
-    
-    
-    //             }
-    
-    //             .link:hover{
-    //                 > .arrow{
-    //                     transform: rotate(180deg);
-    //                     transition: all .2s ease-in;
-    //                     z-index: 10;
-    //                     position: relative;
-    //                 }
-    
-    //                 .sub-menu{
-    //                     transition:top .25s ease-in;
-    //                     transition-delay:.25s; 
-    //                     display: flex;
-    //                     top:80px;
-    //                     transition:top .5s ease-in;
-    //                     z-index: -10;
-    //                 }
-    //             }
-    //         }    
-    //     }
-    //   }
-    // }
+                    .sub-menu{
+                        transition:top .25s ease-in;
+                        transition-delay:.25s; 
+                        display: flex;
+                        top:60px;
+                        z-index: -10;
+                        margin-top: 0;
+                    }
+                }
+            }    
+        }
+  }
+    }
+
+    @media (min-width: 1024px) and (hover: none) and (pointer: coarse){
+        .call{
+            display:none !important
+        }
+    }
 }

@@ -1,6 +1,6 @@
-dateModified: 1715652685
+dateModified: 1715719998
 email:
-  fromEmail: jennifer@ambitious.co.nz
+  fromEmail: accounts@ambitious.co.nz
   fromName: gentledental
   replyToEmail: null
   template: null
@@ -284,7 +284,7 @@ plugins:
       prependSender: 'Gentle dental Website'
       prependSubject: 'New message from Gentle Dental'
       successFlashMessage: 'Your message has been sent.'
-      toEmail: jennifer@ambitious.co.nz
+      toEmail: accounts@ambitious.co.nz
   contact-form-honeypot:
     edition: standard
     enabled: true

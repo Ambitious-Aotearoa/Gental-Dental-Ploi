@@ -3033,5 +3033,83 @@ section {
   max-width: 2.2em;
   margin-right: 1em;
 }
+@media (min-width: 1024px) and (hover: hover) and (pointer: fine) {
+  .test nav .hamburger {
+    display: none;
+  }
+  .test nav .navbar {
+    justify-content: center;
+  }
+  .test nav .navbar .nav-links-wrapper {
+    position: static;
+    left: unset;
+    top: unset;
+    display: flex;
+    padding: unset;
+    height: 60px;
+    overflow: unset;
+    z-index: revert-layer;
+  }
+  .test nav .navbar ul.links {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 0;
+    width: 100%;
+  }
+  .test nav .navbar ul.links li.link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    list-style: none;
+    border-bottom-width: 0;
+  }
+  .test nav .navbar ul.links li.link .arrow {
+    position: relative;
+    right: unset;
+  }
+  .test nav .navbar ul.links li.link a:not(.sub-menu a) {
+    padding-left: 20px;
+    padding-right: 5px;
+    z-index: 10;
+    position: relative;
+  }
+  .test nav .navbar ul.links li.link .sub-menu {
+    position: absolute;
+    top: -100vh;
+    left: 0;
+    background: #fff;
+    z-index: -10;
+    width: 100%;
+    height: 100vh;
+    max-height: calc(100vh - 80px);
+    overflow: hidden;
+    transition: top 0.25s ease-in;
+    transition-delay: 0.25s;
+  }
+  .test nav .navbar ul.links li.link .sub-menu .content {
+    border-bottom-width: 0;
+    text-align: center;
+    align-items: center;
+  }
+  .test nav .navbar ul.links li.link:hover > .arrow {
+    transform: rotate(180deg);
+    transition: all 0.2s ease-in;
+    z-index: 10;
+    position: relative;
+  }
+  .test nav .navbar ul.links li.link:hover .sub-menu {
+    transition: top 0.25s ease-in;
+    transition-delay: 0.25s;
+    display: flex;
+    top: 60px;
+    z-index: -10;
+    margin-top: 0;
+  }
+}
+@media (min-width: 1024px) and (hover: none) and (pointer: coarse) {
+  .test .call {
+    display: none !important;
+  }
+}
 
 /*# sourceMappingURL=styles.css.map */
