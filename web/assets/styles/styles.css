@@ -3033,7 +3033,7 @@ section {
   max-width: 2.2em;
   margin-right: 1em;
 }
-@media (min-width: 1024px) {
+@media (min-width: 1024px) and (hover: hover) and (pointer: fine) {
   .test nav .hamburger {
     display: none;
   }
