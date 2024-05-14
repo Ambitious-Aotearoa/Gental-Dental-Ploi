@@ -2926,5 +2926,120 @@ section {
     overflow: hidden;
   }
 }
+.test .body-wrapper {
+  padding-top: 0;
+}
+.test .bg-100 {
+  padding-top: 100px;
+}
+.test nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 99;
+}
+.test nav ul {
+  margin: 0;
+  list-style: none;
+  padding-left: 0;
+}
+.test nav ul a {
+  text-decoration: none;
+  color: #374151;
+}
+.test nav .navbar .nav-links-wrapper ul.links .sub-menu {
+  display: none;
+}
+.test nav .navbar .nav-links-wrapper ul.links .link.active .sub-menu {
+  display: flex;
+  flex-direction: column;
+}
+.test nav .navbar .nav-links-wrapper ul.links .link.active .arrow {
+  transform: rotate(180deg);
+}
+.test nav .navbar {
+  display: flex;
+  align-items: center;
+  position: relative;
+  margin: auto;
+  width: 100%;
+  padding: 10px 20px;
+  background-color: #fff;
+  justify-content: space-between;
+}
+.test nav .navbar .arrow {
+  text-align: center;
+  display: inline-block;
+  transition: all 0.2s ease-in;
+  z-index: 10;
+  position: relative;
+  color: #2cdcac;
+}
+.test nav .navbar .nav-links-wrapper {
+  position: fixed;
+  left: 0;
+  top: -100%;
+  display: block;
+  width: 100%;
+  padding: 20px;
+  transition: all 0.5s ease;
+  z-index: 10;
+  background-color: inherit;
+  height: calc(100vh - 80px);
+  overflow: scroll;
+}
+.test nav .navbar .links {
+  display: block;
+  color: #374151;
+}
+.test nav .navbar .links .link {
+  padding: 1em;
+}
+.test nav .navbar .links .link .arrow {
+  position: absolute;
+  right: 20px;
+}
+.test nav .navbar .links .link:hover .arrow {
+  transform: rotate(0deg);
+  transition: all 0.5s ease-in;
+}
+.test nav .navbar .links .link:hover .sub-menu {
+  display: none;
+}
+.test nav .navbar .sub-menu {
+  position: relative;
+  top: 0;
+  margin-top: 1em;
+  display: none;
+}
+.test nav .navbar .sub-menu ul.new-wrapper img {
+  max-width: 40px;
+}
+.test nav .navbar .sub-menu li {
+  border-bottom: 1px solid #f3f4f6;
+}
+.test nav .navbar .sub-menu li .header-intro {
+  margin-top: 3vw;
+}
+.test nav .navbar .sub-menu li .header-intro p {
+  margin-bottom: 0;
+}
+.test nav .navbar .sub-menu li .content {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: space-between;
+  padding: 1vw 2vw;
+}
+.test nav .navbar .sub-menu li .content svg {
+  max-width: 40%;
+  margin-right: 0;
+}
+.test nav .navbar .sub-menu li .content:first-of-type {
+  padding-top: 40px;
+}
+.test nav .hamburger {
+  display: block;
+}
 
 /*# sourceMappingURL=styles.css.map */

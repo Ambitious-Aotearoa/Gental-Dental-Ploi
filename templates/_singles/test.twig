@@ -1,6 +1,6 @@
 
 {% extends "_layout.twig" %} 
-{% set bodyAttributes ={ class: "terms" } %} 
+{% set bodyAttributes ={ class: "test" } %} 
 {% set docTitle = entry.title %} 
 {% set metaDesc = entry.metaDescription %}
 {% set page = craft.entries().section('termsConditions').all() %}
@@ -8,6 +8,9 @@
 
 {% block content %} 
   {% for entry in page %} 
+
+      {% include '_partials/nav2.twig' %}
+
     <div class="bg-100">
       <div class="pad-all style-one">
 
@@ -26,4 +29,9 @@
     </div>
 
   {% endfor %}
+{% endblock %}
+
+{% block scripts %}
+    {{ parent() }}
+    <script  type="module" src="/assets/js/gentle.js"></script>
 {% endblock %}

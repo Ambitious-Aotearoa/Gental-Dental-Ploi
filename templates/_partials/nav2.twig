@@ -1,0 +1,89 @@
+{% set blog = craft.entries().section('blog').orderBy('postDate desc').all() %}
+{% set mostRecentPostX = blog[0] %}
+
+
+{% macro navItem(label, path, image) %}
+   <li class=""><a href="{{ url(path) }}"><img src="/uploads/images/{{image}}" alt="{{label}} icon">{{ label }}</a></li>
+{% endmacro %}
+
+<header>
+
+ 
+    <nav>
+        <div class="bg-900 logo">
+            <div>
+                {% set navLogo = logos.newMainImage.one() %}
+                <a href="/"><img src="{{navLogo.getUrl()  }}" alt="{{navLogo.alt}}" /></a>
+            </div> 
+
+            <div class="call">
+                <a class="freecall" href="tel:0508436853">
+                {% include '_partials/phone.twig' %}
+                0508 GENTLE
+                </a>
+                {% embed '_partials/button' %}
+                    {% block title %}Book Now {% endblock %}
+                {% endembed %}
+            </div>
+
+            <div class="hamburger">
+                <i class="fa fa-bars"></i>
+            </div>
+        </div>
+
+        <div class="navbar bg-600">
+
+            <div class="nav-links-wrapper">
+                <ul class="links">
+
+                    <li class="link nav-hover">
+                        <a href="/about-us">About Us</a>
+                        <i class="bx bxs-chevron-down solutions-arrow arrow"></i>
+                        <div class="solutions-sub-menu sub-menu">
+                            <ul class="new-wrapper">
+                                {{ _self.navItem('Meet the Team', 'about-us/#team', 'amalgam.svg') }}
+                                {{ _self.navItem('What to Expect', 'what-to-expect', 'tooth-2.svg') }}
+                                {{ _self.navItem('Digital Dentistry', 'digital-dentistry', 'computer-1.svg') }}
+                                {{ _self.navItem('IV Sedation', 'iv-sedation', 'medicine-1.svg') }}
+                                {{ _self.navItem('Oral Health Tip', 'oral-health-tips', 'toothbrush-1.svg') }}
+                                {{ _self.navItem('Payments', 'payments', 'smart-card-1.svg') }}
+                                {{ _self.navItem('Patient Specials', 'patient-specials', 'whitening.svg') }}
+                            </ul>
+                        </div>
+                    </li>
+
+                    <li class="link nav-hover">
+                        <a href="/services">Services</a>
+                        <i class="bx bxs-chevron-down community-arrow arrow"></i>
+                        <div class="services-sub-menu sub-menu">
+                            <ul class="new-wrapper">        
+                                {{ _self.navItem('Meet the Team', 'about-us/#team', 'favicon.png') }}
+                                {{ _self.navItem('What to Expect', 'what-to-expect', 'favicon.png') }}
+                                {{ _self.navItem('Digital Dentistry', 'digital-dentistry', 'favicon.png') }}
+                                {{ _self.navItem('IV Sedation', 'iv-sedation', 'favicon.png') }}
+                                {{ _self.navItem('Oral Health Tip', 'oral-health-tips', 'favicon.png') }}
+                                {{ _self.navItem('Payments', 'payments', 'favicon.png') }}
+                                {{ _self.navItem('Patient Specials', 'patient-specials', 'favicon.png') }}
+                            </ul>
+                        </div>
+                    </li>
+
+                    <li class="link"><a href="/blog">Blogs</a></li>
+
+                    <li class="link nav-hover">
+                        <a href="/contact-us">Contact us</a>
+                        <i class="bx bxs-chevron-down  arrow"></i>
+                        <div class="contact-sub-menu sub-menu">
+                            <ul class="new-wrapper">
+                            {{ _self.navItem('Ghuznee Street', 'contact-us#tab-1', 'gentle_dental_icon.svg') }}
+                            {{ _self.navItem('Lambton Quay', 'contact-us#tab-2', 'gentle_dental_icon.svg') }}
+                            {{ _self.navItem('Lower Hutt', 'contact-us#tab-3', 'gentle_dental_icon.svg') }}
+                            {{ _self.navItem('Upper Hutt', 'contact-us#tab-4', 'gentle_dental_icon.svg') }}
+                            </ul>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
