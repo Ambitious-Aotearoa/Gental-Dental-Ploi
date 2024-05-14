@@ -15,7 +15,12 @@
 
   
 <body {{ attr(bodyAttributes ?? {}) }}>
-{% include '_partials/nav.twig' %}
+
+    {% if craft.app.request.segment(1) != 'test' %}
+    {% include '_partials/nav.twig' %}
+    {% endif %}
+
+
     <div class="body-wrapper">
     {% block content %}
     {% endblock %}
