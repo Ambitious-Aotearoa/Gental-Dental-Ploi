@@ -3033,7 +3033,7 @@ section {
   max-width: 2.2em;
   margin-right: 1em;
 }
-@media (min-width: 1024px) and (hover: hover) and (pointer: fine) {
+@media (min-width: 1024px) {
   .test nav .hamburger {
     display: none;
   }
@@ -3104,11 +3104,6 @@ section {
     top: 60px;
     z-index: -10;
     margin-top: 0;
-  }
-}
-@media (min-width: 1024px) and (hover: none) and (pointer: coarse) {
-  .test .call {
-    display: none !important;
   }
 }
 
