@@ -1892,36 +1892,6 @@ nav .topLevel > div:hover {
   transition-duration: 0.2s;
   transition-timing-function: ease-in;
 }
-nav .topLevel .blogNav {
-  padding: 15px;
-  transition-property: all;
-  transition-duration: 0.2s;
-  transition-timing-function: ease-in;
-}
-nav .topLevel .blogNav a {
-  text-align: left;
-}
-nav .topLevel .blogNav a .date {
-  color: #2cdcac;
-}
-nav .topLevel .blogNav a div {
-  display: flex;
-  justify-content: flex-end;
-}
-nav .topLevel .blogNav a div img {
-  max-width: 150px;
-}
-nav .topLevel .blogNav a .title {
-  font-family: "Recoleta", serif;
-  font-size: 1.5em;
-  line-height: 1;
-}
-nav .topLevel .blogNav:hover {
-  transition-property: all;
-  transition-duration: 0.2s;
-  transition-timing-function: ease-in;
-  background-color: #1a56db;
-}
 nav .topLevel .viewWrapper, nav .topLevel:hover .secondLevel .viewWrapper {
   display: none;
 }
@@ -2929,8 +2899,23 @@ section {
 .test .body-wrapper {
   padding-top: 0;
 }
+.test .body-wrapper.active-nav:after {
+  transition-delay: 0.25s;
+  transition-property: all;
+  transition-duration: 0.2s;
+  transition-timing-function: ease-in;
+  opacity: 1;
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 1;
+  top: 0;
+  left: 0;
+}
 .test .logo {
-  z-index: 2000;
+  z-index: 2;
   position: relative;
 }
 .test .bg-100 {
@@ -3033,6 +3018,40 @@ section {
   max-width: 2.2em;
   margin-right: 1em;
 }
+.test nav .navbar ul.links li.link .sub-menu .div-wrap p:not(.new-wrapper p) {
+  margin-top: 1.5em;
+  color: #3f83f8;
+  text-transform: uppercase;
+  font-family: "Sweet Sans Pro", sans-serif;
+}
+.test nav .navbar ul.links li.link .sub-menu .blogNav {
+  margin-top: 1.5em;
+  padding: 1em;
+}
+.test nav .navbar ul.links li.link .sub-menu .blogNav a {
+  text-align: left;
+}
+.test nav .navbar ul.links li.link .sub-menu .blogNav a .date {
+  color: #2cdcac;
+}
+.test nav .navbar ul.links li.link .sub-menu .blogNav a div {
+  display: flex;
+  justify-content: flex-end;
+}
+.test nav .navbar ul.links li.link .sub-menu .blogNav a div img {
+  max-width: 150px;
+}
+.test nav .navbar ul.links li.link .sub-menu .blogNav a .title {
+  font-family: "Recoleta", serif;
+  font-size: 1.5em;
+  line-height: 1;
+}
+.test nav .navbar ul.links li.link .sub-menu .blogNav:hover {
+  transition-property: all;
+  transition-duration: 0.2s;
+  transition-timing-function: ease-in;
+  background-color: #1a56db;
+}
 @media (min-width: 1024px) and (hover: hover) and (pointer: fine) {
   .test nav .hamburger {
     display: none;
@@ -3059,9 +3078,9 @@ section {
   .test nav .navbar ul.links li.link {
     display: flex;
     align-items: center;
-    justify-content: space-between;
     list-style: none;
     border-bottom-width: 0;
+    width: 100%;
   }
   .test nav .navbar ul.links li.link .arrow {
     position: relative;
@@ -3075,21 +3094,10 @@ section {
   }
   .test nav .navbar ul.links li.link .sub-menu {
     position: absolute;
-    top: -100vh;
     left: 0;
-    background: #fff;
     z-index: -10;
-    width: 100%;
-    height: 100vh;
-    max-height: calc(100vh - 80px);
+    background: #fff;
     overflow: hidden;
-    transition: top 0.25s ease-in;
-    transition-delay: 0.25s;
-  }
-  .test nav .navbar ul.links li.link .sub-menu .content {
-    border-bottom-width: 0;
-    text-align: center;
-    align-items: center;
   }
   .test nav .navbar ul.links li.link:hover > .arrow {
     transform: rotate(180deg);
@@ -3098,12 +3106,40 @@ section {
     position: relative;
   }
   .test nav .navbar ul.links li.link:hover .sub-menu {
-    transition: top 0.25s ease-in;
-    transition-delay: 0.25s;
     display: flex;
     top: 60px;
     z-index: -10;
     margin-top: 0;
+  }
+  .test nav .navbar ul.links li.link:hover .sub-menu ul.new-wrapper {
+    padding: 2em;
+    background-color: #fff;
+    width: 100%;
+  }
+  .test nav .navbar ul.links li.link:hover .sub-menu .content {
+    border-bottom-width: 0;
+    text-align: center;
+    align-items: center;
+  }
+  .test nav .navbar ul.links li.link:hover .sub-menu.contact-sub-menu, .test nav .navbar ul.links li.link:hover .sub-menu.about-sub-menu {
+    width: 25vw;
+  }
+  .test nav .navbar ul.links li.link:hover .sub-menu.contact-sub-menu li, .test nav .navbar ul.links li.link:hover .sub-menu.about-sub-menu li {
+    width: 100%;
+  }
+  .test nav .navbar ul.links li.link:hover .sub-menu.contact-sub-menu {
+    left: unset;
+    right: 0;
+  }
+  .test nav .navbar ul.links li.link:hover .sub-menu.services-sub-menu {
+    width: 100%;
+  }
+  .test nav .navbar ul.links li.link:hover .sub-menu.services-sub-menu .div-wrap {
+    width: 20%;
+    padding: 0 3vw;
+  }
+  .test nav .navbar ul.links li.link:hover .sub-menu.services-sub-menu .div-wrap .new-wrapper {
+    padding-left: 0;
   }
 }
 

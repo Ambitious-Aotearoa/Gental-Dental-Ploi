@@ -39,7 +39,7 @@
                     <li class="link nav-hover">
                         <a href="/about-us">About Us</a>
                         <i class="bx bxs-chevron-down solutions-arrow arrow"></i>
-                        <div class="solutions-sub-menu sub-menu">
+                        <div class="about-sub-menu sub-menu">
                             <ul class="new-wrapper">
                                 {{ _self.navItem('Meet the Team', 'about-us/#team', 'amalgam.svg') }}
                                 {{ _self.navItem('What to Expect', 'what-to-expect', 'tooth-2.svg') }}
@@ -56,15 +56,65 @@
                         <a href="/services">Services</a>
                         <i class="bx bxs-chevron-down community-arrow arrow"></i>
                         <div class="services-sub-menu sub-menu">
-                            <ul class="new-wrapper">        
-                                {{ _self.navItem('Meet the Team', 'about-us/#team', 'favicon.png') }}
-                                {{ _self.navItem('What to Expect', 'what-to-expect', 'favicon.png') }}
-                                {{ _self.navItem('Digital Dentistry', 'digital-dentistry', 'favicon.png') }}
-                                {{ _self.navItem('IV Sedation', 'iv-sedation', 'favicon.png') }}
-                                {{ _self.navItem('Oral Health Tip', 'oral-health-tips', 'favicon.png') }}
-                                {{ _self.navItem('Payments', 'payments', 'favicon.png') }}
-                                {{ _self.navItem('Patient Specials', 'patient-specials', 'favicon.png') }}
-                            </ul>
+                            <div class="div-wrap">
+                                <p>Preventative</p>
+                                <ul class="new-wrapper">
+                                    {{ _self.navItem('Exam X-ray', 'exam-xray', 'exam-xray.svg') }}
+                                    {{ _self.navItem('Digital Dentistry', 'digital-dentistry', 'computer-1.svg') }}
+                                </ul> 
+                            </div>
+                            <div class="div-wrap">
+                                <p>Restorative</p>
+                                <ul class="new-wrapper">        
+                                    {{ _self.navItem('Emergency Dentistry', 'emergency-dentist', 'emergency-dental.svg') }}
+                                    {{ _self.navItem('Root Canal Therapy', 'root-canal-therapy', 'root-canal.svg') }}
+                                    {{ _self.navItem('Fillings', 'fillings', 'fillings.svg') }}
+                                    {{ _self.navItem('Dental Crowns', 'dental-crowns', 'crowns.svg') }}
+                                    {{ _self.navItem('Dental Bridges', 'dental-bridges', 'bridges.svg') }}
+                                    {{ _self.navItem('Dental Implants', 'dental-implants', 'implants.svg') }}
+                                    {{ _self.navItem('Extractions', 'extractions-wisdom-teeth', 'extractions.svg') }}
+                                </ul>
+                            </div>
+                            <div class="div-wrap">
+                                <p>Cosmetic</p>
+                                <ul class="new-wrapper">
+                                    {{ _self.navItem('Invisalign', 'invisalign', 'invisalign.svg') }}
+                                    {{ _self.navItem('Gentle Braces', 'gentle-braces', 'bracers.svg') }}
+                                    {{ _self.navItem('Cosmetic Dentistry', 'cosmetic-dentistry', 'cosmetic.svg') }}
+                                    {{ _self.navItem('Veneers', 'veneers', 'veneers.svg') }}
+                                    {{ _self.navItem('Dentures', 'dentures', 'dentures.svg') }}
+                                    {{ _self.navItem('Teeth Whitening', 'teeth-whitening', 'whitening.svg') }}
+                                    {{ _self.navItem('Amalgam Removal', 'amalgam-removal', 'amalgam.svg') }}
+                                </ul> 
+                            </div>
+                            <div class="div-wrap">
+                                <p>Protective</p>
+                                <ul class="new-wrapper">        
+                                    {{ _self.navItem('Hygiene Treatments', 'hygiene-treatment', 'hygeine.svg') }}
+                                    {{ _self.navItem('Periodontal Treatments', 'periodontal-treatment', 'periodontal.svg') }}
+                                    {{ _self.navItem("Children's Dentistry", 'childrens-dentistry', 'childrens.svg') }}
+                                </ul>
+                            </div>
+
+                            <div class="blogNav bg-800 dark">
+                                <a href="{{ mostRecentPostX.url}}">
+                                    {% set blogImg = logos.miniBlogImage.one() %}
+                                    <div>
+                                        <img src="{{ blogImg.getUrl()  }}" alt="{{blogImg.alt}}" />
+                                    </div>
+
+                                        <p class="date">{{ mostRecentPostX.postDate|date('d-m-Y')}}</p>
+
+                                    {% if mostRecentPostX.title %}
+                                        <p class="title">{{mostRecentPostX.title}}</p>
+                                    {% endif %}
+
+                                    {% if mostRecentPostX.blogIntro %}
+                                        {% set introChop = mostRecentPostX.blogIntro|striptags|split(' ')|slice(0, 20)|join(' ') %}
+                                        <p>{{ introChop }} ...</p>
+                                    {% endif %}
+                                </a>
+                            </div>
                         </div>
                     </li>
 
@@ -87,3 +137,4 @@
         </div>
     </nav>
 </header>
+

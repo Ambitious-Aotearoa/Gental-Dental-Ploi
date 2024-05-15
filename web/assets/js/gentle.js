@@ -55,11 +55,6 @@ $(document).keydown(function (event) {
   }
 })
 
-// Function to remove active class when hamburger icon is clicked
-$('.navbar .hamburger').click(function () {
-  $('.link').removeClass('active')
-})
-
 ////
 ////
 ////---------for body when nav hovers----------////
@@ -72,7 +67,7 @@ $('li.nav-hover').hover(
     // Set a new delay for adding the class
     delayTimer = setTimeout(() => {
       $('.body-wrapper').addClass('active-nav')
-    }, 250) // Adjust the delay time (in milliseconds) as needed
+    }) // Adjust the delay time (in milliseconds) as needed
   },
   function () {
     // Clear any existing delay timer
@@ -80,7 +75,7 @@ $('li.nav-hover').hover(
     // Set a new delay for removing the class
     delayTimer = setTimeout(() => {
       $('.body-wrapper').removeClass('active-nav')
-    }, 250) // Adjust the delay time (in milliseconds) as needed
+    }) // Adjust the delay time (in milliseconds) as needed
   }
 )
 
@@ -100,3 +95,18 @@ $(function () {
     )
   }
 })
+
+// $(document).ready(function () {
+//   // Initialize hoverIntent for your navigation menu
+//   $('li.nav-hover').hoverIntent({
+//     over: function () {
+//       $(this).addClass('activate') // Add a class to the hovered item
+//       $('.body-wrapper').addClass('active-nav')
+//     },
+//     out: function () {
+//       $(this).removeClass('activate') // Remove the class when mouse leaves
+//       $('.body-wrapper').removeClass('active-nav')
+//     },
+//     timeout: 500, // Delay in milliseconds
+//   })
+// })
