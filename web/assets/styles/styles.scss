@@ -3296,6 +3296,8 @@ section{
             }
         }
     }
+
+
     .topNav{
         z-index: 20;
         position: relative;
@@ -3330,7 +3332,7 @@ section{
         .hamburger{
             display: block;
             i{
-                color:red
+                color:pink;
             }
         }
 
@@ -3367,6 +3369,8 @@ section{
             width: 100%;
             background-color:$white;
             justify-content: space-between;
+            // max-height: calc(100vh - 70px);
+            // overflow-y: scroll;
             .arrow {
                 text-align: center;
                 display: inline-block;
@@ -3386,7 +3390,7 @@ section{
                 transition: all 0.5s ease;
                 z-index: 10;
                 background-color: inherit;
-                height: calc(100vh - 80px);
+                max-height: 100%;
                 overflow: scroll;
             }
             
@@ -3628,3 +3632,7 @@ section{
     //     }
     // }
 }
+
+.no-scroll {
+    overflow: hidden;
+  }

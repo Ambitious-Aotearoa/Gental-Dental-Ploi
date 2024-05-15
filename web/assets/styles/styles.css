@@ -2974,7 +2974,7 @@ section {
   display: block;
 }
 .test nav .hamburger i {
-  color: red;
+  color: pink;
 }
 .test nav .logo {
   padding: 10px 6vw;
@@ -3020,7 +3020,7 @@ section {
   transition: all 0.5s ease;
   z-index: 10;
   background-color: inherit;
-  height: calc(100vh - 80px);
+  max-height: 100%;
   overflow: scroll;
 }
 .test nav .navbar ul.links {
@@ -3206,6 +3206,10 @@ section {
   .test nav .navbar ul.links li.link:hover .sub-menu.services-sub-menu .div-wrap .new-wrapper img {
     width: 2em;
   }
+}
+
+.no-scroll {
+  overflow: hidden;
 }
 
 /*# sourceMappingURL=styles.css.map */
