@@ -3435,11 +3435,11 @@ section{
     
      @media (min-width: 1024px) and (hover: hover) and (pointer: fine) {
     //  @media (min-width: 1024px){
-        nav{
-    
+    nav{
         .hamburger {
             display: none;
         }
+
         .navbar{
             justify-content: center;
     
@@ -3529,6 +3529,7 @@ section{
 
                         &.services-sub-menu{
                             width: 100%;
+                            flex-wrap: wrap;
                             .div-wrap{
                                 width: 20%;
                                 padding: 0 3vw;
@@ -3536,13 +3537,19 @@ section{
                                     padding-left: 0;
                                 }
                             }
-
+                            .blogNav{
+                                width: 20%;
+                            }
                         }
                     }
                 }
             }    
         }
   }
+    }
+
+    @media (min-width: 1024px) and (hover: hover) and (pointer: fine) {
+
     }
 
     // @media (min-width: 1024px) and (hover: none) and (pointer: coarse){
