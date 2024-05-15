@@ -3329,6 +3329,9 @@ section{
 
         .hamburger{
             display: block;
+            i{
+                color:red
+            }
         }
 
         .logo{
@@ -3519,12 +3522,6 @@ section{
                         }
         
                         .sub-menu {
-                            // position: absolute;
-                            // top:-100vh;
-                            // left: 0;
-                            // z-index: -10;
-                            // background: $white;
-                            // overflow: hidden;
                             position: absolute;
                             left: 0;
                             z-index: -10;
@@ -3537,28 +3534,7 @@ section{
                             top: 60px; /* Adjust as needed */
                             margin-top: 0;
                             display:flex;
-                            
-                        }
-                    }
-        
 
-
-                    li.link:hover{
-                    // li.nav-hover.activate{
-                        > .arrow{
-                            transform: rotate(180deg);
-                            transition: all .2s ease-in;
-                            z-index: 10;
-                            position: relative;
-                        }
-        
-                        .sub-menu{
-                            // display: flex;
-                            // top:60px;
-                            // z-index: -10;
-                            // margin-top: 0;
-                            opacity: 1; /* Show the sub-menu on hover */
-                            visibility: visible; /* Show the sub-menu on hover */
                             ul.new-wrapper{
                                 padding: $base-font-size*2;
                                 background-color: $white;
@@ -3589,7 +3565,6 @@ section{
                                 padding-left: $base-font-size;
                                 .div-wrap{
                                     width: 20%;
-                                    // padding: 0 3vw;
                                     .new-wrapper{
                                         padding: 0;
                                         font-size: $base-font-size*0.9;
@@ -3604,6 +3579,23 @@ section{
                                     padding-bottom: $base-font-size*2;
                                 }
                             }
+                            
+                        }
+                    }
+        
+
+
+                    li.link:hover{
+                        > .arrow{
+                            transform: rotate(180deg);
+                            transition: all .2s ease-in;
+                            z-index: 10;
+                            position: relative;
+                        }
+        
+                        .sub-menu{
+                            opacity: 1; /* Show the sub-menu on hover */
+                            visibility: visible; /* Show the sub-menu on hover */
                         }
                     }
                 }    
