@@ -3330,7 +3330,7 @@ section{
         .hamburger{
             display: block;
             i{
-                color:pink;
+                color:purple;
             }
         }
 
@@ -3386,7 +3386,7 @@ section{
                 transition: all 0.5s ease;
                 z-index: 10;
                 background-color: inherit;
-                max-height: 100%;
+                max-height: calc(100dvh - 70px);
                 overflow: scroll;
             }
             
