@@ -2078,6 +2078,35 @@ header{
         display: none;
       }
     }
+
+    .blogNav{
+
+        // margin-top: $base-font-size*1.5;
+        padding:$base-font-size;
+        a{
+          text-align: left;
+          .date{
+            color:$base-accent-color
+          }
+          div{
+            display: flex;
+            justify-content: flex-end;
+            img{
+              max-width:150px;
+            }
+          }
+          .title{
+            font-family: $header-font;
+            font-size:$base-font-size*1.5;
+            line-height: 1;
+          }
+        }
+        &:hover{
+          @include transition;
+          background-color: $accent-700;
+        }
+    
+      }
     
   
     @media(min-width:992px){

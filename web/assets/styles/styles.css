@@ -1895,6 +1895,33 @@ nav .topLevel > div:hover {
 nav .topLevel .viewWrapper, nav .topLevel:hover .secondLevel .viewWrapper {
   display: none;
 }
+nav .blogNav {
+  padding: 1em;
+}
+nav .blogNav a {
+  text-align: left;
+}
+nav .blogNav a .date {
+  color: #2cdcac;
+}
+nav .blogNav a div {
+  display: flex;
+  justify-content: flex-end;
+}
+nav .blogNav a div img {
+  max-width: 150px;
+}
+nav .blogNav a .title {
+  font-family: "Recoleta", serif;
+  font-size: 1.5em;
+  line-height: 1;
+}
+nav .blogNav:hover {
+  transition-property: all;
+  transition-duration: 0.2s;
+  transition-timing-function: ease-in;
+  background-color: #1a56db;
+}
 @media (min-width: 992px) {
   nav {
     max-height: unset;
