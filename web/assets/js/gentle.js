@@ -86,6 +86,14 @@ $('.hamburger').click(function () {
   $('.link').removeClass('active')
 })
 
+document.addEventListener('click', function (event) {
+  if (!navLinks.contains(event.target) && !menuOpenBtn.contains(event.target)) {
+    navLinks.style.top = '-100vh' // Close the menu
+    $('.hamburger').removeClass('rotate-icon')
+    bodyWrapper.classList.remove('active-nav')
+  }
+})
+
 ////
 ////
 ////---------fix mobile dropdown position----------////
