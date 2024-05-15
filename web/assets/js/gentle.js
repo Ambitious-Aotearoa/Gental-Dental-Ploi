@@ -27,29 +27,38 @@ menuOpenBtn.onclick = toggleMenu
 ////
 ////
 ////---------for body when nav hovers----------////
-let delayTimer
-$('li.nav-hover').hover(
-  function () {
-    // Clear any existing delay timer
-    clearTimeout(delayTimer)
-    // Set a new delay for adding the class
-    delayTimer = setTimeout(() => {
-      $('.body-wrapper').addClass('active-nav')
-      $('html, body').css('overscroll-behavior', 'none')
-      $('body').css('overflow-y', 'hidden')
-    }) // Adjust the delay time (in milliseconds) as needed
-  },
-  function () {
-    // Clear any existing delay timer
-    clearTimeout(delayTimer)
-    // Set a new delay for removing the class
-    delayTimer = setTimeout(() => {
-      $('.body-wrapper').removeClass('active-nav')
-      $('html, body').css('overscroll-behavior', 'auto')
-      $('body').css('overflow-y', 'unset')
-    }) // Adjust the delay time (in milliseconds) as needed
-  }
-)
+
+// Check if it's a touchscreen device
+function isTouchDevice() {
+  return 'ontouchstart' in window || navigator.maxTouchPoints
+}
+
+// Conditionally bind/unbind hover event based on device type
+if (!isTouchDevice()) {
+  let delayTimer
+  $('li.nav-hover').hover(
+    function () {
+      // Clear any existing delay timer
+      clearTimeout(delayTimer)
+      // Set a new delay for adding the class
+      delayTimer = setTimeout(() => {
+        $('.body-wrapper').addClass('active-nav')
+        $('html, body').css('overscroll-behavior', 'none')
+        $('body').css('overflow-y', 'hidden')
+      }, 300) // Adjust the delay time (in milliseconds) as needed
+    },
+    function () {
+      // Clear any existing delay timer
+      clearTimeout(delayTimer)
+      // Set a new delay for removing the class
+      delayTimer = setTimeout(() => {
+        $('.body-wrapper').removeClass('active-nav')
+        $('html, body').css('overscroll-behavior', 'auto')
+        $('body').css('overflow-y', 'unset')
+      }, 300) // Adjust the delay time (in milliseconds) as needed
+    }
+  )
+}
 
 ////
 ////
