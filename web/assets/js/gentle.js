@@ -35,6 +35,8 @@ $('li.nav-hover').hover(
     // Set a new delay for adding the class
     delayTimer = setTimeout(() => {
       $('.body-wrapper').addClass('active-nav')
+      $('html, body').css('overscroll-behavior', 'none')
+      $('body').css('overflow-y', 'hidden')
     }) // Adjust the delay time (in milliseconds) as needed
   },
   function () {
@@ -43,6 +45,8 @@ $('li.nav-hover').hover(
     // Set a new delay for removing the class
     delayTimer = setTimeout(() => {
       $('.body-wrapper').removeClass('active-nav')
+      $('html, body').css('overscroll-behavior', 'auto')
+      $('body').css('overflow-y', 'unset')
     }) // Adjust the delay time (in milliseconds) as needed
   }
 )

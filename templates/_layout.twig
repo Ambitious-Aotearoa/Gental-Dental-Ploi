@@ -18,7 +18,7 @@
 <body {{ attr(bodyAttributes ?? {}) }}>
 
     {% if craft.app.request.segment(1) != 'test' %}
-    {% include '_partials/nav.twig' %}
+        {% include '_partials/nav.twig' %}
     {% endif %}
 
 
@@ -33,7 +33,10 @@
     <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
     <script src="https://kit.fontawesome.com/b3510dc66a.js" crossorigin="anonymous"></script>
     <script type="module" src="/assets/js/script.js"></script>
-    <script type="module" src="/assets/js/nav.js"></script>
+    {# <script type="module" src="/assets/js/nav.js"></script> #}
+        {% if craft.app.request.segment(1) != 'test' %}
+          <script type="module" src="/assets/js/nav.js"></script>
+    {% endif %}
   {% endblock %}
 </body>
 </html>
