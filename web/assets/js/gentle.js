@@ -16,7 +16,7 @@ window.addEventListener('resize', () => {
 
 ////
 ////
-////---------NAVIGATION DROPDOWN----------////
+////---------NAVIGATION DROPDOWN Mobile----------////
 function toggleMenu() {
   if (navLinks.style.top === '70px') {
     navLinks.style.top = '-100vh' // Close the menu
@@ -29,6 +29,29 @@ function toggleMenu() {
 
 // Use menuOpenBtn to toggle the menu state
 menuOpenBtn.onclick = toggleMenu
+
+////
+////
+////---------for body when nav hovers----------////
+let delayTimer
+$('li.nav-hover').hover(
+  function () {
+    // Clear any existing delay timer
+    clearTimeout(delayTimer)
+    // Set a new delay for adding the class
+    delayTimer = setTimeout(() => {
+      $('.body-wrapper').addClass('active-nav')
+    }) // Adjust the delay time (in milliseconds) as needed
+  },
+  function () {
+    // Clear any existing delay timer
+    clearTimeout(delayTimer)
+    // Set a new delay for removing the class
+    delayTimer = setTimeout(() => {
+      $('.body-wrapper').removeClass('active-nav')
+    }) // Adjust the delay time (in milliseconds) as needed
+  }
+)
 
 ////
 ////
@@ -55,29 +78,10 @@ $(document).keydown(function (event) {
   }
 })
 
-////
-////
-////---------for body when nav hovers----------////
-let delayTimer
-
-$('li.nav-hover').hover(
-  function () {
-    // Clear any existing delay timer
-    clearTimeout(delayTimer)
-    // Set a new delay for adding the class
-    delayTimer = setTimeout(() => {
-      $('.body-wrapper').addClass('active-nav')
-    }) // Adjust the delay time (in milliseconds) as needed
-  },
-  function () {
-    // Clear any existing delay timer
-    clearTimeout(delayTimer)
-    // Set a new delay for removing the class
-    delayTimer = setTimeout(() => {
-      $('.body-wrapper').removeClass('active-nav')
-    }) // Adjust the delay time (in milliseconds) as needed
-  }
-)
+// Function to remove active class when hamburger icon is clicked
+$('.hamburger').click(function () {
+  $('.link').removeClass('active')
+})
 
 ////
 ////

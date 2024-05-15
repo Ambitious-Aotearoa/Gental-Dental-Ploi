@@ -3296,9 +3296,12 @@ section{
             }
         }
     }
-    .logo{
-        z-index: 2;
+    .topNav{
+        z-index: 20;
         position: relative;
+        .logo{
+            width: 100px;
+        }
     }
 
     .bg-100{
@@ -3326,6 +3329,17 @@ section{
 
         .hamburger{
             display: block;
+        }
+
+        .logo{
+            padding:10px $base;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+            img{
+              width:100px;
+            }
         }
     
     
