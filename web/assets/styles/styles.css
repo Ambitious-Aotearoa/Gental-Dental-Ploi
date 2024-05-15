@@ -2927,10 +2927,6 @@ section {
   padding-top: 0;
 }
 .test .body-wrapper.active-nav:after {
-  transition-delay: 0.25s;
-  transition-property: all;
-  transition-duration: 0.2s;
-  transition-timing-function: ease-in;
   opacity: 1;
   content: "";
   position: absolute;
@@ -2974,7 +2970,7 @@ section {
   display: block;
 }
 .test nav .hamburger i {
-  color: #fff;
+  color: orange;
 }
 .test nav .logo {
   padding: 10px 6vw;

@@ -3282,8 +3282,6 @@ section{
         padding-top: 0;
         &.active-nav{
             &:after{
-                transition-delay: 0.25s;
-                @include transition;
                 opacity: 1;
                 content:'';
                 position: absolute;
@@ -3332,7 +3330,7 @@ section{
         .hamburger{
             display: block;
             i{
-                color:$white;
+                color:orange;
             }
         }
 
@@ -3369,8 +3367,6 @@ section{
             width: 100%;
             background-color:$white;
             justify-content: space-between;
-            // max-height: calc(100vh - 70px);
-            // overflow-y: scroll;
             .arrow {
                 text-align: center;
                 display: inline-block;
@@ -3482,7 +3478,6 @@ section{
     }
     
      @media (min-width: 1024px) and (hover: hover) and (pointer: fine) {
-    //  @media (min-width: 1024px){
         nav{
             .hamburger {
                 display: none;

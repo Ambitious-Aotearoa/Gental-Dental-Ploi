@@ -45,7 +45,7 @@ if (!isTouchDevice()) {
         $('.body-wrapper').addClass('active-nav')
         $('html, body').css('overscroll-behavior', 'none')
         $('body').css('overflow-y', 'hidden')
-      }, 300) // Adjust the delay time (in milliseconds) as needed
+      }) // Adjust the delay time (in milliseconds) as needed
     },
     function () {
       // Clear any existing delay timer
@@ -55,7 +55,7 @@ if (!isTouchDevice()) {
         $('.body-wrapper').removeClass('active-nav')
         $('html, body').css('overscroll-behavior', 'auto')
         $('body').css('overflow-y', 'unset')
-      }, 300) // Adjust the delay time (in milliseconds) as needed
+      }) // Adjust the delay time (in milliseconds) as needed
     }
   )
 }
