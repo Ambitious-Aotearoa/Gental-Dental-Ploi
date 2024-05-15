@@ -11,13 +11,13 @@ function toggleMenu() {
     navLinks.style.top = '-100vh' // Close the menu
     $('.hamburger').removeClass('rotate-icon')
     bodyWrapper.classList.remove('active-nav') // Remove active-nav class
-    $('html, body').css('overscroll-behavior', 'auto')
+    $('html').css('overscroll-behavior', 'auto')
     $('body').css('overflow-y', 'unset')
   } else {
     navLinks.style.top = '70px' // Open the menu
     $('.hamburger').addClass('rotate-icon')
     bodyWrapper.classList.add('active-nav') // Add active-nav class
-    $('html, body').css('overscroll-behavior', 'none')
+    $('html').css('overscroll-behavior', 'none')
     $('body').css('overflow-y', 'hidden')
   }
 }
@@ -43,7 +43,7 @@ if (!isTouchDevice()) {
       // Set a new delay for adding the class
       delayTimer = setTimeout(() => {
         $('.body-wrapper').addClass('active-nav')
-        $('html, body').css('overscroll-behavior', 'none')
+        $('html').css('overscroll-behavior', 'none')
         $('body').css('overflow-y', 'hidden')
       }) // Adjust the delay time (in milliseconds) as needed
     },
@@ -53,7 +53,7 @@ if (!isTouchDevice()) {
       // Set a new delay for removing the class
       delayTimer = setTimeout(() => {
         $('.body-wrapper').removeClass('active-nav')
-        $('html, body').css('overscroll-behavior', 'auto')
+        $('html').css('overscroll-behavior', 'auto')
         $('body').css('overflow-y', 'unset')
       }) // Adjust the delay time (in milliseconds) as needed
     }
