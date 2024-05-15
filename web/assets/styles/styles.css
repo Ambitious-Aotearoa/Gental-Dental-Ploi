@@ -3015,7 +3015,7 @@ section {
   padding: 1vw 0;
 }
 .test nav .navbar ul.links li.link .sub-menu ul.new-wrapper li a img {
-  max-width: 2.2em;
+  width: 2.2em;
   margin-right: 1em;
 }
 .test nav .navbar ul.links li.link .sub-menu .div-wrap p:not(.new-wrapper p) {
@@ -3134,16 +3134,35 @@ section {
   .test nav .navbar ul.links li.link:hover .sub-menu.services-sub-menu {
     width: 100%;
     flex-wrap: wrap;
+    padding-left: 1em;
   }
   .test nav .navbar ul.links li.link:hover .sub-menu.services-sub-menu .div-wrap {
     width: 20%;
-    padding: 0 3vw;
   }
   .test nav .navbar ul.links li.link:hover .sub-menu.services-sub-menu .div-wrap .new-wrapper {
-    padding-left: 0;
+    padding: 0;
+    font-size: 0.9em;
+  }
+  .test nav .navbar ul.links li.link:hover .sub-menu.services-sub-menu .div-wrap .new-wrapper img {
+    width: 1.3em;
   }
   .test nav .navbar ul.links li.link:hover .sub-menu.services-sub-menu .blogNav {
+    margin-top: 0;
     width: 20%;
+    padding-bottom: 2em;
+  }
+}
+@media (min-width: 1200px) and (hover: hover) and (pointer: fine) {
+  .test nav .navbar ul.links li.link:hover .sub-menu.services-sub-menu .div-wrap {
+    padding-bottom: 1.5em;
+  }
+  .test nav .navbar ul.links li.link:hover .sub-menu.services-sub-menu .div-wrap .new-wrapper {
+    font-size: 1em;
+  }
+}
+@media (min-width: 1366px) and (hover: hover) and (pointer: fine) {
+  .test nav .navbar ul.links li.link:hover .sub-menu.services-sub-menu .div-wrap .new-wrapper img {
+    width: 2em;
   }
 }
 
