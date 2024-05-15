@@ -2974,7 +2974,7 @@ section {
   display: block;
 }
 .test nav .hamburger i {
-  color: pink;
+  color: #fff;
 }
 .test nav .logo {
   padding: 10px 6vw;
