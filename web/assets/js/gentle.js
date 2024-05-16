@@ -7,49 +7,49 @@ let bodyWrapper = document.querySelector('.body-wrapper')
 
 ////
 ////
-////---------NAVIGATION DROPDOWN Mobile----------////
-// function toggleMenu() {
-//   if (navLinks.style.top === '70px') {
-//     navLinks.style.top = '-100vh' // Close the menu
-//     $('.hamburger').removeClass('rotate-icon')
-//     bodyWrapper.classList.remove('active-nav') // Remove active-nav class
-//   } else {
-//     navLinks.style.top = '70px' // Open the menu
-//     $('.hamburger').addClass('rotate-icon')
-//     bodyWrapper.classList.add('active-nav') // Add active-nav class
-//   }
-// }
-// // Use menuOpenBtn to toggle the menu state
-// menuOpenBtn.onclick = toggleMenu
-
-function openMenu() {
-  navLinks.style.top = '70px'
-  $('.hamburger').addClass('rotate-icon')
-  bodyWrapper.classList.add('active-nav')
-  $('html').css('overscroll-behavior', 'none')
-  $('body').css('overflow-y', 'hidden')
-}
-
-// Function to close the menu and remove CSS classes
-function closeMenu() {
-  navLinks.style.top = '-100vh'
-  $('.hamburger').removeClass('rotate-icon')
-  bodyWrapper.classList.remove('active-nav')
-  $('html').css('overscroll-behavior', 'auto')
-  $('body').css('overflow-y', 'unset')
-}
-
-// Function to toggle menu state
+//---------NAVIGATION DROPDOWN Mobile----------////
 function toggleMenu() {
   if (navLinks.style.top === '70px') {
-    closeMenu() // Close the menu
+    navLinks.style.top = '-100vh' // Close the menu
+    $('.hamburger').removeClass('rotate-icon')
+    bodyWrapper.classList.remove('active-nav') // Remove active-nav class
   } else {
-    openMenu() // Open the menu
+    navLinks.style.top = '70px' // Open the menu
+    $('.hamburger').addClass('rotate-icon')
+    bodyWrapper.classList.add('active-nav') // Add active-nav class
   }
 }
-
 // Use menuOpenBtn to toggle the menu state
 menuOpenBtn.onclick = toggleMenu
+
+// function openMenu() {
+//   navLinks.style.top = '70px'
+//   $('.hamburger').addClass('rotate-icon')
+//   bodyWrapper.classList.add('active-nav')
+//   $('html').css('overscroll-behavior', 'none')
+//   $('body').css('overflow-y', 'hidden')
+// }
+
+// // Function to close the menu and remove CSS classes
+// function closeMenu() {
+//   navLinks.style.top = '-100vh'
+//   $('.hamburger').removeClass('rotate-icon')
+//   bodyWrapper.classList.remove('active-nav')
+//   $('html').css('overscroll-behavior', 'auto')
+//   $('body').css('overflow-y', 'unset')
+// }
+
+// // Function to toggle menu state
+// function toggleMenu() {
+//   if (navLinks.style.top === '70px') {
+//     closeMenu() // Close the menu
+//   } else {
+//     openMenu() // Open the menu
+//   }
+// }
+
+// // Use menuOpenBtn to toggle the menu state
+// menuOpenBtn.onclick = toggleMenu
 
 ////
 ////

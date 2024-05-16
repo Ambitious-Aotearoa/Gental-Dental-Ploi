@@ -12,11 +12,11 @@ $(function () {
   // Check if there's a hash in the URL
   var hash = window.location.hash
   if (hash) {
-    var navHeight = $('.logo').height()
-    var topLevelHeight = $('.dropdown p').height()
+    var navHeight = $('.topNav').height()
     var tabsOffset = 80
-    var offset = navHeight + topLevelHeight + tabsOffset
+    var offset = navHeight + tabsOffset
 
+    console.log(offset)
     $('html, body').animate(
       {
         scrollTop: $(hash).offset().top - offset,
