@@ -37,6 +37,13 @@ body {
   }
 }
 
+.mobile-active {
+  overflow-y: hidden;
+  touch-action: none;
+  -ms-touch-action: none;
+  height: 100vh;
+}
+
 .body-wrapper {
   transition-property: all;
   transition-duration: 0.2s;
