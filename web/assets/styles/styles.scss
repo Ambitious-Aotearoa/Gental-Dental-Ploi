@@ -2897,57 +2897,52 @@ header{
     background-color: $accent-900;
     z-index: 5;
     width: 100%;
-    .logo{
-      padding:10px calc(1em + 20px);
-      display: flex;
-      flex-direction: row;
-      justify-content: space-between;
-      align-items: center;
-      img{
-        width:100px;
-        @media #{$mq-retina}{
-            width: 12vw;
-        }
-      }
-      .bttn{
-        margin-top:0;
-      }
-    }
-    .call{
-
-        .freecall{
-            color:$white;
-            display: flex;
-            align-items: center;
-            svg{
-                margin-right:10px;
-            }
-            &:hover{
-                color: $base-accent-color;
-            }
-        }
-        .bttn{
-            display: none;
-        }
-
-
-    }
-
     .topNav{
         z-index: 20;
         position: relative;
-    }
+        padding:10px;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        img{
+            width:100px;
+            @media #{$mq-xxlarge}{
+                width: 12vw;
+            }
+        }
 
-    .hamburger{
-        display: block;
-        font-size:$base-font-size*1.5;
-        i{
-            color:$white;
+        .call{
+            .freecall{
+                color:$white;
+                display: flex;
+                align-items: center;
+                svg{
+                    margin-right:10px;
+                }
+                &:hover{
+                    color: $base-accent-color;
+                }
+            }
+            .bttn{
+                display: none;
+                margin-top:0;
+            }
+        }
+
+        .hamburger{
+            display: block;
+            font-size:$base-font-size*1.5;
+            i{
+                color:$white;
+            }
         }
     }
 
-    @media (min-width:992px){
-      .call{
+
+
+    @media (min-width:700px){
+      .topNav .call{
         display: flex;
         align-items: center;
         .bttn{
@@ -2955,23 +2950,18 @@ header{
             margin-left: $base-font-size*2;
         }
       }
-
     }
 
+    @media (min-width:1024px){
+        .topNav{
+            padding:10px calc(1em + 20px);
+        }
+
+    }
   }
   
 
-
-
-
-
-
-
-
-
-
-
-    nav {
+ nav {
         position: fixed;
         top: 0;
         left: 0;
@@ -2989,11 +2979,6 @@ header{
                 }
             }
         }
-
-
-
-
-    
           //mobile navigation .click event in js. Desktop based on hover
         .navbar .nav-links-wrapper ul.links .link.active .sub-menu{
             display: flex;
@@ -3088,12 +3073,12 @@ header{
                         }
 
                         .blogNav{
-
                             margin-top: $base-font-size*1.5;
                             padding:$base-font-size;
                             a{
                               text-align: left;
                               .date{
+                                margin-top:$base-font-size;
                                 color:$base-accent-color
                               }
                               div{
@@ -3107,6 +3092,8 @@ header{
                                 font-family: $header-font;
                                 font-size:$base-font-size*1.5;
                                 line-height: 1;
+                                margin-top:$base-font-size;
+                                margin-bottom:$base-font-size;
                               }
                             }
                             &:hover{
@@ -3125,7 +3112,7 @@ header{
     
      @media (min-width: 1024px) and (hover: hover) and (pointer: fine) {
         nav{
-            .hamburger {
+            .topNav .hamburger {
                 display: none;
             }
 
@@ -3151,9 +3138,20 @@ header{
                     li.link {
                         display: flex;
                         align-items: center;
+                        justify-content: center;
                         list-style: none;
                         border-bottom-width:0;
                         width: 100%;
+
+
+                        &:first-of-type{
+                            justify-content: flex-start; 
+                        }
+
+                        &:last-of-type{
+                            padding-right:calc(1em + 20px); 
+                            justify-content: flex-end; 
+                        }
                         .arrow{
                             position: relative;
                             right: unset;
@@ -3209,7 +3207,9 @@ header{
                                 flex-wrap: wrap;
                                 padding-left: $base-font-size;
                                 .div-wrap{
-                                    width: 20%;
+                                    // width: 20%;
+                                    // flex-basis
+                                    flex:1;
                                     .new-wrapper{
                                         padding: 0;
                                         font-size: $base-font-size*0.9;
@@ -3220,8 +3220,9 @@ header{
                                 }
                                 .blogNav{
                                     margin-top: 0;
-                                    width: 20%;
-                                    padding-bottom: $base-font-size*2;
+                                    //width: 20%;
+                                    flex:1.3;
+                                    padding: $base-font-size*2;
                                 }
                             }
                             

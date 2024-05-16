@@ -2619,57 +2619,58 @@ header {
   z-index: 5;
   width: 100%;
 }
-header .logo {
-  padding: 10px calc(1em + 20px);
+header .topNav {
+  z-index: 20;
+  position: relative;
+  padding: 10px;
   display: flex;
   flex-direction: row;
   justify-content: space-between;
   align-items: center;
 }
-header .logo img {
+header .topNav img {
   width: 100px;
 }
-@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
-  header .logo img {
+@media (min-width: 220em) {
+  header .topNav img {
     width: 12vw;
   }
 }
-header .logo .bttn {
-  margin-top: 0;
-}
-header .call .freecall {
+header .topNav .call .freecall {
   color: #fff;
   display: flex;
   align-items: center;
 }
-header .call .freecall svg {
+header .topNav .call .freecall svg {
   margin-right: 10px;
 }
-header .call .freecall:hover {
+header .topNav .call .freecall:hover {
   color: #2cdcac;
 }
-header .call .bttn {
+header .topNav .call .bttn {
   display: none;
+  margin-top: 0;
 }
-header .topNav {
-  z-index: 20;
-  position: relative;
-}
-header .hamburger {
+header .topNav .hamburger {
   display: block;
   font-size: 1.5em;
 }
-header .hamburger i {
+header .topNav .hamburger i {
   color: #fff;
 }
-@media (min-width: 992px) {
-  header .call {
+@media (min-width: 700px) {
+  header .topNav .call {
     display: flex;
     align-items: center;
   }
-  header .call .bttn {
+  header .topNav .call .bttn {
     display: block;
     margin-left: 2em;
+  }
+}
+@media (min-width: 1024px) {
+  header .topNav {
+    padding: 10px calc(1em + 20px);
   }
 }
 
@@ -2775,6 +2776,7 @@ nav .navbar ul.links li.link .sub-menu .blogNav a {
   text-align: left;
 }
 nav .navbar ul.links li.link .sub-menu .blogNav a .date {
+  margin-top: 1em;
   color: #2cdcac;
 }
 nav .navbar ul.links li.link .sub-menu .blogNav a div {
@@ -2788,6 +2790,8 @@ nav .navbar ul.links li.link .sub-menu .blogNav a .title {
   font-family: "Recoleta", serif;
   font-size: 1.5em;
   line-height: 1;
+  margin-top: 1em;
+  margin-bottom: 1em;
 }
 nav .navbar ul.links li.link .sub-menu .blogNav:hover {
   transition-property: all;
@@ -2797,7 +2801,7 @@ nav .navbar ul.links li.link .sub-menu .blogNav:hover {
 }
 
 @media (min-width: 1024px) and (hover: hover) and (pointer: fine) {
-  nav .hamburger {
+  nav .topNav .hamburger {
     display: none;
   }
   nav .navbar {
@@ -2822,9 +2826,17 @@ nav .navbar ul.links li.link .sub-menu .blogNav:hover {
   nav .navbar ul.links li.link {
     display: flex;
     align-items: center;
+    justify-content: center;
     list-style: none;
     border-bottom-width: 0;
     width: 100%;
+  }
+  nav .navbar ul.links li.link:first-of-type {
+    justify-content: flex-start;
+  }
+  nav .navbar ul.links li.link:last-of-type {
+    padding-right: calc(1em + 20px);
+    justify-content: flex-end;
   }
   nav .navbar ul.links li.link .arrow {
     position: relative;
@@ -2876,7 +2888,7 @@ nav .navbar ul.links li.link .sub-menu .blogNav:hover {
     padding-left: 1em;
   }
   nav .navbar ul.links li.link .sub-menu.services-sub-menu .div-wrap {
-    width: 20%;
+    flex: 1;
   }
   nav .navbar ul.links li.link .sub-menu.services-sub-menu .div-wrap .new-wrapper {
     padding: 0;
@@ -2887,8 +2899,8 @@ nav .navbar ul.links li.link .sub-menu .blogNav:hover {
   }
   nav .navbar ul.links li.link .sub-menu.services-sub-menu .blogNav {
     margin-top: 0;
-    width: 20%;
-    padding-bottom: 2em;
+    flex: 1.3;
+    padding: 2em;
   }
   nav .navbar ul.links li.link:hover > .arrow {
     transform: rotate(180deg);
