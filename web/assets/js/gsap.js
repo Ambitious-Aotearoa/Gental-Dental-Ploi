@@ -13,9 +13,9 @@ function marquee() {
 }
 
 function startPoint() {
-  return window.innerWidth <= 991 ? '.logo' : 'header'
+  return window.innerWidth <= 991 ? '70' : '130'
 }
-var offset = $(startPoint()).outerHeight(true)
+var offset = startPoint()
 
 function scrollPoint() {
   return window.innerWidth <= 991 ? '-125' : '-100'
