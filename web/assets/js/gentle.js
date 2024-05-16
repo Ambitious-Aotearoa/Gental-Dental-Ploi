@@ -8,17 +8,46 @@ let bodyWrapper = document.querySelector('.body-wrapper')
 ////
 ////
 ////---------NAVIGATION DROPDOWN Mobile----------////
+// function toggleMenu() {
+//   if (navLinks.style.top === '70px') {
+//     navLinks.style.top = '-100vh' // Close the menu
+//     $('.hamburger').removeClass('rotate-icon')
+//     bodyWrapper.classList.remove('active-nav') // Remove active-nav class
+//   } else {
+//     navLinks.style.top = '70px' // Open the menu
+//     $('.hamburger').addClass('rotate-icon')
+//     bodyWrapper.classList.add('active-nav') // Add active-nav class
+//   }
+// }
+// // Use menuOpenBtn to toggle the menu state
+// menuOpenBtn.onclick = toggleMenu
+
+function openMenu() {
+  navLinks.style.top = '70px'
+  $('.hamburger').addClass('rotate-icon')
+  bodyWrapper.classList.add('active-nav')
+  $('html').css('overscroll-behavior', 'none')
+  $('body').css('overflow-y', 'hidden')
+}
+
+// Function to close the menu and remove CSS classes
+function closeMenu() {
+  navLinks.style.top = '-100vh'
+  $('.hamburger').removeClass('rotate-icon')
+  bodyWrapper.classList.remove('active-nav')
+  $('html').css('overscroll-behavior', 'auto')
+  $('body').css('overflow-y', 'unset')
+}
+
+// Function to toggle menu state
 function toggleMenu() {
   if (navLinks.style.top === '70px') {
-    navLinks.style.top = '-100vh' // Close the menu
-    $('.hamburger').removeClass('rotate-icon')
-    bodyWrapper.classList.remove('active-nav') // Remove active-nav class
+    closeMenu() // Close the menu
   } else {
-    navLinks.style.top = '70px' // Open the menu
-    $('.hamburger').addClass('rotate-icon')
-    bodyWrapper.classList.add('active-nav') // Add active-nav class
+    openMenu() // Open the menu
   }
 }
+
 // Use menuOpenBtn to toggle the menu state
 menuOpenBtn.onclick = toggleMenu
 
@@ -27,36 +56,36 @@ menuOpenBtn.onclick = toggleMenu
 ////---------for body when nav hovers----------////
 
 // Check if it's a touchscreen device
-function isTouchDevice() {
-  return 'ontouchstart' in window || navigator.maxTouchPoints
-}
+// function isTouchDevice() {
+//   return 'ontouchstart' in window || navigator.maxTouchPoints
+// }
 
-// Conditionally bind/unbind hover event based on device type
-if (!isTouchDevice()) {
-  let delayTimer
-  $('li.nav-hover').hover(
-    function () {
-      // Clear any existing delay timer
-      clearTimeout(delayTimer)
-      // Set a new delay for adding the class
-      delayTimer = setTimeout(() => {
-        $('.body-wrapper').addClass('active-nav')
-        $('html').css('overscroll-behavior', 'none')
-        $('body').css('overflow-y', 'hidden')
-      }) // Adjust the delay time (in milliseconds) as needed
-    },
-    function () {
-      // Clear any existing delay timer
-      clearTimeout(delayTimer)
-      // Set a new delay for removing the class
-      delayTimer = setTimeout(() => {
-        $('.body-wrapper').removeClass('active-nav')
-        $('html').css('overscroll-behavior', 'auto')
-        $('body').css('overflow-y', 'unset')
-      }) // Adjust the delay time (in milliseconds) as needed
-    }
-  )
-}
+// // Conditionally bind/unbind hover event based on device type
+// if (!isTouchDevice()) {
+//   let delayTimer
+//   $('li.nav-hover').hover(
+//     function () {
+//       // Clear any existing delay timer
+//       clearTimeout(delayTimer)
+//       // Set a new delay for adding the class
+//       delayTimer = setTimeout(() => {
+//         $('.body-wrapper').addClass('active-nav')
+//         $('html').css('overscroll-behavior', 'none')
+//         $('body').css('overflow-y', 'hidden')
+//       }) // Adjust the delay time (in milliseconds) as needed
+//     },
+//     function () {
+//       // Clear any existing delay timer
+//       clearTimeout(delayTimer)
+//       // Set a new delay for removing the class
+//       delayTimer = setTimeout(() => {
+//         $('.body-wrapper').removeClass('active-nav')
+//         $('html').css('overscroll-behavior', 'auto')
+//         $('body').css('overflow-y', 'unset')
+//       }) // Adjust the delay time (in milliseconds) as needed
+//     }
+//   )
+// }
 
 ////
 ////
