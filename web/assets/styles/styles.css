@@ -144,6 +144,7 @@ ul {
  */
 p {
   margin: 0 0 1em;
+  text-wrap: balance;
 }
 
 .text-center {
@@ -2708,6 +2709,7 @@ nav .navbar .arrow {
   z-index: 10;
   position: relative;
   color: #2cdcac;
+  font-size: 1.5em;
 }
 nav .navbar .nav-links-wrapper {
   position: fixed;
