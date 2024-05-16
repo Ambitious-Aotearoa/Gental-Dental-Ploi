@@ -12,22 +12,17 @@ function marquee() {
     .totalProgress(0.5)
 }
 
-function startPoint() {
-  return window.innerWidth <= 991 ? '70' : '130'
-}
-var offset = startPoint()
-
-function scrollPoint() {
-  return window.innerWidth <= 991 ? '-125' : '-100'
-}
-
+//   function animation() {
+let scrollPoint = window.innerWidth <= 991 ? '-125' : '-100'
+let navheight = document.querySelector('nav').offsetHeight
 let sections = gsap.utils.toArray('.panel')
+
 gsap.to(sections, {
-  xPercent: scrollPoint() * (sections.length - 1),
+  xPercent: scrollPoint * (sections.length - 1),
   ease: 'none',
   scrollTrigger: {
     trigger: '.container',
-    start: 'top top+=' + offset,
+    start: 'top top+=' + navheight,
     pin: true,
     scrub: 1,
     end: () => '+=' + document.querySelector('.container').offsetWidth,
@@ -36,3 +31,11 @@ gsap.to(sections, {
     // },
   },
 })
+
+//   let mm = gsap.matchMedia()
+//   mm.add('(max-width: 1023px)', () => {
+//     animation()
+//   })
+//   mm.add('(min-width: 1024px)', () => {
+//     animation()
+//   })
