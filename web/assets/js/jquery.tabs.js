@@ -20,13 +20,11 @@ $(document).ready(function () {
     var tabss = $('.r-tabs-accordion-title.r-tabs-state-active').outerHeight()
     var navHeight = topNav + navBar + tabss
 
-    // console.log(topNav, ',', navBar, ',', tabss)
-
     $('html, body').animate(
       {
         scrollTop: offsetTop - navHeight,
       },
       600
-    ) // Animate scroll to the top of the target tab content
+    )
   })
 })
