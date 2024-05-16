@@ -36,7 +36,7 @@
           <div class="form-content">
             <div class="forms">
               {# <label for="email" class="_form-label">Email*</label> #}
-              <input type="text" id="email" name="email" placeholder="Enter your email address here" required/>
+              <input autocomplete='email', type="text" id="email" name="email" placeholder="Enter your email address here" required/>
             </div>
             <div class="bttn {% block class %} default {% endblock %}">
               <a href={% block url %} #mail {% endblock %}>

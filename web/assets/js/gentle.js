@@ -1,3 +1,5 @@
+document.cookie = 'cookieName=value; SameSite=None; Secure'
+
 let navbar = document.querySelector('.navbar')
 let navLinks = document.querySelector('.nav-links-wrapper')
 let menuOpenBtn = document.querySelector('.hamburger')
@@ -97,16 +99,34 @@ document.addEventListener('click', function (event) {
 ////
 ////
 ////---------fix mobile dropdown position----------////
+// $(function () {
+//   // fix mobile dropdown position
+//   var hash = window.location.hash
+//   if (hash) {
+//     var navHeight = $('nav').innerHeight()
+//     $('html, body').animate(
+//       {
+//         scrollTop: $(hash).offset().top - navHeight,
+//       },
+//       300
+//     )
+//   }
+// })
 $(function () {
-  // fix mobile dropdown position
   var hash = window.location.hash
   if (hash) {
-    var navHeight = $('nav').innerHeight()
-    $('html, body').animate(
-      {
-        scrollTop: $(hash).offset().top - navHeight,
-      },
-      300
-    )
+    var targetElement = $(hash)
+    if (targetElement.length) {
+      // Check if the element exists
+      var navHeight = $('nav').innerHeight()
+      $('html, body').animate(
+        {
+          scrollTop: targetElement.offset().top - navHeight,
+        },
+        300
+      )
+    } else {
+      console.error('Hash target element not found:', hash)
+    }
   }
 })

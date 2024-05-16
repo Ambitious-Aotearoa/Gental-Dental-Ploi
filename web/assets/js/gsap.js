@@ -31,11 +31,3 @@ gsap.to(sections, {
     // },
   },
 })
-
-//   let mm = gsap.matchMedia()
-//   mm.add('(max-width: 1023px)', () => {
-//     animation()
-//   })
-//   mm.add('(min-width: 1024px)', () => {
-//     animation()
-//   })
