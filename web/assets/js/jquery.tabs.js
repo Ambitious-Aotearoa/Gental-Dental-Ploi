@@ -8,20 +8,23 @@ $(document).ready(function () {
   })
 })
 
-$(function () {
-  // Check if there's a hash in the URL
-  var hash = window.location.hash
-  if (hash) {
-    var navHeight = $('.topNav').height()
-    var tabsOffset = 80
-    var offset = navHeight + tabsOffset
+$(document).ready(function () {
+  $('#horizontalTab a').on('click', function (event) {
+    event.preventDefault() // Prevent default anchor behavior
 
-    console.log(offset)
+    var target = $(this).attr('href') // Get the target tab content ID
+    var offsetTop = $(target).offset().top // Calculate the top offset position of the target tab content
+
+    var topNav = $('.topNav').outerHeight()
+    var navBar = $('.navbar').outerHeight()
+
+    var navHeight = topNav + navBar
+
     $('html, body').animate(
       {
-        scrollTop: $(hash).offset().top - offset,
+        scrollTop: offsetTop - navHeight,
       },
-      300
-    )
-  }
+      600
+    ) // Animate scroll to the top of the target tab content
+  })
 })

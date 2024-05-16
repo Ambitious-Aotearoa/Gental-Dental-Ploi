@@ -1,7 +1,7 @@
 {% set contact = craft.entries().section('contactUs').all() %}
 <div class="bg-white tabs-wrapper">
     <div id="horizontalTab" >
-        <ul>
+        <ul class="tabs">
             {% for entry in contact %} 
             {% for block in entry.locationsMatrix %}
             {% if block.type == 'informationPoints' %}
@@ -20,7 +20,7 @@
         {% for entry in contact %} 
         {% for block in entry.locationsMatrix %}
         {% if block.type == 'informationPoints' %}
-            <div id="tab-{{ loop.index }}">
+            <div id="tab-{{ loop.index }}" class="tab-content">
                 <div class="flex-wrap bg-900 tabs-pad dark contact-pad">
                     <div class="heading-wrap">
                         {% if block.locationName %}
