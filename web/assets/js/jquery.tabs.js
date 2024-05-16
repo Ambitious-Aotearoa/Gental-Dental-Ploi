@@ -17,8 +17,10 @@ $(document).ready(function () {
 
     var topNav = $('.topNav').outerHeight()
     var navBar = $('.navbar').outerHeight()
+    var tabss = $('.r-tabs-accordion-title.r-tabs-state-active').outerHeight()
+    var navHeight = topNav + navBar + tabss
 
-    var navHeight = topNav + navBar
+    // console.log(topNav, ',', navBar, ',', tabss)
 
     $('html, body').animate(
       {
