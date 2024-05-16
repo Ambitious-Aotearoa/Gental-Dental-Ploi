@@ -31,7 +31,7 @@ body {
   line-height: 1.57;
   opacity: 1;
 }
-@media (min-width: 126em) {
+@media (min-width: 220em) {
   body {
     font-size: 2em;
   }
@@ -205,7 +205,7 @@ h3 {
   margin-top: 40px;
   font-weight: 500;
 }
-@media (min-width: 126em) {
+@media (min-width: 220em) {
   .intro p {
     margin-top: 3vw;
   }
@@ -706,7 +706,7 @@ h2.pad-t {
     padding-left: 2.4em;
   }
 }
-@media (min-width: 126em) {
+@media (min-width: 220em) {
   .num-point div {
     padding: 1.5em;
   }
@@ -1147,7 +1147,7 @@ h2.pad-t {
     width: calc(25% - 20px);
   }
 }
-@media (min-width: 126em) {
+@media (min-width: 220em) {
   .about-us .team .wrapper h3 {
     font-size: 1.5vw;
   }
@@ -2629,6 +2629,11 @@ header .logo {
 header .logo img {
   width: 100px;
 }
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+  header .logo img {
+    width: 12vw;
+  }
+}
 header .logo .bttn {
   margin-top: 0;
 }
@@ -2649,14 +2654,6 @@ header .call .bttn {
 header .topNav {
   z-index: 20;
   position: relative;
-}
-header .topNav .logo {
-  width: 100px;
-}
-@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
-  header .topNav .logo {
-    width: 6vw;
-  }
 }
 header .hamburger {
   display: block;

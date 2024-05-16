@@ -2905,6 +2905,9 @@ header{
       align-items: center;
       img{
         width:100px;
+        @media #{$mq-retina}{
+            width: 12vw;
+        }
       }
       .bttn{
         margin-top:0;
@@ -2933,12 +2936,6 @@ header{
     .topNav{
         z-index: 20;
         position: relative;
-        .logo{
-            width: 100px;
-            @media #{$mq-retina}{
-                width: 6vw;
-            }
-        }
     }
 
     .hamburger{
