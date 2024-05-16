@@ -52,6 +52,9 @@ body {
     touch-action: none;
     -ms-touch-action: none;
     height: 100vh;
+    .body-wrapper{
+        opacity: .5;
+    }
 }
 
 
@@ -59,11 +62,11 @@ body {
 
 .body-wrapper{
     @include transition;
-    &.functionClass{
-        @include transition;
-        position: relative;
-        filter: brightness(.8) grayscale(.3) opacity(.5) saturate(.9);
-    }
+    // &.functionClass{
+    //     @include transition;
+    //     position: relative;
+    //     filter: brightness(.8) grayscale(.3) opacity(.5) saturate(.9);
+    // }
     padding-top:100px;
 
     @media #{$mq-medium}{
