@@ -13,12 +13,12 @@ function toggleMenu() {
     navLinks.style.top = '-100vh' // Close the menu
     $('.hamburger').removeClass('rotate-icon')
     bodyWrapper.classList.remove('active-nav') // Remove active-nav class
-    $('body').removeClass('mobile-active')
+    $('body').removeClass('nav-active')
   } else {
     navLinks.style.top = '70px' // Open the menu
     $('.hamburger').addClass('rotate-icon')
     bodyWrapper.classList.add('active-nav') // Add active-nav class
-    $('body').addClass('mobile-active')
+    $('body').addClass('nav-active')
   }
 }
 // Use menuOpenBtn to toggle the menu state
@@ -40,21 +40,14 @@ if (!isTouchDevice()) {
     function () {
       // Clear any existing delay timer
       clearTimeout(delayTimer)
-      // Set a new delay for adding the class
       delayTimer = setTimeout(() => {
-        $('.body-wrapper').addClass('active-nav')
-        $('html').css('overscroll-behavior', 'none')
-        $('body').css('overflow-y', 'hidden')
+        $('body').addClass('nav-active')
       }) // Adjust the delay time (in milliseconds) as needed
     },
     function () {
-      // Clear any existing delay timer
       clearTimeout(delayTimer)
-      // Set a new delay for removing the class
       delayTimer = setTimeout(() => {
-        $('.body-wrapper').removeClass('active-nav')
-        $('html').css('overscroll-behavior', 'auto')
-        $('body').css('overflow-y', 'unset')
+        $('body').removeClass('nav-active')
       }) // Adjust the delay time (in milliseconds) as needed
     }
   )
@@ -63,7 +56,7 @@ if (!isTouchDevice()) {
 ////
 ////
 ////---------FOR DROPDOWNS/SUBMENUS ON MOBILE----------////
-
+////ADD ACTIVE CLASS TO CSS
 $('.link').click(function (e) {
   //e.preventDefault() // Prevent default link behavior
 
@@ -90,6 +83,7 @@ $('.hamburger').click(function () {
   $('.link').removeClass('active')
 })
 
+///rotate icons
 document.addEventListener('click', function (event) {
   if (!navLinks.contains(event.target) && !menuOpenBtn.contains(event.target)) {
     navLinks.style.top = '-100vh' // Close the menu
