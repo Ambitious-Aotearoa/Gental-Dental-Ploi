@@ -13,12 +13,12 @@ function toggleMenu() {
     navLinks.style.top = '-100vh' // Close the menu
     $('.hamburger').removeClass('rotate-icon')
     bodyWrapper.classList.remove('active-nav') // Remove active-nav class
-    $('body, html').removeClass('mobile-active')
+    $('body').removeClass('mobile-active')
   } else {
     navLinks.style.top = '70px' // Open the menu
     $('.hamburger').addClass('rotate-icon')
     bodyWrapper.classList.add('active-nav') // Add active-nav class
-    $('body, html').addClass('mobile-active')
+    $('body').addClass('mobile-active')
   }
 }
 // Use menuOpenBtn to toggle the menu state
