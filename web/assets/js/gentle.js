@@ -55,37 +55,37 @@ menuOpenBtn.onclick = toggleMenu
 ////
 ////---------for body when nav hovers----------////
 
-// Check if it's a touchscreen device
-// function isTouchDevice() {
-//   return 'ontouchstart' in window || navigator.maxTouchPoints
-// }
+//Check if it's a touchscreen device
+function isTouchDevice() {
+  return 'ontouchstart' in window || navigator.maxTouchPoints
+}
 
-// // Conditionally bind/unbind hover event based on device type
-// if (!isTouchDevice()) {
-//   let delayTimer
-//   $('li.nav-hover').hover(
-//     function () {
-//       // Clear any existing delay timer
-//       clearTimeout(delayTimer)
-//       // Set a new delay for adding the class
-//       delayTimer = setTimeout(() => {
-//         $('.body-wrapper').addClass('active-nav')
-//         $('html').css('overscroll-behavior', 'none')
-//         $('body').css('overflow-y', 'hidden')
-//       }) // Adjust the delay time (in milliseconds) as needed
-//     },
-//     function () {
-//       // Clear any existing delay timer
-//       clearTimeout(delayTimer)
-//       // Set a new delay for removing the class
-//       delayTimer = setTimeout(() => {
-//         $('.body-wrapper').removeClass('active-nav')
-//         $('html').css('overscroll-behavior', 'auto')
-//         $('body').css('overflow-y', 'unset')
-//       }) // Adjust the delay time (in milliseconds) as needed
-//     }
-//   )
-// }
+// Conditionally bind/unbind hover event based on device type
+if (!isTouchDevice()) {
+  let delayTimer
+  $('li.nav-hover').hover(
+    function () {
+      // Clear any existing delay timer
+      clearTimeout(delayTimer)
+      // Set a new delay for adding the class
+      delayTimer = setTimeout(() => {
+        $('.body-wrapper').addClass('active-nav')
+        $('html').css('overscroll-behavior', 'none')
+        $('body').css('overflow-y', 'hidden')
+      }) // Adjust the delay time (in milliseconds) as needed
+    },
+    function () {
+      // Clear any existing delay timer
+      clearTimeout(delayTimer)
+      // Set a new delay for removing the class
+      delayTimer = setTimeout(() => {
+        $('.body-wrapper').removeClass('active-nav')
+        $('html').css('overscroll-behavior', 'auto')
+        $('body').css('overflow-y', 'unset')
+      }) // Adjust the delay time (in milliseconds) as needed
+    }
+  )
+}
 
 ////
 ////
@@ -128,34 +128,16 @@ document.addEventListener('click', function (event) {
 ////
 ////
 ////---------fix mobile dropdown position----------////
-// $(function () {
-//   // fix mobile dropdown position
-//   var hash = window.location.hash
-//   if (hash) {
-//     var navHeight = $('nav').innerHeight()
-//     $('html, body').animate(
-//       {
-//         scrollTop: $(hash).offset().top - navHeight,
-//       },
-//       300
-//     )
-//   }
-// })
 $(function () {
+  // fix mobile dropdown position
   var hash = window.location.hash
   if (hash) {
-    var targetElement = $(hash)
-    if (targetElement.length) {
-      // Check if the element exists
-      var navHeight = $('nav').innerHeight()
-      $('html, body').animate(
-        {
-          scrollTop: targetElement.offset().top - navHeight,
-        },
-        300
-      )
-    } else {
-      console.error('Hash target element not found:', hash)
-    }
+    var navHeight = $('nav').innerHeight()
+    $('html, body').animate(
+      {
+        scrollTop: $(hash).offset().top - navHeight,
+      },
+      300
+    )
   }
 })
