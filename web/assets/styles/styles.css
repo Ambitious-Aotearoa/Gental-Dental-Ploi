@@ -43,6 +43,7 @@ body {
   -ms-touch-action: none;
   height: 100vh;
 }
+.mobile-active .footer,
 .mobile-active .body-wrapper {
   opacity: 0.5;
 }
