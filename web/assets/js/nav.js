@@ -12,12 +12,10 @@ function toggleMenu() {
   if (navLinks.style.top === '70px') {
     navLinks.style.top = '-100vh' // Close the menu
     $('.hamburger').removeClass('rotate-icon')
-    bodyWrapper.classList.remove('active-nav') // Remove active-nav class
     $('body').removeClass('nav-active')
   } else {
     navLinks.style.top = '70px' // Open the menu
     $('.hamburger').addClass('rotate-icon')
-    bodyWrapper.classList.add('active-nav') // Add active-nav class
     $('body').addClass('nav-active')
   }
 }
