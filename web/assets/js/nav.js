@@ -1,5 +1,3 @@
-document.cookie = 'cookieName=value; SameSite=None; Secure'
-
 let navbar = document.querySelector('.navbar')
 let navLinks = document.querySelector('.nav-links-wrapper')
 let menuOpenBtn = document.querySelector('.hamburger')
