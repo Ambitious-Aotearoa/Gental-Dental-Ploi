@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "75b40f667bd75a438fd7c88e3b923ba3",
+    "content-hash": "39c8092a19d5ee20d3965a6dac056063",
     "packages": [
         {
             "name": "albertofem/rsync-lib",
@@ -279,6 +279,59 @@
                 "markdown-extra"
             ],
             "time": "2018-03-26T11:24:36+00:00"
+        },
+        {
+            "name": "cleantalk/craft-antispam",
+            "version": "1.0.0",
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/CleanTalk/craft-antispam/zipball/27a531bb304ed1013fe4110fa81c26dc8ce9d113",
+                "reference": "27a531bb304ed1013fe4110fa81c26dc8ce9d113",
+                "shasum": ""
+            },
+            "require": {
+                "craftcms/cms": "^3|^4"
+            },
+            "type": "craft-plugin",
+            "extra": {
+                "name": "Anti-Spam by CleanTalk, no captcha/recaptcha",
+                "handle": "craft-antispam",
+                "hasCpSettings": true,
+                "hasCpSection": false,
+                "changelogUrl": "https://github.com/CleanTalk/craft-antispam/CHANGELOG.md",
+                "class": "Cleantalk\\CraftAntispam\\CraftAntispam",
+                "components": {
+                    "CleantalkAntispamService": "Cleantalk\\CraftAntispam\\services\\CleantalkAntispamService"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Cleantalk\\CraftAntispam\\": "src/"
+                },
+                "files": [
+                    "lib/autoload.php"
+                ]
+            },
+            "license": [
+                "GPL-3.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "CleanTalk",
+                    "homepage": "https://cleantalk.org"
+                }
+            ],
+            "description": "Anti-Spam protection by CleanTalk",
+            "keywords": [
+                "anti-spam",
+                "antispam",
+                "spam"
+            ],
+            "support": {
+                "docs": "https://github.com/CleanTalk/craft-antispam/blob/master/README.md",
+                "issues": "https://cleantalk.org/my/support"
+            },
+            "time": "2023-02-10T07:55:24+00:00"
         },
         {
             "name": "commerceguys/addressing",
