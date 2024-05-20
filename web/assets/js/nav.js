@@ -3,9 +3,6 @@ let navLinks = document.querySelector('.nav-links-wrapper')
 let menuOpenBtn = document.querySelector('.hamburger')
 let bodyWrapper = document.querySelector('.body-wrapper')
 
-////
-////
-//---------NAVIGATION DROPDOWN Mobile----------////
 function toggleMenu() {
   if (navLinks.style.top === '70px') {
     navLinks.style.top = '-100vh' // Close the menu
@@ -17,37 +14,50 @@ function toggleMenu() {
     $('body').addClass('nav-active')
   }
 }
+
 // Use menuOpenBtn to toggle the menu state
-menuOpenBtn.onclick = toggleMenu
+menuOpenBtn.addEventListener('click', toggleMenu)
 
-////
-////
-////---------for body when nav hovers----------////
-
-//Check if it's a touchscreen device
-function isTouchDevice() {
-  return 'ontouchstart' in window || navigator.maxTouchPoints
+// Function to close the menu if the user touches outside of it
+function closeMenu(event) {
+  if (!navLinks.contains(event.target) && !menuOpenBtn.contains(event.target)) {
+    navLinks.style.top = '-100vh' // Close the menu
+    $('.hamburger').removeClass('rotate-icon')
+    $('body').removeClass('nav-active')
+  }
 }
 
-// Conditionally bind/unbind hover event based on device type
-if (!isTouchDevice()) {
-  let delayTimer
-  $('li.nav-hover').hover(
-    function () {
-      // Clear any existing delay timer
-      clearTimeout(delayTimer)
-      delayTimer = setTimeout(() => {
-        $('body').addClass('nav-active')
-      }) // Adjust the delay time (in milliseconds) as needed
-    },
-    function () {
-      clearTimeout(delayTimer)
-      delayTimer = setTimeout(() => {
-        $('body').removeClass('nav-active')
-      }) // Adjust the delay time (in milliseconds) as needed
-    }
-  )
-}
+// Add both touchstart and click event listeners for better compatibility
+document.addEventListener('touchstart', closeMenu)
+document.addEventListener('click', closeMenu)
+
+// ////
+// ////
+// //---------NAVIGATION DROPDOWN Mobile----------////
+// function toggleMenu() {
+//   if (navLinks.style.top === '70px') {
+//     navLinks.style.top = '-100vh' // Close the menu
+//     $('.hamburger').removeClass('rotate-icon')
+//     $('body').removeClass('nav-active')
+//   } else {
+//     navLinks.style.top = '70px' // Open the menu
+//     $('.hamburger').addClass('rotate-icon')
+//     $('body').addClass('nav-active')
+//   }
+// }
+// // Use menuOpenBtn to toggle the menu state
+// menuOpenBtn.onclick = toggleMenu
+
+// ///closing
+// document.addEventListener('click', function (event) {
+//   if (!navLinks.contains(event.target) && !menuOpenBtn.contains(event.target)) {
+//     navLinks.style.top = '-100vh' // Close the menu
+//     $('.hamburger').removeClass('rotate-icon')
+//     bodyWrapper.classList.remove('active-nav')
+//   }
+// })
+// ////
+// ////
 
 ////
 ////
@@ -73,14 +83,32 @@ $('.hamburger').click(function () {
   $('.link').removeClass('active')
 })
 
-///closing
-document.addEventListener('click', function (event) {
-  if (!navLinks.contains(event.target) && !menuOpenBtn.contains(event.target)) {
-    navLinks.style.top = '-100vh' // Close the menu
-    $('.hamburger').removeClass('rotate-icon')
-    bodyWrapper.classList.remove('active-nav')
-  }
-})
+////---------for non touch nav----------////
+
+//Check if it's a touchscreen device
+function isTouchDevice() {
+  return 'ontouchstart' in window || navigator.maxTouchPoints
+}
+
+// Conditionally bind/unbind hover event based on device type
+if (!isTouchDevice()) {
+  let delayTimer
+  $('li.nav-hover').hover(
+    function () {
+      // Clear any existing delay timer
+      clearTimeout(delayTimer)
+      delayTimer = setTimeout(() => {
+        $('body').addClass('nav-active')
+      }) // Adjust the delay time (in milliseconds) as needed
+    },
+    function () {
+      clearTimeout(delayTimer)
+      delayTimer = setTimeout(() => {
+        $('body').removeClass('nav-active')
+      }) // Adjust the delay time (in milliseconds) as needed
+    }
+  )
+}
 
 ////
 ////

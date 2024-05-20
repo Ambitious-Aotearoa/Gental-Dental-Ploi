@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "39c8092a19d5ee20d3965a6dac056063",
+    "content-hash": "49107ebc0eb47f5834b8e8f0f73d319c",
     "packages": [
         {
             "name": "albertofem/rsync-lib",
@@ -2663,6 +2663,56 @@
                 }
             ],
             "time": "2024-03-19T20:14:01+00:00"
+        },
+        {
+            "name": "ostark/craft-async-queue",
+            "version": "3.2.1",
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/ostark/craft-async-queue/zipball/79f26a618092aede6c51d88e03b9a7e6f165e08c",
+                "reference": "79f26a618092aede6c51d88e03b9a7e6f165e08c",
+                "shasum": ""
+            },
+            "require": {
+                "craftcms/cms": "^4.0.0",
+                "php": "^8.0",
+                "symfony/process": "^5.0|^6.0"
+            },
+            "type": "craft-plugin",
+            "extra": {
+                "name": "AsyncQueue",
+                "handle": "async-queue",
+                "hasCpSettings": false,
+                "hasCpSection": false,
+                "changelogUrl": "https://raw.githubusercontent.com/ostark/craft-async-queue/master/CHANGELOG.md"
+            },
+            "autoload": {
+                "psr-4": {
+                    "ostark\\AsyncQueue\\": "src/"
+                }
+            },
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Oliver Stark",
+                    "homepage": "https://www.fortrabbit.com"
+                }
+            ],
+            "description": "A queue handler that moves queue execution to a non-blocking background process",
+            "keywords": [
+                "cms",
+                "craft",
+                "craft-plugin",
+                "craftcms",
+                "queue"
+            ],
+            "support": {
+                "docs": "https://github.com/ostark/craft-async-queue/blob/master/README.md",
+                "issues": "https://github.com/ostark/craft-async-queue/issues"
+            },
+            "time": "2024-04-19T07:48:25+00:00"
         },
         {
             "name": "ostark/yii2-artisan-bridge",

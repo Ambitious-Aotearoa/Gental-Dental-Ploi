@@ -1,6 +1,6 @@
-dateModified: 1716174935
+dateModified: 1716179014
 email:
-  fromEmail: jennifer@ambitious.co.nz
+  fromEmail: accounts@ambitious.co.nz
   fromName: gentledental
   replyToEmail: null
   template: null
@@ -270,6 +270,10 @@ meta:
     ff4a4891-f132-484f-b172-c778e7404550: 'New Url' # New Url
     ffc5a2dc-02e3-4226-92ea-68ccec164ef8: Information # Information
 plugins:
+  async-queue:
+    edition: standard
+    enabled: false
+    schemaVersion: 1.0.0
   ckeditor:
     edition: standard
     enabled: true
@@ -284,7 +288,7 @@ plugins:
       prependSender: 'Gentle dental Website'
       prependSubject: 'New message from Gentle Dental'
       successFlashMessage: 'Your message has been sent.'
-      toEmail: jennifer@ambitious.co.nz
+      toEmail: accounts@ambitious.co.nz
   contact-form-honeypot:
     edition: standard
     enabled: true
@@ -303,7 +307,7 @@ plugins:
       ctApiKey: 8ubenedy7u9uzep
   craft-recaptcha:
     edition: standard
-    enabled: true
+    enabled: false
     schemaVersion: 1.0.0
     settings:
       secretKey: 6LftFeIpAAAAAADKApTw91FHp5yaOJWTzXF-Cilt
