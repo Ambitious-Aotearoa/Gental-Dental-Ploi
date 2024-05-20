@@ -61,7 +61,7 @@
     </div>
 
 
-{# {{ craft.recaptcha.renderBindButton('formSubmit') }} #}
+{{ craft.recaptcha.renderBindButton('formSubmit') }}
     <button type="submit" class="bttn" id="formSubmit">
         <span>
           <p>{% block title %}Submit{% endblock %}</p>
@@ -80,7 +80,7 @@
         } else {
             input.setCustomValidity('');
         }
-    }qw
+    }
 
     function clearCustomErrorMessage(input) {
         input.setCustomValidity('');
