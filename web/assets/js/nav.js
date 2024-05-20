@@ -54,35 +54,33 @@ if (!isTouchDevice()) {
 ////---------FOR DROPDOWNS/SUBMENUS ON MOBILE----------////
 ////ADD ACTIVE CLASS TO CSS
 
-if ('ontouchstart' in window) {
-  $('.link').click(function (e) {
-    //e.preventDefault() // Prevent default link behavior
+$('.link').click(function (e) {
+  //e.preventDefault() // Prevent default link behavior
 
-    // Check if the clicked link already has the active class
-    if ($(this).hasClass('active')) {
-      // If yes, remove the active class
-      $(this).removeClass('active')
-    } else {
-      // If not, remove active class from all links and add it to the clicked link
-      $('.link').removeClass('active')
-      $(this).addClass('active')
-    }
-  })
-
-  // Function to remove active class when hamburger icon is clicked
-  $('.hamburger').click(function () {
+  // Check if the clicked link already has the active class
+  if ($(this).hasClass('active')) {
+    // If yes, remove the active class
+    $(this).removeClass('active')
+  } else {
+    // If not, remove active class from all links and add it to the clicked link
     $('.link').removeClass('active')
-  })
+    $(this).addClass('active')
+  }
+})
 
-  ///closing
-  document.addEventListener('click', function (event) {
-    if (!navLinks.contains(event.target) && !menuOpenBtn.contains(event.target)) {
-      navLinks.style.top = '-100vh' // Close the menu
-      $('.hamburger').removeClass('rotate-icon')
-      bodyWrapper.classList.remove('active-nav')
-    }
-  })
-}
+// Function to remove active class when hamburger icon is clicked
+$('.hamburger').click(function () {
+  $('.link').removeClass('active')
+})
+
+///closing
+document.addEventListener('click', function (event) {
+  if (!navLinks.contains(event.target) && !menuOpenBtn.contains(event.target)) {
+    navLinks.style.top = '-100vh' // Close the menu
+    $('.hamburger').removeClass('rotate-icon')
+    bodyWrapper.classList.remove('active-nav')
+  }
+})
 
 ////
 ////

@@ -3116,6 +3116,12 @@ header{
     
      @media (min-width: 1024px) and (hover: hover) and (pointer: fine) {
         nav{
+            //remove nav seetings, stops small delay on url click
+            .navbar .nav-links-wrapper ul.links .link.active .sub-menu{
+                display: flex;
+                flex-direction:row;
+            }
+            
             .topNav .hamburger {
                 display: none;
             }

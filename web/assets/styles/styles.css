@@ -2803,6 +2803,10 @@ nav .navbar ul.links li.link .sub-menu .blogNav:hover {
 }
 
 @media (min-width: 1024px) and (hover: hover) and (pointer: fine) {
+  nav .navbar .nav-links-wrapper ul.links .link.active .sub-menu {
+    display: flex;
+    flex-direction: row;
+  }
   nav .topNav .hamburger {
     display: none;
   }
