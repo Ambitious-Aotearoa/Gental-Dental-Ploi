@@ -8,6 +8,7 @@
     "craftcms/feed-me": "5.4.0",
     "craftcms/postmark": "3.1.0",
     "fortrabbit/craft-copy": "2.4.4",
+    "matt-west/craft-recaptcha": "2.0.2",
     "vlucas/phpdotenv": "^5.4.0"
   },
   "require-dev": {

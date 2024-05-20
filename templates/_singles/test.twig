@@ -9,20 +9,14 @@
 {% block content %} 
   {% for entry in page %} 
 
-      {% include '_partials/nav2.twig' %}
+    
 
     <div class="bg-100">
       <div class="pad-all style-one">
 
 
-        {% if entry.title %}
-          <h1>{{entry.title}}</h1>
-        {% endif %}
 
-        {% if entry.generalParagraph %}
-          {{entry.generalParagraph}}
-        {% endif %}
-
+  {% include '_partials/form2.twig' %}
 
 
       </div>
@@ -31,9 +25,3 @@
   {% endfor %}
 {% endblock %}
 
-{% block scripts %}
-    {{ parent() }}
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.hoverintent/1.10.2/jquery.hoverIntent.min.js"></script>
-    <script  type="module" src="/assets/js/gentle.js"></script>
-
-{% endblock %}
