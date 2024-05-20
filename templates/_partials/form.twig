@@ -33,7 +33,7 @@
 
         <div>
             <p><label for="phone">Mobile Number *</label></p>
-            <input id="phone" type="tel" name="message[Phone]" value="" required autocomplete="tel-local" placeholder="Enter mobile number">
+            <input id="phone" type="tel" name="message[Phone]" pattern="[0-9 ]+" value="" required autocomplete="tel-local" placeholder="Enter mobile number" oninvalid="setCustomErrorMessage(this)" oninput="clearCustomErrorMessage(this)">
             {{ message ? _self.errorList(message.getErrors('message[Phone]')) }}
         </div>
 
@@ -61,11 +61,29 @@
     </div>
 
 
-    <button type="submit" class="bttn">
-        <a href="#">
+{{ craft.recaptcha.renderBindButton('formSubmit') }}
+    <button type="submit" class="bttn" id="formSubmit">
+        <span>
           <p>{% block title %}Submit{% endblock %}</p>
           {% include '_partials/arrow.twig' %}
-        </a>
+        </span>
     </button>
 </form>
 
+
+
+<script>
+{# Change error message for numbers, must include numbers #}
+    function setCustomErrorMessage(input) {
+        if (input.validity.patternMismatch) {
+            input.setCustomValidity('Please enter only numbers.');
+        } else {
+            input.setCustomValidity('');
+        }
+    }
+
+    function clearCustomErrorMessage(input) {
+        input.setCustomValidity('');
+    }
+  
+</script>

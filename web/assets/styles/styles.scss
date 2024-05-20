@@ -100,7 +100,7 @@ ul {
  .bttn {
   display: flex;
   margin-top: 50px;
-  .otherBtn,
+ span,
   a{
     padding: $base-font-size*.7 $base-font-size*1.2;
     display: flex;
@@ -124,6 +124,7 @@ ul {
       width: $base-font-size*1.2;
     }
   }
+  &:hover span,
   &:hover a{
       background-color: lighten($base-accent-color, 10%);
       @include transition;

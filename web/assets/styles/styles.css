@@ -86,7 +86,7 @@ ul {
   display: flex;
   margin-top: 50px;
 }
-.bttn .otherBtn,
+.bttn span,
 .bttn a {
   padding: 0.7em 1.2em;
   display: flex;
@@ -98,7 +98,7 @@ ul {
   transition-duration: 0.2s;
   transition-timing-function: ease-in;
 }
-.bttn .otherBtn p,
+.bttn span p,
 .bttn a p {
   color: #233876;
   font-weight: 500;
@@ -109,19 +109,19 @@ ul {
   transition-duration: 0.2s;
   transition-timing-function: ease-in;
 }
-.bttn .otherBtn svg,
+.bttn span svg,
 .bttn a svg {
   fill: #233876;
   transform: rotate(45deg);
   width: 1.2em;
 }
-.bttn:hover a {
+.bttn:hover span, .bttn:hover a {
   background-color: #58e3bd;
   transition-property: all;
   transition-duration: 0.2s;
   transition-timing-function: ease-in;
 }
-.bttn:hover a p {
+.bttn:hover span p, .bttn:hover a p {
   margin-right: 1.2em;
   transition-property: all;
   transition-duration: 0.2s;
