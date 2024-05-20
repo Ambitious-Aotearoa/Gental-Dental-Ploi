@@ -1,6 +1,6 @@
 {
   "require": {
-    "clarknelson/craft-recaptcha-3": "^4.0",
+    "c10d/craft-recaptcha": "2.3.0",
     "craftcms/ckeditor": "3.8.2",
     "craftcms/cms": "4.8.4",
     "craftcms/contact-form": "3.1.0",

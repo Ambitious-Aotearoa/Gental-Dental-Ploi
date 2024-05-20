@@ -1,4 +1,4 @@
-dateModified: 1716161566
+dateModified: 1716164984
 email:
   fromEmail: accounts@ambitious.co.nz
   fromName: gentledental
@@ -295,6 +295,16 @@ plugins:
     edition: standard
     enabled: true
     schemaVersion: 1.0.0
+  craft-recaptcha:
+    edition: standard
+    enabled: true
+    schemaVersion: 1.0.0
+    settings:
+      secretKey: 6LftFeIpAAAAAADKApTw91FHp5yaOJWTzXF-Cilt
+      siteKey: 6LftFeIpAAAAAO0uLPc92mFbciZ4mJRCszQsg7lT
+      threshold: 0.5
+      validateContactForm: true
+      validateUsersRegistration: false
   feed-me:
     edition: standard
     enabled: true
@@ -334,7 +344,7 @@ plugins:
     schemaVersion: 2.0.1
   recaptcha:
     edition: standard
-    enabled: true
+    enabled: false
     schemaVersion: 1.0.0
     settings:
       secretKey: 6LdHEOIpAAAAAEsckvwdpNEQ0xDcFrgP0d8y-PWr

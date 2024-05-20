@@ -60,8 +60,8 @@
         <input id="honeypooh" name="honeypooh" type="text">
     </div>
 
-{{ craft.recaptcha.render() }}
-    <button type="submit" class="bttn">
+{{ craft.recaptcha.renderBindButton('formSubmit') }}
+    <button type="submit" class="bttn" id="formSubmit">
         <a href="#">
           <p>{% block title %}Submit{% endblock %}</p>
           {% include '_partials/arrow.twig' %}

@@ -86,6 +86,7 @@ ul {
   display: flex;
   margin-top: 50px;
 }
+.bttn .otherBtn,
 .bttn a {
   padding: 0.7em 1.2em;
   display: flex;
@@ -97,6 +98,7 @@ ul {
   transition-duration: 0.2s;
   transition-timing-function: ease-in;
 }
+.bttn .otherBtn p,
 .bttn a p {
   color: #233876;
   font-weight: 500;
@@ -107,6 +109,7 @@ ul {
   transition-duration: 0.2s;
   transition-timing-function: ease-in;
 }
+.bttn .otherBtn svg,
 .bttn a svg {
   fill: #233876;
   transform: rotate(45deg);
@@ -1498,10 +1501,14 @@ h2.pad-t {
     max-width: 50%;
   }
 }
-@media (min-width: 85.375em) {
+@media (min-width: 94em) {
   .thank-you .bg-800.dark,
   .four-o-four .bg-800.dark {
-    padding-top: 6vw;
+    padding-top: 0;
+  }
+  .thank-you .bg-800.dark .pad-top,
+  .four-o-four .bg-800.dark .pad-top {
+    padding-top: 0;
   }
 }
 

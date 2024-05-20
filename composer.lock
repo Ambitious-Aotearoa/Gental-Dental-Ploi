@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "54bd92780447336343ed0267ce2e12d2",
+    "content-hash": "75b40f667bd75a438fd7c88e3b923ba3",
     "packages": [
         {
             "name": "albertofem/rsync-lib",
@@ -44,6 +44,61 @@
                 "rsync library"
             ],
             "time": "2018-01-13T20:13:12+00:00"
+        },
+        {
+            "name": "c10d/craft-recaptcha",
+            "version": "2.3.0",
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/c10d-dev/craft-recaptcha/zipball/e1ba4437979b449423b249e9f7832ac3d92b170a",
+                "reference": "e1ba4437979b449423b249e9f7832ac3d92b170a",
+                "shasum": ""
+            },
+            "require": {
+                "craftcms/cms": "^4.0.0",
+                "php": "^8.0.2"
+            },
+            "type": "craft-plugin",
+            "extra": {
+                "name": "reCAPTCHA v3 for Craft CMS",
+                "handle": "craft-recaptcha",
+                "developer": "Cédric Givord",
+                "developerUrl": "https://c10d.dev",
+                "documentationUrl": "https://github.com/c10d-dev/craft-recaptcha/blob/master/README.md",
+                "changelogUrl": "https://raw.githubusercontent.com/c10d-dev/craft-recaptcha/master/CHANGELOG.md",
+                "components": {
+                    "recaptcha": "c10d\\craftrecaptcha\\services\\RecaptchaService"
+                },
+                "class": "c10d\\craftrecaptcha\\CraftRecaptcha"
+            },
+            "autoload": {
+                "psr-4": {
+                    "c10d\\craftrecaptcha\\": "src/"
+                }
+            },
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Cédric Givord",
+                    "homepage": "https://c10d.dev"
+                }
+            ],
+            "description": "Integrate reCAPTCHA v3 validation into your forms.",
+            "keywords": [
+                "cms",
+                "craft",
+                "craft-plugin",
+                "craft-recaptcha",
+                "craftcms",
+                "recaptcha"
+            ],
+            "support": {
+                "docs": "https://github.com/c10d-dev/craft-recaptcha/blob/master/README.md",
+                "issues": "https://github.com/c10d-dev/craft-recaptcha/issues"
+            },
+            "time": "2024-03-22T00:58:59+00:00"
         },
         {
             "name": "cakephp/core",
@@ -224,70 +279,6 @@
                 "markdown-extra"
             ],
             "time": "2018-03-26T11:24:36+00:00"
-        },
-        {
-            "name": "clarknelson/craft-recaptcha-3",
-            "version": "4.0.1",
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/clarknelson/craft-recaptcha-3/zipball/a69d6b8999528fc40ffd65c7270e83911ef22ffc",
-                "reference": "a69d6b8999528fc40ffd65c7270e83911ef22ffc",
-                "shasum": ""
-            },
-            "require": {
-                "craftcms/cms": "^4.0",
-                "php": "^8.0"
-            },
-            "type": "craft-plugin",
-            "extra": {
-                "name": "Craft reCAPTCHA 3",
-                "handle": "craft-recaptcha-3",
-                "hasCpSettings": true,
-                "hasCpSection": false,
-                "changelogUrl": "https://raw.githubusercontent.com/clarknelson/craft-recaptcha-3/master/CHANGELOG.md",
-                "components": {
-                    "defaultService": "clarknelson\\craftrecaptcha3\\services\\DefaultService"
-                },
-                "class": "clarknelson\\craftrecaptcha3\\CraftRecaptcha3"
-            },
-            "autoload": {
-                "psr-4": {
-                    "clarknelson\\craftrecaptcha3\\": "src/"
-                }
-            },
-            "license": [
-                "MIT"
-            ],
-            "authors": [
-                {
-                    "name": "Clark Nelson",
-                    "homepage": "http://clarknelson.com"
-                }
-            ],
-            "description": "Verifies via Google the site and secret codes required to verify humanity through reCAPTCHA v3.",
-            "keywords": [
-                "anti-bot",
-                "anti-bots",
-                "anti-spam",
-                "captcha",
-                "cms",
-                "contact",
-                "craft",
-                "craft recaptcha 3",
-                "craft-plugin",
-                "craftcms",
-                "forms",
-                "google",
-                "recaptcha",
-                "security",
-                "spam",
-                "validation"
-            ],
-            "support": {
-                "docs": "https://github.com/clarknelson/craft-recaptcha-3/blob/master/README.md",
-                "issues": "https://github.com/clarknelson/craft-recaptcha-3/issues"
-            },
-            "time": "2022-05-25T23:01:20+00:00"
         },
         {
             "name": "commerceguys/addressing",

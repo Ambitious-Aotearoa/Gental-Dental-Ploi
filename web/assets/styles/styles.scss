@@ -100,6 +100,7 @@ ul {
  .bttn {
   display: flex;
   margin-top: 50px;
+  .otherBtn,
   a{
     padding: $base-font-size*.7 $base-font-size*1.2;
     display: flex;
@@ -1647,9 +1648,12 @@ h2.pad-t{
       }
     }
   
-    @media #{$mq-large}{
+    @media #{$mq-figma}{
       .bg-800.dark{
-        padding-top:$base;
+        padding-top:0;
+        .pad-top{
+            padding-top: 0;
+        }
       }
     }
   }
