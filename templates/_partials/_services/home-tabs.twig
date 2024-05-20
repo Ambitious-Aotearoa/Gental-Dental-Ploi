@@ -6,7 +6,7 @@
             {% for block in entry.locationsMatrix %}
             {% if block.type == 'informationPoints' %}
                 <li class="">
-                <a href="#tab-{{ loop.index }}">
+                <a href="#{{ block.locationName | lower | replace(' ', '') }}">
                 {% include '_partials/location-icon.svg' %}
                 {% if block.locationName %}{{block.locationName}}{% endif %}
                 </a>
@@ -20,7 +20,7 @@
         {% for entry in contact %} 
         {% for block in entry.locationsMatrix %}
         {% if block.type == 'informationPoints' %}
-            <div id="tab-{{ loop.index }}">
+            <div id="{{ block.locationName | lower | replace(' ', '') }}">
                 <div class="flex-wrap bg-900 tabs-pad">
                     <div class="half dark location-wrap">
                         {% if block.locationName %}
