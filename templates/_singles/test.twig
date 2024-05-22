@@ -9,7 +9,8 @@
 {% block content %} 
   {% for entry in page %} 
 
-    
+    {# {% include '_partials/_forms/' ~ block.locationName | lower | replace(' ', '') ~ '.twig' %} #}
+    {% include '_partials/_forms/ghuzneestreet.twig' %}
 
 
   {% endfor %}
