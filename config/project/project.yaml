@@ -1,6 +1,6 @@
-dateModified: 1716179014
+dateModified: 1716411815
 email:
-  fromEmail: accounts@ambitious.co.nz
+  fromEmail: jennifer@ambitious.co.nz
   fromName: gentledental
   replyToEmail: null
   template: null
@@ -94,6 +94,7 @@ meta:
     10f1127e-6d6e-4adb-9202-e604f2c29ec7: 'New Paragraph' # New Paragraph
     19b76073-df98-4d44-907f-433ea8dcc491: 'Extractions & Wisdom Teeth' # Extractions & Wisdom Teeth
     19be04c2-a4d8-4844-ae4e-e0d1a0b78be4: 'Pre heading' # Pre heading
+    23d35966-c388-4029-bf5c-e75211b23224: 'Contact Form' # Contact Form
     26a969a9-c211-450a-a2df-3eff34a08f7b: 'Main Image' # Main Image
     28ca2f9b-0b08-40ca-bd30-77baed0137b9: 'Intro Paragraph' # Intro Paragraph
     30b3c509-d7dd-4236-89ac-0c5eb8d3e1e8: Veneers # Veneers
@@ -150,6 +151,7 @@ meta:
     9440fb59-9a0c-4447-99cc-7650bc984f49: 'WTE Other Text' # WTE Other Text
     9623f1dc-d3b1-4ea2-a5d4-4e5f7ece13a6: 'Blog Page' # Blog Page
     14345bfb-9b9b-49ef-9d81-513c55c551b8: 'Phone Click to Call' # Phone Click to Call
+    24803a94-dc3a-470a-b426-d5cb1a05b007: New # New
     32790f8b-73bf-40d0-8069-c70a1e029a45: Default # Default
     36240e1a-cb12-41b3-851e-201b788ab3d7: Services # Services
     43412b10-aa0a-40c0-a898-e63b68baed11: 'Location Email' # Location Email
@@ -288,7 +290,7 @@ plugins:
       prependSender: 'Gentle dental Website'
       prependSubject: 'New message from Gentle Dental'
       successFlashMessage: 'Your message has been sent.'
-      toEmail: accounts@ambitious.co.nz
+      toEmail: jennifer@ambitious.co.nz
   contact-form-honeypot:
     edition: standard
     enabled: true
@@ -344,6 +346,11 @@ plugins:
       runGcBeforeFeed: false
       skipUpdateFieldHandle: ''
       sleepTime: 0
+  formie:
+    edition: standard
+    enabled: true
+    licenseKey: M2OUIS90JQ4SZYTQ9GQWZFM1
+    schemaVersion: 2.0.15
   fortrabbit-object-storage:
     edition: standard
     enabled: false
