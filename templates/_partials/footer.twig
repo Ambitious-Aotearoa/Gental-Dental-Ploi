@@ -32,17 +32,9 @@
           </li> 
         </ul>
         <div class="mailing-list" id="mail">
-          <p>Subscribe to our mailing list</p>
           <div class="form-content">
             <div class="forms">
-              {# <label for="email" class="_form-label">Email*</label> #}
-              <input autocomplete='email', type="text" id="email" name="email" placeholder="Enter your email address here" required/>
-            </div>
-            <div class="bttn {% block class %} default {% endblock %}">
-              <a href={% block url %} #mail {% endblock %}>
-                <p>{% block title %}Submit {% endblock %}</p>
-                {% include '_partials/arrow.twig' %}
-              </a>
+            {% include '_partials/_forms/mailing-list' %}
             </div>
           </div>
         </div>

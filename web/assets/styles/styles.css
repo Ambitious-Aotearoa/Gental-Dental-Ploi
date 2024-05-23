@@ -1789,13 +1789,6 @@ h2.pad-t {
   text-transform: uppercase;
   color: #1a56db;
 }
-.footer .content .mailing-list {
-  padding-bottom: 40px;
-  border-bottom: 1px solid #D1D5DB;
-}
-.footer .content .mailing-list input {
-  padding: 20px;
-}
 .footer .content .form-content {
   display: flex;
   flex-direction: row;
@@ -3007,6 +3000,27 @@ nav .navbar ul.links li.link .sub-menu .blogNav:hover {
   transition-timing-function: ease-in;
   background-color: #233876;
   color: #fff;
+}
+
+#my-form.mailing-list .my-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  flex-wrap: wrap;
+}
+#my-form.mailing-list .my-container label {
+  color: #1a56db;
+  min-width: 100%;
+}
+#my-form.mailing-list .my-container .my-field-wrapper {
+  padding: 0;
+  padding-bottom: 1em;
+  padding-right: 1em;
+}
+@media (min-width: 64em) {
+  #my-form.mailing-list .my-container .my-field-wrapper {
+    min-width: 18vw;
+  }
 }
 
 /*# sourceMappingURL=styles.css.map */

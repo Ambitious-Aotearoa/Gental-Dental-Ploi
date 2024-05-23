@@ -1972,13 +1972,13 @@ h2.pad-t{
         }
       }
   
-      .mailing-list{
-        padding-bottom: 40px;
-        border-bottom: 1px solid #D1D5DB;
-        input{
-          padding:20px
-        }
-      }
+    //   .mailing-list{
+    //     padding-bottom: 40px;
+    //     border-bottom: 1px solid #D1D5DB;
+    //     input{
+    //       padding:20px
+    //     }
+    //   }
   
       .form-content{
         display: flex;
@@ -3290,6 +3290,7 @@ header{
                 .my-row{
                     width: 100%;
                 }
+                
                 @media #{$mq-small}{
                     .my-row{
                         width: 50%;
@@ -3364,5 +3365,29 @@ header{
                 }
             }
         }
+
+        
     }
 
+    #my-form.mailing-list{
+        .my-container{
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            // justify-content: space-between;
+            flex-wrap:wrap;
+            label{
+                color:$accent-700;
+                min-width: 100%;
+            }
+            .my-field-wrapper{
+                padding: 0;
+                padding-bottom: 1em;
+                padding-right: 1em;
+                @media #{$mq-medium}{
+min-width: 18vw;
+                }
+            }
+
+        }
+    }
