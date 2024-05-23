@@ -9,8 +9,100 @@
 {% block content %} 
   {% for entry in page %} 
 
-    {# {% include '_partials/_forms/' ~ block.locationName | lower | replace(' ', '') ~ '.twig' %} #}
-    {% include '_partials/_forms/ghuzneestreet.twig' %}
+{% set contact = craft.entries().section('contactUs').all() %}
+<div class="bg-white tabs-wrapper">
+    <div id="horizontalTab" >
+        <ul class="tabs">
+            {% for entry in contact %} 
+            {% for block in entry.locationsMatrix %}
+            {% if block.type == 'informationPoints' %}
+                <li class="">
+                <a href="#{{ block.locationName | lower | replace(' ', '') }}">
+                {% include '_partials/location-icon.svg' %}
+                {% if block.locationName %}{{block.locationName}}{% endif %}
+                </a>
+                </li>
+            {% endif %}
+            {% endfor %}
+            {% endfor %}
+        </ul>
+
+
+        {% for entry in contact %} 
+        {% for block in entry.locationsMatrix %}
+        {% if block.type == 'informationPoints' %}
+            <div id="{{ block.locationName | lower | replace(' ', '') }}" class="tab-content">
+                <div class="flex-wrap bg-900 tabs-pad dark contact-pad">
+                    <div class="heading-wrap">
+                        {% if block.locationName %}
+                            <h2>{{block.locationName}}</h2>
+                        {% endif %}
+                        {% embed '_partials/button.twig' %} 
+                            {% block title %}Book Online{% endblock %}
+                            {% block url %} 
+                                {% if block.locationBookingLink %}
+                                {{block.locationBookingLink }} target="_blank"
+                                {% endif %} 
+                            {% endblock %}
+                        {% endembed %} 
+                    </div>
+                    <div class="contact-wrap">
+                        <div class="flex-wrap" >
+                            <div class="">
+                                <p class="title">Our Hours</p>
+                                <div class="hours">
+                                    {% for row in block.locationHours %}
+                                        <p>Monday: <span>{{ row.monday }}</span></p>
+                                        <p>Tuesday: <span>{{ row.tuesday }}</span></p>
+                                        <p>Wednesday: <span>{{ row.wednesday }}</span></p>
+                                        <p>Thursday: <span>{{ row.thursday }}</span></p>
+                                        <p>Friday: <span>{{ row.friday }}</span></p>
+                                        <p>Saturday: <span>{{ row.saturday }}</span></p>
+                                        <p>Sunday: <span>{{ row.sunday }}</span></p>
+                                    {% endfor %}
+                                </div>
+                            </div>
+
+                            <div class="">
+                                <p class="title">Our Location</p>
+                                <p>{% if block.locationAddress %}{{block.locationAddress}}{% endif %}, 
+                                {% if block.locationCityAddress %}{{block.locationCityAddress}}{% endif %}</p>
+                                {% if block.locationPhone %}
+                                    <p><a href="tel:{% if block.phoneClickToCall %}{{block.phoneClickToCall}} {% endif %}">{{block.locationPhone}}</a></p>
+                                {% endif %}
+                                {% if block.locationEmail %}
+                                    <p><a href="mailto:{{block.locationEmail}}">{{block.locationEmail}}</a></p>
+                                {% endif %}
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex-wrap bg-white border">
+                    <div class="map-wrap half">
+                        <div class="google-maps">
+                        {% set mapLink = block.mapLocation ?? 'https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d11990.914368323172!2d174.7743993!3d-41.293011!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6d38afd7c8b11f65%3A0xc06c815d7fb80b58!2sGentle%20Dental%20Centre!5e0!3m2!1sen!2snz!4v1710123341270!5m2!1sen!2snz' %}
+                        <iframe src="{{mapLink}}" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                    </div>
+
+                    <div class="form-wrap half">
+                        <h3>Send us a message</h3>
+                        {% include '_partials/_forms/' ~ block.locationName | lower | replace(' ', '') ~ '.twig' %}
+                    </div>
+                </div>
+            </div>
+        {% endif %}
+        {% endfor %}
+        {% endfor %}
+    </div>
+</div>
+
+
+
+
+
+
 
 
   {% endfor %}
