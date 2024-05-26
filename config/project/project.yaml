@@ -1,6 +1,6 @@
-dateModified: 1716429313
+dateModified: 1716757603
 email:
-  fromEmail: jennifer@ambitious.co.nz
+  fromEmail: ghuznee@gentledental.co.nz
   fromName: gentledental
   replyToEmail: null
   template: null
@@ -352,7 +352,7 @@ plugins:
   formie:
     edition: standard
     enabled: true
-    licenseKey: M2OUIS90JQ4SZYTQ9GQWZFM1
+    licenseKey: Q80XNSXB67XRMSCVTL7AYO4Q
     schemaVersion: 2.0.15
     settings:
       ajaxTimeout: 10
@@ -590,7 +590,7 @@ plugins:
     schemaVersion: '2.0'
   postmark:
     edition: standard
-    enabled: true
+    enabled: false
     schemaVersion: 2.0.1
   recaptcha:
     edition: standard

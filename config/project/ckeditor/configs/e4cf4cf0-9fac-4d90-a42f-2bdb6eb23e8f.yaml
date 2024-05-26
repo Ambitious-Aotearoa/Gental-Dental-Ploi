@@ -1,5 +1,4 @@
 headingLevels: false
-listPlugin: List
 name: 'Just Paragrpah'
 toolbar:
   - heading
@@ -8,3 +7,4 @@ toolbar:
   - italic
   - link
   - bulletedList
+  - sourceEditing
