@@ -1,4 +1,4 @@
-dateModified: 1716757603
+dateModified: 1716758471
 email:
   fromEmail: ghuznee@gentledental.co.nz
   fromName: gentledental
@@ -322,7 +322,7 @@ plugins:
       validateUsersRegistration: false
   feed-me:
     edition: standard
-    enabled: true
+    enabled: false
     schemaVersion: 5.1.0.0
     settings:
       assetDownloadCurl: false
