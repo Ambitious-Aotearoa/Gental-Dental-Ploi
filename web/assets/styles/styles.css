@@ -249,7 +249,7 @@ h3 {
 }
 @media (min-width: 85.375em) {
   h1 {
-    font-size: 6.1em;
+    font-size: 5.6em;
   }
   h2 {
     font-size: 4.7em;
@@ -259,6 +259,11 @@ h3 {
   }
   .intro p {
     font-size: 1.5em;
+  }
+}
+@media (min-width: 94em) {
+  h1 {
+    font-size: 6.1em;
   }
 }
 /**

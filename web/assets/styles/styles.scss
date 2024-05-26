@@ -245,13 +245,16 @@ h3{
 }
 
 @media #{$mq-large} {
-    h1{font-size: calc($base-font-size*6.1); }
+    h1{font-size: calc($base-font-size*5.6); }
     h2{font-size: calc($base-font-size*4.7);}
     h3{font-size: calc($base-font-size*2.5)}
     .intro p{font-size: calc($base-font-size*1.5)}
 }
   
+@media #{$mq-figma} {
+    h1{font-size: calc($base-font-size*6.1); }
 
+}
 
 
 
