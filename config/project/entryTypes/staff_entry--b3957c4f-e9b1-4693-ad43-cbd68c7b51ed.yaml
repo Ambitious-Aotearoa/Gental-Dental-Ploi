@@ -1,0 +1,83 @@
+fieldLayouts:
+  6d1eae90-3b58-43f1-92c1-b867eaa0ea0a:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            autocapitalize: true
+            autocomplete: false
+            autocorrect: true
+            class: null
+            disabled: false
+            elementCondition: null
+            id: null
+            inputType: null
+            instructions: null
+            label: null
+            max: null
+            min: null
+            name: null
+            orientation: null
+            placeholder: null
+            readonly: false
+            requirable: false
+            size: null
+            step: null
+            tip: null
+            title: null
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: 240b38d2-8796-4c4c-8ed7-15143a0c7c23
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 8b3d1073-1367-434d-9c7d-a2c829065821 # Staff Image
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 5be1c44b-a447-4e63-ad8e-dfc80e8f13b1
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 2515faf7-ccc0-49b5-aeec-7eb26084a71a # Staff Bio
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: e8586d28-a171-47e3-893d-ce42d421d6f3
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 658c771c-e98b-436a-9f6e-9c1580fe9dab # Staff Groups
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: e03c8054-eb15-4cb8-a179-996c2853144a
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 38bb69a2-dacc-4d0d-aa7c-e4ed5693df66
+        userCondition: null
+handle: staff_entry
+hasTitleField: true
+name: 'Staff Entry'
+section: 14e86824-3c2a-484e-8645-9dc7790681c1 # Staff
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+sortOrder: 1
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

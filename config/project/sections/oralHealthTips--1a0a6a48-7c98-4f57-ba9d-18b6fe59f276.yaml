@@ -8,5 +8,5 @@ siteSettings:
     enabledByDefault: true
     hasUrls: true
     template: _singles/oral-health-tips.twig
-    uriFormat: oral-health-tips
+    uriFormat: '{slug}'
 type: single

@@ -43,6 +43,18 @@ fieldLayouts:
             userCondition: null
             warning: null
             width: 100
+          -
+            elementCondition: null
+            fieldUid: d04a9d72-7c65-448d-acb6-0c797e9e32fb # Blog Categories
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 30aa1eaf-35e4-493b-8fe5-813f51c26f8b
+            userCondition: null
+            warning: null
+            width: 100
         name: Content
         uid: 0131f0df-f88f-4d86-afd7-7fb14f13cd7e
         userCondition: null
@@ -219,25 +231,25 @@ fieldLayouts:
             width: 100
           -
             elementCondition: null
-            fieldUid: 77d908c2-264d-4aff-9094-d72feb9be2ad # What to expect image 
+            fieldUid: 6e187611-43d9-424c-95df-6b4f3cbf718b # Intro text
             instructions: null
-            label: 'Section Main Image'
+            label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
-            uid: 586b0c30-ec3c-40b1-ae6e-78eaf206d65c
+            uid: 615a29c5-7e05-4872-8f70-18e38de6b7ec
             userCondition: null
             warning: null
             width: 100
           -
             elementCondition: null
-            fieldUid: 404bd0ae-9bda-40d1-9caa-bd3084d4579b # What to expect
+            fieldUid: 4934ff43-6cb9-4eee-8fa8-8da80ed46587 # Invisalign Group
             instructions: null
-            label: 'Section Column Group'
+            label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
-            uid: 13f0e7e7-3196-4c86-ad80-7c669821d195
+            uid: 5dcf5ba5-0ec3-475e-a3cc-4e8e326c584c
             userCondition: null
             warning: null
             width: 100

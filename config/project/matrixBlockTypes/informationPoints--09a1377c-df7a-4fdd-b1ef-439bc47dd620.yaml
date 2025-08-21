@@ -1,0 +1,82 @@
+field: 4934ff43-6cb9-4eee-8fa8-8da80ed46587 # Invisalign Group
+fieldLayouts:
+  08bc3598-4b89-490a-849e-dddc5aeecfe6:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 4066efd9-03b5-44d6-af50-346045062f33 # Heading
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 600636a2-4c1e-4081-9257-113bc69b870e
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 036fdba2-ed5a-4796-baa7-5e49316c6092 # Information
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 950ba816-54bf-412e-af32-3e6b1f153363
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 40b186b3-d6b2-4c23-8bc5-6855b2331ffa
+        userCondition: null
+fields:
+  036fdba2-ed5a-4796-baa7-5e49316c6092: # Information
+    columnSuffix: qukckovs
+    contentColumnType: text
+    fieldGroup: null
+    handle: information
+    instructions: null
+    name: Information
+    searchable: false
+    settings:
+      availableTransforms: ''
+      availableVolumes: '*'
+      ckeConfig: e4cf4cf0-9fac-4d90-a42f-2bdb6eb23e8f # Just Paragrpah
+      columnType: text
+      defaultTransform: null
+      enableSourceEditingForNonAdmins: false
+      purifierConfig: null
+      purifyHtml: true
+      showUnpermittedFiles: false
+      showUnpermittedVolumes: false
+      showWordCount: false
+      wordLimit: null
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\ckeditor\Field
+  4066efd9-03b5-44d6-af50-346045062f33: # Heading
+    columnSuffix: ouuviand
+    contentColumnType: text
+    fieldGroup: null
+    handle: heading
+    instructions: null
+    name: Heading
+    searchable: false
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: false
+      columnType: null
+      initialRows: 4
+      multiline: false
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
+handle: informationPoints
+name: 'Information Points'
+sortOrder: 1

@@ -8,5 +8,5 @@ siteSettings:
     enabledByDefault: true
     hasUrls: true
     template: _singles/extractions-wisdom-teeth.twig
-    uriFormat: extractions-wisdom-teeth
+    uriFormat: '{slug}'
 type: single

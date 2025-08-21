@@ -8,5 +8,5 @@ siteSettings:
     enabledByDefault: true
     hasUrls: true
     template: _singles/exam-xray.twig
-    uriFormat: exam-xray
+    uriFormat: '{slug}'
 type: single

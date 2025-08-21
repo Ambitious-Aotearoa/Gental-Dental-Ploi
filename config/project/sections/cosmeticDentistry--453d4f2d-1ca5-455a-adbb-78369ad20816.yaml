@@ -8,5 +8,5 @@ siteSettings:
     enabledByDefault: true
     hasUrls: true
     template: _singles/cosmetic-dentistry.twig
-    uriFormat: cosmetic-dentistry
+    uriFormat: '{slug}'
 type: single

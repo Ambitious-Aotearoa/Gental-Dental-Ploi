@@ -8,5 +8,5 @@ siteSettings:
     enabledByDefault: true
     hasUrls: true
     template: _singles/patient-specials.twig
-    uriFormat: patient-specials
+    uriFormat: '{slug}'
 type: single

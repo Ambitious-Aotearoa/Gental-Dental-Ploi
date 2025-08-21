@@ -43,6 +43,18 @@ fieldLayouts:
             userCondition: null
             warning: null
             width: 100
+          -
+            elementCondition: null
+            fieldUid: d04a9d72-7c65-448d-acb6-0c797e9e32fb # Blog Categories
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 5ce77f0c-dfd6-4d59-a24f-df4ebb5e4adc
+            userCondition: null
+            warning: null
+            width: 100
         name: Content
         uid: c40f8e8a-5f4d-4042-b384-e4dd2a370e94
         userCondition: null

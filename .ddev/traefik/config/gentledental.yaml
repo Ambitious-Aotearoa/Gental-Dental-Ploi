@@ -1,86 +1,104 @@
 #ddev-generated
+# If you remove the ddev-generated line above you
+# are responsible for maintaining this file. DDEV will not then
+# update it, for example if you add `additional_hostnames`, etc.
 
 http:
   routers:
-    
-    
-    gentledental-web-80-http:
+    gentledental-xhgui-80-http:
+      entrypoints:
+        - http-8143
+      rule: HostRegexp(`^gentledental\.ddev\.site$`)
       
-      rule: HostRegexp(`gentledental.ddev.site`)
-      
-      service: "gentledental-web-80-http"
+      service: "gentledental-xhgui-80"
+      ruleSyntax: v3
       tls: false
+      # middlewares:
+      #   - "gentledental-redirectHttps"
+    gentledental-web-80-http:
       entrypoints:
         - http-80
-    
-    
-    gentledental-web-8025-http:
+      rule: HostRegexp(`^gentledental\.ddev\.site$`)
       
-      rule: HostRegexp(`gentledental.ddev.site`)
-      
-      service: "gentledental-web-8025-http"
+      service: "gentledental-web-80"
+      ruleSyntax: v3
       tls: false
+      # middlewares:
+      #   - "gentledental-redirectHttps"
+    gentledental-web-8025-http:
       entrypoints:
         - http-8025
-    
-    
-    
-    
-    
-    
-    gentledental-web-80-https:
+      rule: HostRegexp(`^gentledental\.ddev\.site$`)
       
-      rule: HostRegexp(`gentledental.ddev.site`)
+      service: "gentledental-web-8025"
+      ruleSyntax: v3
+      tls: false
+      # middlewares:
+      #   - "gentledental-redirectHttps"
+    
+    
+    gentledental-xhgui-80-https:
+      entrypoints:
+        - http-8142
+      rule: HostRegexp(`^gentledental\.ddev\.site$`)
       
-      service: "gentledental-web-80-https"
+      service: "gentledental-xhgui-80"
+      ruleSyntax: v3
       
       tls: true
       
+    
+    
+    gentledental-web-80-https:
       entrypoints:
         - http-443
-    
-    
-    gentledental-web-8025-https:
+      rule: HostRegexp(`^gentledental\.ddev\.site$`)
       
-      rule: HostRegexp(`gentledental.ddev.site`)
-      
-      service: "gentledental-web-8025-https"
+      service: "gentledental-web-80"
+      ruleSyntax: v3
       
       tls: true
       
+    gentledental-web-8025-https:
       entrypoints:
         - http-8026
+      rule: HostRegexp(`^gentledental\.ddev\.site$`)
+      
+      service: "gentledental-web-8025"
+      ruleSyntax: v3
+      
+      tls: true
+      
     
-    
+
+  middlewares:
+    gentledental-redirectHttps:
+      redirectScheme:
+        scheme: https
+        permanent: true
 
   services:
+    gentledental-xhgui-80:
+      loadbalancer:
+        servers:
+          - url: http://ddev-gentledental-xhgui:80
+        
     
-    gentledental-web-80-http:
+    gentledental-web-80:
       loadbalancer:
         servers:
           - url: http://ddev-gentledental-web:80
-    
-    gentledental-web-8025-http:
+        
+    gentledental-web-8025:
       loadbalancer:
         servers:
           - url: http://ddev-gentledental-web:8025
+        
     
-    gentledental-web-80-https:
     
-      loadbalancer:
-        servers:
-          - url: http://ddev-gentledental-web:80
     
-    gentledental-web-8025-https:
-    
-      loadbalancer:
-        servers:
-          - url: http://ddev-gentledental-web:8025
-    
-
 
 tls:
   certificates:
     - certFile: /mnt/ddev-global-cache/traefik/certs/gentledental.crt
       keyFile: /mnt/ddev-global-cache/traefik/certs/gentledental.key
-

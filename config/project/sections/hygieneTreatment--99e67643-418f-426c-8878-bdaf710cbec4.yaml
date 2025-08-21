@@ -8,5 +8,5 @@ siteSettings:
     enabledByDefault: true
     hasUrls: true
     template: _singles/hygiene-treatment.twig
-    uriFormat: hygiene-treatment
+    uriFormat: '{slug}'
 type: single

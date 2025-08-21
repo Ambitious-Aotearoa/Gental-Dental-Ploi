@@ -337,13 +337,13 @@ fieldLayouts:
         uid: 825a9a4e-6581-49bc-a547-3359400b8b61
         userCondition: null
 handle: home
-hasTitleField: false
+hasTitleField: true
 name: Home
 section: 0fab3bf0-6361-445a-b238-c15ed8c4f5f8 # Home
 showStatusField: true
 slugTranslationKeyFormat: null
 slugTranslationMethod: site
 sortOrder: 1
-titleFormat: '{section.name|raw}'
+titleFormat: Welcome
 titleTranslationKeyFormat: null
 titleTranslationMethod: site

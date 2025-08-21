@@ -8,5 +8,5 @@ siteSettings:
     enabledByDefault: true
     hasUrls: true
     template: _singles/emergency-dentist.twig
-    uriFormat: emergency-dentist
+    uriFormat: '{slug}'
 type: single

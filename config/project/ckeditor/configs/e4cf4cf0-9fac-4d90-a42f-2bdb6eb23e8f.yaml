@@ -1,4 +1,6 @@
-headingLevels: false
+headingLevels:
+  - 2
+  - 3
 name: 'Just Paragrpah'
 toolbar:
   - heading
@@ -8,3 +10,4 @@ toolbar:
   - link
   - bulletedList
   - sourceEditing
+  - numberedList

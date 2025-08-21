@@ -8,5 +8,5 @@ siteSettings:
     enabledByDefault: true
     hasUrls: true
     template: _singles/iv-sedation.twig
-    uriFormat: iv-sedation
+    uriFormat: '{slug}'
 type: single

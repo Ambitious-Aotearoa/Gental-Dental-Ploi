@@ -8,5 +8,5 @@ siteSettings:
     enabledByDefault: true
     hasUrls: true
     template: _singles/services.twig
-    uriFormat: services
+    uriFormat: '{slug}'
 type: single

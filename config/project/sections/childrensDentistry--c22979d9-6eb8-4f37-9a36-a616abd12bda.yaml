@@ -8,5 +8,5 @@ siteSettings:
     enabledByDefault: true
     hasUrls: true
     template: _singles/childrens-dentistry.twig
-    uriFormat: childrens-dentistry
+    uriFormat: '{slug}'
 type: single

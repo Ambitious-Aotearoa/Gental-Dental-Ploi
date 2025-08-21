@@ -8,5 +8,5 @@ siteSettings:
     enabledByDefault: true
     hasUrls: true
     template: _singles/payments.twig
-    uriFormat: payments
+    uriFormat: '{slug}'
 type: single

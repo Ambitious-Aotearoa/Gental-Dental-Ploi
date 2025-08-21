@@ -8,5 +8,5 @@ siteSettings:
     enabledByDefault: true
     hasUrls: true
     template: _singles/dental-bridges.twig
-    uriFormat: dental-bridges
+    uriFormat: '{slug}'
 type: single

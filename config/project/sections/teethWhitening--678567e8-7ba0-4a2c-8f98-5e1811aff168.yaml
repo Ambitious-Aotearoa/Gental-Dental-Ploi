@@ -8,5 +8,5 @@ siteSettings:
     enabledByDefault: true
     hasUrls: true
     template: _singles/teeth-whitening.twig
-    uriFormat: teeth-whitening
+    uriFormat: '{slug}'
 type: single

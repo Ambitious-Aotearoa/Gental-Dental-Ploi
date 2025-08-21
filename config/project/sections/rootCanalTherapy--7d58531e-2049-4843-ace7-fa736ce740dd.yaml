@@ -8,5 +8,5 @@ siteSettings:
     enabledByDefault: true
     hasUrls: true
     template: _singles/root-canal-therapy.twig
-    uriFormat: root-canal-therapy
+    uriFormat: '{slug}'
 type: single

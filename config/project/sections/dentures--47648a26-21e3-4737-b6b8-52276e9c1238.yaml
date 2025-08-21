@@ -8,5 +8,5 @@ siteSettings:
     enabledByDefault: true
     hasUrls: true
     template: _singles/dentures.twig
-    uriFormat: dentures
+    uriFormat: '{slug}'
 type: single

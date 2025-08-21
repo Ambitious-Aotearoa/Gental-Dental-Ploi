@@ -8,5 +8,5 @@ siteSettings:
     enabledByDefault: true
     hasUrls: true
     template: _singles/fillings.twig
-    uriFormat: fillings
+    uriFormat: '{slug}'
 type: single

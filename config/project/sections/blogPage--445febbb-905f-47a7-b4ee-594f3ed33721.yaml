@@ -8,5 +8,5 @@ siteSettings:
     enabledByDefault: true
     hasUrls: true
     template: blog/index.twig
-    uriFormat: blog-page
+    uriFormat: '{slug}'
 type: single

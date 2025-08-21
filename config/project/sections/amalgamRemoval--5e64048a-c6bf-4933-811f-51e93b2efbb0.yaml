@@ -8,5 +8,5 @@ siteSettings:
     enabledByDefault: true
     hasUrls: true
     template: _singles/amalgam-removal.twig
-    uriFormat: amalgam-removal
+    uriFormat: '{slug}'
 type: single

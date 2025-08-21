@@ -8,5 +8,5 @@ siteSettings:
     enabledByDefault: true
     hasUrls: true
     template: _singles/gentle-braces.twig
-    uriFormat: gentle-braces
+    uriFormat: '{slug}'
 type: single

@@ -8,5 +8,5 @@ siteSettings:
     enabledByDefault: true
     hasUrls: true
     template: _singles/about-us.twig
-    uriFormat: about-us
+    uriFormat: '{slug}'
 type: single

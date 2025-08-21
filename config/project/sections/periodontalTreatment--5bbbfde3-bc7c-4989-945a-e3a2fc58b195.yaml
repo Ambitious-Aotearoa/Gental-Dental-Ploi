@@ -8,5 +8,5 @@ siteSettings:
     enabledByDefault: true
     hasUrls: true
     template: _singles/periodontal-treatment.twig
-    uriFormat: periodontal-treatment
+    uriFormat: '{slug}'
 type: single
