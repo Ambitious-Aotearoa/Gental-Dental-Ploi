@@ -28,6 +28,10 @@
 
       {% include '_partials/_services/style-nine.twig' %}
 
+      {% embed '_partials/_services/style-seven.twig' %}
+          {% block class %} w-33 side-border{% endblock %}
+      {% endembed %}
+      
       {% embed '_partials/_services/style-ten.twig' %}
           {% block wrapper %} pad-top pad-lg{% endblock %}
           {% block copy %} pad-btm cont-align-end {% endblock %}
