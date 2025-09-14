@@ -1,38 +1,39 @@
 
+<!-- Style Nine is a duplicate of Style two so we can have two of them on a page -->
 <div class="style-two">
-{% for block in entry.styleTwoMatrix %}
-{% if block.type == 'styleTwoGroup' %}
+{% for block in entry.styleNineMatrix %}
+{% if block.type == 'styleNineGroup' %}
     <div class="flex-wrap">
 
-    {% set bgImgTwo = block.styleTwoBgImage.one() %}
-    {% if bgImgTwo %}
-        <div class="half pad-sides pad-top  bg-300 img-align-end bg-cover" style="background-image: url('{{ bgImgTwo.getUrl() }}');">
-            {% set imageTwo = block.styleTwoImage.one() %}
-            {% if imageTwo %}
-            <img src="{{ imageTwo.getUrl() }}" alt="{{ imageTwo.alt}}">
+    {% set bgImgNine = block.styleNineBgImage.one() %}
+    {% if bgImgNine %}
+        <div class="half pad-sides pad-top  bg-300 img-align-end bg-cover" style="background-image: url('{{ bgImgNine.getUrl() }}');">
+            {% set imageNine = block.styleNineImage.one() %}
+            {% if imageNine %}
+            <img src="{{ imageNine.getUrl() }}" alt="{{ imageNine.alt}}">
             {% endif %}
         </div>
     {% else %}
         <div class="half pad-sides pad-top  bg-300 img-align-end bg-cover">
-            {% set imageTwo = block.styleTwoImage.one() %}
-            {% if imageTwo %}
-            <img src="{{ imageTwo.getUrl() }}" alt="{{ imageTwo.alt}}">
+            {% set imageNine = block.styleNineImage.one() %}
+            {% if imageNine %}
+            <img src="{{ imageNine.getUrl() }}" alt="{{ imageNine.alt}}">
             {% endif %}
         </div>
      {% endif %}
 
     <div class="half pad-all bg-100 just-cont-center ">
-        {% if block.styleTwoTitle %}
-        <h2>{{block.styleTwoTitle}}</h2>
+        {% if block.styleNineTitle %}
+        <h2>{{block.styleNineTitle}}</h2>
         {% endif %}
 
         <div class="intro">
-        {% if block.styleTwoTextBold %}
-            {{block.styleTwoTextBold}}
+        {% if block.styleNineTextBold %}
+            {{block.styleNineTextBold}}
         {% endif %}
         </div>
-        {% if block.styleTwoText %}
-        {{block.styleTwoText}}
+        {% if block.styleNineText %}
+        {{block.styleNineText}}
         {% endif %}
     </div>
     </div>

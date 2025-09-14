@@ -1,0 +1,16 @@
+columnSuffix: null
+contentColumnType: string
+fieldGroup: d89ae37b-0b78-4516-9204-5f3145b063d4 # Services Pages
+handle: styleNineMatrix
+instructions: null
+name: 'Style Nine Matrix'
+searchable: false
+settings:
+  contentTable: '{{%matrixcontent_styleninematrix}}'
+  maxBlocks: null
+  minBlocks: null
+  propagationKeyFormat: null
+  propagationMethod: all
+translationKeyFormat: null
+translationMethod: site
+type: craft\fields\Matrix

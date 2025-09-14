@@ -1,0 +1,216 @@
+field: 53cb95f2-0aa0-4b97-ab25-06dee578b3bc # Style Nine Matrix
+fieldLayouts:
+  84b97e78-548a-416c-b678-e5ed2b220987:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 03d30247-2ca0-4530-a516-8d83d80bb08a # Section Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 64dd1121-c2d9-42a8-8a00-8bdf4df47c69
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: ca7362a2-42de-4664-a2be-0e3c32b08a0d # Section Text Bold
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 12136728-d1a3-4530-8473-ba2b03ec33b2
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: f9df4e83-e165-4201-88ed-17a93be3d4dc # Section Text
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 8d182b76-0bea-4166-b219-9789e3e10828
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: c697cfc7-3aef-4039-9a63-9fd50daa949f # Section Main Image
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 9f1e47a9-c531-4f91-89db-e3923b4f83b7
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 22048102-a5f4-4b43-ae56-706664ed2866 # Section Background Image
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 80ff3ac1-c7fb-41e2-9269-e398db8140c6
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 8874a244-34a1-4277-afb2-44d94961b126
+        userCondition: null
+fields:
+  03d30247-2ca0-4530-a516-8d83d80bb08a: # Section Title
+    columnSuffix: vnjwijdb
+    contentColumnType: text
+    fieldGroup: null
+    handle: styleNineTitle
+    instructions: null
+    name: 'Section Title'
+    searchable: false
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: false
+      columnType: null
+      initialRows: 4
+      multiline: false
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
+  22048102-a5f4-4b43-ae56-706664ed2866: # Section Background Image
+    columnSuffix: null
+    contentColumnType: string
+    fieldGroup: null
+    handle: styleNineBgImage
+    instructions: null
+    name: 'Section Background Image'
+    searchable: false
+    settings:
+      allowSelfRelations: false
+      allowSubfolders: false
+      allowUploads: true
+      allowedKinds:
+        - image
+      branchLimit: null
+      defaultUploadLocationSource: 'volume:e17d1087-9a94-4873-a162-18d74f187ea1' # Images
+      defaultUploadLocationSubpath: null
+      localizeRelations: false
+      maintainHierarchy: false
+      maxRelations: 1
+      minRelations: null
+      previewMode: full
+      restrictFiles: true
+      restrictLocation: false
+      restrictedDefaultUploadSubpath: null
+      restrictedLocationSource: 'volume:e17d1087-9a94-4873-a162-18d74f187ea1' # Images
+      restrictedLocationSubpath: null
+      selectionLabel: null
+      showSiteMenu: true
+      showUnpermittedFiles: false
+      showUnpermittedVolumes: false
+      sources: '*'
+      targetSiteId: null
+      validateRelatedElements: false
+      viewMode: list
+    translationKeyFormat: null
+    translationMethod: site
+    type: craft\fields\Assets
+  c697cfc7-3aef-4039-9a63-9fd50daa949f: # Section Main Image
+    columnSuffix: null
+    contentColumnType: string
+    fieldGroup: null
+    handle: styleNineImage
+    instructions: null
+    name: 'Section Main Image'
+    searchable: false
+    settings:
+      allowSelfRelations: false
+      allowSubfolders: false
+      allowUploads: true
+      allowedKinds:
+        - image
+      branchLimit: null
+      defaultUploadLocationSource: 'volume:e17d1087-9a94-4873-a162-18d74f187ea1' # Images
+      defaultUploadLocationSubpath: null
+      localizeRelations: false
+      maintainHierarchy: false
+      maxRelations: 1
+      minRelations: null
+      previewMode: full
+      restrictFiles: true
+      restrictLocation: false
+      restrictedDefaultUploadSubpath: null
+      restrictedLocationSource: 'volume:e17d1087-9a94-4873-a162-18d74f187ea1' # Images
+      restrictedLocationSubpath: null
+      selectionLabel: null
+      showSiteMenu: true
+      showUnpermittedFiles: false
+      showUnpermittedVolumes: false
+      sources: '*'
+      targetSiteId: null
+      validateRelatedElements: false
+      viewMode: list
+    translationKeyFormat: null
+    translationMethod: site
+    type: craft\fields\Assets
+  ca7362a2-42de-4664-a2be-0e3c32b08a0d: # Section Text Bold
+    columnSuffix: ismeuuhp
+    contentColumnType: text
+    fieldGroup: null
+    handle: styleNineTextBold
+    instructions: null
+    name: 'Section Text Bold'
+    searchable: false
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: false
+      columnType: null
+      initialRows: 4
+      multiline: false
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
+  f9df4e83-e165-4201-88ed-17a93be3d4dc: # Section Text
+    columnSuffix: zmazobdo
+    contentColumnType: text
+    fieldGroup: null
+    handle: styleNineText
+    instructions: null
+    name: 'Section Text'
+    searchable: false
+    settings:
+      availableTransforms: ''
+      availableVolumes: '*'
+      characterLimit: null
+      ckeConfig: e4cf4cf0-9fac-4d90-a42f-2bdb6eb23e8f # Just Paragrpah
+      columnType: text
+      defaultTransform: null
+      purifierConfig: null
+      purifyHtml: true
+      showUnpermittedFiles: false
+      showUnpermittedVolumes: false
+      showWordCount: false
+      sourceEditingGroups:
+        - __ADMINS__
+      wordLimit: null
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\ckeditor\Field
+handle: styleNineGroup
+name: 'Image and Content'
+sortOrder: 1

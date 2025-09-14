@@ -1,16 +1,16 @@
     <div class="flex-wrap bg-50  style-three {% block wrapper %}  {% endblock %}">
 
       <div class="half pad-sides {% block copy %}  {% endblock %}">
-        {% if entry.styleThreeTitle %}
-          <h2>{{entry.styleThreeTitle}}</h2>
+        {% if entry.styleTenTitle %}
+          <h2>{{entry.styleTenTitle}}</h2>
         {% endif %}
           <div class="intro">
-          {% if entry.styleThreeTextBold %}
-            {{entry.styleThreeTextBold}}
+          {% if entry.styleTenTextBold %}
+            {{entry.styleTenTextBold}}
           {% endif %}
         </div>
-        {% if entry.styleThreeText %}
-          {{entry.styleThreeText}}
+        {% if entry.styleTenText %}
+          {{entry.styleTenText}}
         {% endif %}
 
 
@@ -35,9 +35,9 @@
       </div>
 
       <div class="half grow-vis  {% block visual %} {% endblock %} ">
-        {% set imageThree = entry.styleThreeImage.one() %}
-        {% if imageThree %}
-          <img src="{{ imageThree.getUrl() }}" alt="{{ imageThree.alt}}">
+        {% set imageTen = entry.styleTenImage.one() %}
+        {% if imageTen %}
+          <img src="{{ imageTen.getUrl() }}" alt="{{ imageTen.alt}}">
         {% endif %}
       </div>
 

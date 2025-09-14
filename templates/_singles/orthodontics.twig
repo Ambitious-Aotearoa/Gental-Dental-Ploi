@@ -1,8 +1,13 @@
 {% extends "_layout.twig" %} 
-{% set bodyAttributes ={ class: "extractions" } %} 
+{% set bodyAttributes ={ class: "orthodontics" } %}
 {% set docTitle = entry.title %} 
 {% set metaDesc = entry.metaDescription %}
-{% set page = craft.entries().section('extractionsWisdomTeeth').all() %}
+{% set page = craft.entries().section('orthodontics').all() %}
+
+{% block head %}
+    {{ parent() }}
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css"/>
+{% endblock %}
 
 {% block content %}
   {% for entry in page %}
@@ -11,19 +16,31 @@
 
     {% include '_partials/_services/style-two.twig' %}
 
-    {% embed '_partials/_services/style-three.twig' %}
-      {% block wrapper %} pad-top pad-lg{% endblock %}
-      {% block copy %} pad-btm cont-align-end {% endblock %}
-      {% block visual %} img-align-end  {% endblock %}
-    {% endembed %}
+      {% embed '_partials/_sliders/style-one.twig' %}
+          {% block class %} bg-200 slider-one {% endblock %}
+      {% endembed %}
 
-    {% include '_partials/_services/style-four.twig' %}
+      {% embed '_partials/_services/style-three.twig' %}
+          {% block wrapper %}{% endblock %}
+          {% block copy %} pad-btm cont-align-end {% endblock %}
+          {% block visual %} img-align-end  {% endblock %}
+      {% endembed %}
 
-    {% include '_partials/_services/style-five.twig' %}
+      {% include '_partials/_services/style-nine.twig' %}
 
+      {% embed '_partials/_services/style-ten.twig' %}
+          {% block wrapper %} pad-top pad-lg{% endblock %}
+          {% block copy %} pad-btm cont-align-end {% endblock %}
+          {% block visual %} img-align-end  {% endblock %}
+      {% endembed %}
 
-    {% include '_partials/_services/faqs.twig' %}
+      {% include '_partials/_services/faqs.twig' %}
 
   {% endfor %}
 {% endblock %}
 
+ {% block scripts %}
+     {{ parent() }}
+     <script src="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js"></script>
+     <script  type="module" src="/assets/js/slider.js"></script>
+ {% endblock %}

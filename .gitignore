@@ -2,7 +2,7 @@
 /.idea
 /vendor
 .DS_Store
-
+/web/uploads/images
 
 # Prevent to .sql files (added by fortrabbit/craft-copy)
 *.sql

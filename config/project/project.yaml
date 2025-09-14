@@ -1,4 +1,4 @@
-dateModified: 1755766805
+dateModified: 1757825562
 email:
   fromEmail: ghuznee@gentledental.co.nz
   fromName: gentledental
@@ -46,6 +46,7 @@ meta:
     3a233f41-129b-482b-82c0-b37d9513508d: 'Style Three Text Bold' # Style Three Text Bold
     3a153748-38c8-484f-b564-9946e764a562: Logos # Logos
     3cb00bd5-17f8-41d0-b7bd-c5c1473d3d88: Paragraph # Paragraph
+    03d30247-2ca0-4530-a516-8d83d80bb08a: 'Section Title' # Section Title
     3f0fc869-abab-4809-83cb-4804013ac713: 'Style One Text' # Style One Text
     4a7a0920-a2cb-4432-be51-afefad05a771: Invisalign # Invisalign
     4b2f8cca-63bd-4a4d-a08f-a5f0df8881d9: 'Button Text' # Button Text
@@ -102,6 +103,7 @@ meta:
     26a969a9-c211-450a-a2df-3eff34a08f7b: 'Main Image' # Main Image
     28ca2f9b-0b08-40ca-bd30-77baed0137b9: 'Intro Paragraph' # Intro Paragraph
     30b3c509-d7dd-4236-89ac-0c5eb8d3e1e8: Veneers # Veneers
+    30fbd211-7e71-4492-9ba4-5155c7140828: 'Style Ten Text Bold' # Style Ten Text Bold
     32c7d1f0-b971-4de2-b8d0-d501f8c8ff25: 'Common Image One' # Common Image One
     33b24ddd-2b0e-4f41-8c1c-d5660e70d157: 'Digital Dentistry' # Digital Dentistry
     036fdba2-ed5a-4796-baa7-5e49316c6092: Information # Information
@@ -111,13 +113,16 @@ meta:
     49d813de-a352-4603-b185-eb0db3d87c25: 'Section Background Image' # Section Background Image
     51c984ad-d340-474b-ac78-9ebd2646f21a: 'Gentle Braces' # Gentle Braces
     52be9314-c27e-4f0e-8ebe-4c4393ca4210: Information # Information
+    53cb95f2-0aa0-4b97-ab25-06dee578b3bc: 'Style Nine Matrix' # Style Nine Matrix
     53e77d06-163d-4658-88fb-05be3873089b: 'General Title' # General Title
     54b14d4b-c86d-4d3b-b9df-d9e7d6ebf73f: 'Section Main Image' # Section Main Image
     55cd5e72-3aea-4f1c-8646-bee3f7515250: 'Public Schema' # Public Schema
     58accbe7-18c0-4b6d-af46-9241e19658b8: 'Small Text' # Small Text
+    60ad2961-eb4e-4a84-a303-b2f71fc0ba3b: 'Image and Content' # Image and Content
     62a9acf3-c346-4a58-a199-9b7e04e204bb: 'Information Points' # Information Points
     65f491e7-0041-45dd-b19d-d53956e2cdd5: 'Style One Intro' # Style One Intro
     69b08a5d-a056-4b38-8854-2ea86d542196: 'Button Text' # Button Text
+    70a78433-3c21-46e2-8517-1d797dcb5b3c: 'Style Ten Image' # Style Ten Image
     77d908c2-264d-4aff-9094-d72feb9be2ad: 'What to expect image ' # What to expect image 
     80dcbaa1-b2f4-4a5b-935d-2bddf51bf24e: 'Payments Matrix' # Payments Matrix
     83ae2b6b-01f3-412b-aea0-a1280e490dca: 'Staff Name' # Staff Name
@@ -179,9 +184,11 @@ meta:
     3629840e-01f1-4429-87c5-b29f459e8cba: 'Blog Intro' # Blog Intro
     06482982-f599-4a15-9416-c8c733e32172: 'Thank You' # Thank You
     6494302b-0e12-4f9d-9edb-4e0069a82e40: 'Contact Us' # Contact Us
+    22048102-a5f4-4b43-ae56-706664ed2866: 'Section Background Image' # Section Background Image
     37057673-0304-4a8f-8fbb-d7bbb6427154: 'Button Link' # Button Link
     57989829-02c2-4417-b994-0a51afbfd3e5: 'Contact Us' # Contact Us
     61856465-fe44-4360-9757-4284f11ca307: 'Article matrix' # Article matrix
+    76371509-2ad5-4a46-a255-cebd36ac7038: 'Style Ten Text' # Style Ten Text
     94729809-f2bb-4541-9adc-98cdf13f1e48: 'Home Slider' # Home Slider
     96911325-8dde-4361-88e9-77bf49af538c: 'Background Image' # Background Image
     a1fba123-040e-4eae-8808-589c81511e3a: 'External Button Matrix' # External Button Matrix
@@ -215,15 +222,18 @@ meta:
     c3a4dc64-f82e-46af-a48c-636b23f0e5f4: 'Information Points' # Information Points
     c3a47f94-0330-4b12-8975-be713c871ac1: 'Cookie Policy' # Cookie Policy
     c3ff56a2-a801-4506-86de-1a7e8be34e2d: 'Internal Page Button' # Internal Page Button
+    c4f25737-6155-4327-bee6-1abaf1dd1d82: 'Style Ten Title' # Style Ten Title
     c5b9823f-d2a1-46cc-a82e-2dc668e61646: Information # Information
     c15e110c-881a-4999-a99d-7d090f4505d8: 'FAQ Section' # FAQ Section
     c58d93d0-6884-48b8-959a-89c41b3b7066: 'About Us' # About Us
     c86c3c95-9d4b-440b-9ec3-a24c9d296c63: 'Emergency Dentist' # Emergency Dentist
     c96a663b-ebe2-4888-b62f-53c44fea8971: 'FAQ Answer' # FAQ Answer
     c183bb56-42dd-4a59-b70b-0d40b9d2a72f: 'Slider Two Matrix' # Slider Two Matrix
+    c697cfc7-3aef-4039-9a63-9fd50daa949f: 'Section Main Image' # Section Main Image
     c22979d9-6eb8-4f37-9a36-a616abd12bda: 'Children’s Dentistry' # Children’s Dentistry
     c69928ed-19bc-4644-aa8d-1e98785c6de0: 'General Text' # General Text
     c994346d-54e3-401a-9a53-774808cb5157: 'Second Small Text' # Second Small Text
+    ca7362a2-42de-4664-a2be-0e3c32b08a0d: 'Section Text Bold' # Section Text Bold
     cbed48e0-8684-4d3c-bf7d-8c532e4fae32: 'Bg image' # Bg image
     cd0aa182-fd17-4b21-a799-d0ba8866da3e: 'Location Name' # Location Name
     cd088c47-d9e7-433c-b39d-d4531bb17a92: 'Map Location' # Map Location
@@ -274,6 +284,7 @@ meta:
     f4d2deca-1b76-43d7-bf4f-d651482944af: 'Button Wording' # Button Wording
     f7c9040c-9e6c-4120-8a89-fba64c4c8703: 'Staff Category' # Staff Category
     f8efb37f-2b19-4527-8c69-90ac671ff584: 'Staff Filter' # Staff Filter
+    f9df4e83-e165-4201-88ed-17a93be3d4dc: 'Section Text' # Section Text
     f23ffa5d-ef7f-4218-8269-8123544a909c: 'Button Text' # Button Text
     f72d8b67-4a9d-4dff-aa8b-bc044f57ae30: Information # Information
     f89c1aa7-8c8e-44f6-a609-1c87f95d517a: 'Style Three Title' # Style Three Title
@@ -319,7 +330,7 @@ plugins:
     schemaVersion: 1.0.0
   craft-antispam:
     edition: standard
-    enabled: false
+    enabled: true
     schemaVersion: 1.0.0
     settings:
       ctApiKey: 8ubenedy7u9uzep
@@ -601,6 +612,10 @@ plugins:
     edition: standard
     enabled: false
     schemaVersion: '2.0'
+  hommxmlsitemap:
+    edition: standard
+    enabled: true
+    schemaVersion: 0.0.1
   postmark:
     edition: standard
     enabled: false

@@ -135,36 +135,6 @@ fieldLayouts:
         elements:
           -
             elementCondition: null
-            fieldUid: 0d1d7575-a60d-48c6-bdbe-80c379658af8 # Style Seven title
-            instructions: null
-            label: null
-            required: false
-            tip: null
-            type: craft\fieldlayoutelements\CustomField
-            uid: fca5f80a-5f50-402f-98bf-af538a2ec7b1
-            userCondition: null
-            warning: null
-            width: 100
-          -
-            elementCondition: null
-            fieldUid: 7ba9f6e6-56ec-4f5a-9c3f-e7654139bd14 # Style Seven matrix
-            instructions: null
-            label: null
-            required: false
-            tip: null
-            type: craft\fieldlayoutelements\CustomField
-            uid: e52165a2-3002-4cc6-aee1-a1e9cd7e4a67
-            userCondition: null
-            warning: null
-            width: 100
-        name: Test
-        uid: 7c7fc1b1-4b1c-4a79-a519-8509f926cffe
-        userCondition: null
-      -
-        elementCondition: null
-        elements:
-          -
-            elementCondition: null
             fieldUid: ac2de254-74f3-4e52-bc87-071b5dd1ada7 # Slider One Title
             instructions: null
             label: null
@@ -201,48 +171,6 @@ fieldLayouts:
             width: 100
         name: 'Section Slider'
         uid: 05f1938d-97cf-4922-a68a-1fcfd81b56d4
-        userCondition: null
-      -
-        elementCondition: null
-        elements:
-          -
-            elementCondition: null
-            fieldUid: 9c8f2362-5366-49fe-aa97-9bffefe2770a # What to Expect Title
-            instructions: null
-            label: null
-            required: false
-            tip: null
-            type: craft\fieldlayoutelements\CustomField
-            uid: 36c38bdc-9513-4c3e-be25-42ddbaee4daa
-            userCondition: null
-            warning: null
-            width: 100
-          -
-            elementCondition: null
-            fieldUid: 77d908c2-264d-4aff-9094-d72feb9be2ad # What to expect image 
-            instructions: null
-            label: null
-            required: false
-            tip: null
-            type: craft\fieldlayoutelements\CustomField
-            uid: 7218bcce-5dde-4e6b-a427-e49970cf1a2b
-            userCondition: null
-            warning: null
-            width: 100
-          -
-            elementCondition: null
-            fieldUid: 404bd0ae-9bda-40d1-9caa-bd3084d4579b # What to expect
-            instructions: null
-            label: null
-            required: false
-            tip: null
-            type: craft\fieldlayoutelements\CustomField
-            uid: 69643b72-1711-44bb-b9d3-82ecb5d8fa22
-            userCondition: null
-            warning: null
-            width: 100
-        name: 'Test 2'
-        uid: cbb59759-2abe-4891-8d3b-5ad1a1cd199b
         userCondition: null
       -
         elementCondition: null
@@ -303,59 +231,72 @@ fieldLayouts:
         elements:
           -
             elementCondition: null
-            fieldUid: 1efd98b6-0a32-41cf-8c3e-0b6cf7e61985 # Style Six Text Bold
+            fieldUid: 53cb95f2-0aa0-4b97-ab25-06dee578b3bc # Style Nine Matrix
             instructions: null
             label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
-            uid: cd9e3709-8391-4ac5-9c71-49bed9eec561
-            userCondition: null
-            warning: null
-            width: 100
-          -
-            elementCondition: null
-            fieldUid: 47434d50-7052-4bd6-ba93-3fcf9e79eb9a # Style Six Text
-            instructions: null
-            label: null
-            required: false
-            tip: null
-            type: craft\fieldlayoutelements\CustomField
-            uid: 19657e69-96cf-4195-aa37-97eb0f5a6570
-            userCondition: null
-            warning: null
-            width: 100
-          -
-            elementCondition: null
-            fieldUid: b2a91915-e231-478c-a98b-785b01ed7563 # Style Six Image
-            instructions: null
-            label: null
-            required: false
-            tip: null
-            type: craft\fieldlayoutelements\CustomField
-            uid: 550a61af-481b-4631-a0b0-149c8ab3db16
-            userCondition: null
-            warning: null
-            width: 100
-          -
-            elementCondition: null
-            fieldUid: 53e77d06-163d-4658-88fb-05be3873089b # General Title
-            instructions: null
-            label: null
-            required: false
-            tip: null
-            type: craft\fieldlayoutelements\CustomField
-            uid: 97ea05e7-8b0c-416b-bbd7-00dd486e6749
+            uid: dab8ac23-2a8f-409a-8065-b76e50601679
             userCondition: null
             warning: null
             width: 100
         name: 'Section Four'
-        uid: 0404ce1e-7832-454a-ad1a-895590f228f8
+        uid: 1e30f718-5fa3-4bf1-a775-b899ca0e5061
         userCondition: null
       -
         elementCondition: null
-        name: SectionVideo
-        uid: e80ad8bb-3422-4d74-b247-eb9735d07ea1
+        elements:
+          -
+            elementCondition: null
+            fieldUid: c4f25737-6155-4327-bee6-1abaf1dd1d82 # Style Ten Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: e542a4bb-11ff-4f34-99a4-c67c3eb8a6fe
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 70a78433-3c21-46e2-8517-1d797dcb5b3c # Style Ten Image
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 9ec05c0b-eea8-4d35-88b8-6b1366ef825d
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 30fbd211-7e71-4492-9ba4-5155c7140828 # Style Ten Text Bold
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 1ce4cb40-a1b1-4e23-ba75-06e44f067162
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 76371509-2ad5-4a46-a255-cebd36ac7038 # Style Ten Text
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 6c9c6006-d714-4014-90b0-f87966bc3997
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Section Five'
+        uid: 9232df6b-e98b-4dfb-bd7a-4f6abb8399c6
         userCondition: null
       -
         elementCondition: null
