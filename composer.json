@@ -2,18 +2,18 @@
   "require": {
     "c10d/craft-recaptcha": "2.3.0",
     "cleantalk/craft-antispam": "1.0.0",
-    "craftcms/ckeditor": "3.14.1",
-    "craftcms/cms": "4.16.11",
+    "craftcms/ckeditor": "3.15.0",
+    "craftcms/cms": "4.16.16",
     "craftcms/contact-form": "3.1.0",
     "craftcms/contact-form-honeypot": "2.1.0",
-    "craftcms/feed-me": "5.13.0",
+    "craftcms/feed-me": "5.14.0",
     "craftcms/postmark": "3.1.0",
     "fortrabbit/craft-auto-migrate": "^2.5",
     "fortrabbit/craft-copy": "3.0.1",
     "homm/hommxmlsitemap": "1.0.3",
     "matt-west/craft-recaptcha": "3.0.0",
     "ostark/craft-async-queue": "3.2.1",
-    "verbb/formie": "^2.1.15",
+    "verbb/formie": "2.2.6",
     "vlucas/phpdotenv": "^5.4.0"
   },
   "require-dev": {
