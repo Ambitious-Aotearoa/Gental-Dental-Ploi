@@ -97,7 +97,8 @@
 
                             <div class="blogNav bg-800 dark">
                                 <a href="{{ mostRecentPostX.url}}">
-                                    {% set blogImg = logos.miniBlogImage.one() %}
+                                    {% set blogImg = mostRecentPostX.newMainImage.one() %}
+                                    {% set thumb = { mode: 'fit', width: 300, quality: 80 } %}
                                     <div>
                                         <img src="{{ blogImg.getUrl()  }}" alt="{{blogImg.alt}}" />
                                     </div>
