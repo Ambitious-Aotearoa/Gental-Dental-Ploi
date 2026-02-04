@@ -1,0 +1,20 @@
+{
+  "name": "Gentle Dental",
+  "version": "2.0.0",
+  "description": "Sass and Bootstrap build setup in CraftCMS",
+  "main": "index.js",
+  "scripts": {
+    "build": "sass web/assets/styles/styles.scss web/assets/styles/styles.css --style compressed",
+    "watch": "sass web/assets/styles/styles.scss web/assets/styles/styles.css --watch",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bootstrap": "^5.3.8"
+  },
+  "devDependencies": {
+    "sass": "^1.97.3"
+  }
+}

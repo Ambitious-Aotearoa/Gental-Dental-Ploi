@@ -1,7 +1,6 @@
 @import 'variables';
 @import 'mixins';
 
-
 @font-face {
   font-family: 'Recoleta';
   src: url('../fonts/recoleta-regular-webfont.woff2') format('woff2'),
@@ -45,7 +44,7 @@ body {
   }
 }
 
-
+.grecaptcha-badge { display: none !important; }
 
 .nav-active{
     overflow-y: hidden;
@@ -2038,6 +2037,7 @@ h2.pad-t{
 
 .grecaptcha-badge{
   z-index: 10;
+  visibility: hidden;
 }
 
 
